@@ -1,0 +1,219 @@
+{
+  "id": "c1-u1",
+  "level": "C1",
+  "order": 1,
+  "title_en": "Nuance and Fluency",
+  "title_ar": "الدقة والطلاقة",
+  "lessons": [
+    {
+      "id": "c1-u1-l1",
+      "order": 1,
+      "title_en": "Emphasis through inversion",
+      "title_ar": "التأكيد بقلب الجملة",
+      "words": [
+        { "en": "unprecedented", "ar": "غير مسبوق", "def": "never having happened before", "example": "The city saw unprecedented growth." },
+        { "en": "scarcely", "ar": "بالكاد", "def": "almost not; only just", "example": "Scarcely had we sat down when the phone rang." },
+        { "en": "remarkable", "ar": "مذهل / لافت للنظر", "def": "unusual and worth noticing", "example": "She made a remarkable recovery." },
+        { "en": "undergo", "ar": "يمر بـ (تغيير)", "def": "experience a process of change", "example": "The company underwent major changes." },
+        { "en": "transformation", "ar": "تحوّل جذري", "def": "a complete change", "example": "The area has seen a total transformation." },
+        { "en": "by no means", "ar": "إطلاقاً / بأي حال", "def": "not at all", "example": "The task is by no means easy." }
+      ],
+      "reading": {
+        "title": "A capital reinvented",
+        "text": "Rarely has a country attempted an urban project on the scale of Egypt's New Administrative Capital. Announced in 2015, the city was intended to relieve pressure on Cairo, whose population had grown to more than twenty million, and whose infrastructure was struggling to cope. Not only were ministries to be relocated, but a business district, universities and residential neighbourhoods were planned from scratch.\n\nSupporters describe the transformation as remarkable. Seldom, they argue, does a developing country have the opportunity to design a smart city with modern transport, digital services and green spaces built in from the start. Little did many observers expect, a decade ago, that the skyline would be dominated by some of the tallest towers in Africa.\n\nCritics, however, are by no means convinced. Under no circumstances, they say, should old Cairo be neglected while resources flow eastward into the desert. They point out that the new city is far from where most people live and work, and that housing there remains unaffordable for the majority of Egyptians. Only if reliable, inexpensive public transport connects the two cities, they insist, will the project genuinely serve ordinary citizens.\n\nWhat both sides agree on is that the country is undergoing an unprecedented shift. Scarcely had one phase of construction finished when the next began. Whether history judges the capital a visionary investment or an expensive detour will depend less on its architecture than on whether it becomes a place where people actually choose to live.",
+        "questions": [
+          { "q": "What was one main reason for building the new capital?", "options": ["to attract tourists", "to relieve pressure on Cairo", "to move the population to the coast"], "answer": 1 },
+          { "q": "Under what condition do critics think the project will serve ordinary people?", "options": ["if more towers are built", "if cheap, reliable public transport connects the cities", "if old Cairo is closed"], "answer": 1 },
+          { "q": "What does the writer suggest in the final paragraph?", "options": ["The project has clearly failed.", "The architecture is what matters most.", "Success depends on whether people choose to live there."], "answer": 2 }
+        ]
+      },
+      "grammar": {
+        "title": "Negative and limiting adverbials with inversion",
+        "explanation_en": "In formal or emphatic English, when a sentence begins with a negative or limiting expression (Never, Rarely, Seldom, Little, Not only, Under no circumstances, Only if / Only when, Scarcely... when, No sooner... than), the subject and auxiliary are inverted, as in a question: Never have I seen... / Not only did she... but also... / Only when you leave will you understand.",
+        "explanation_ar": "في الإنجليزي الرسمي، أو لما تحب تأكد على كلامك، تقدر تبدأ الجملة بكلمة نفي أو تقييد زي Never و Rarely و Seldom و Little و Not only و Under no circumstances و Only if. ولما تعمل كده لازم تقلب ترتيب الجملة وكأنها سؤال: الفعل المساعد ييجي قبل الفاعل. يعني بدل I have never seen تقول Never have I seen. ولو الجملة مفيهاش فعل مساعد زوّد do أو does أو did: Not only did she win... ومع Only if و Only when القلب بيحصل في الجزء التاني من الجملة: Only when you leave will you understand.",
+        "examples": ["Never have I seen such a beautiful sunset.", "Not only did he arrive late, but he also forgot the documents.", "Under no circumstances should you share your password."],
+        "exercises": [
+          { "type": "choose", "q": "Rarely ___ such an honest politician.", "options": ["we meet", "do we meet", "we do meet"], "answer": 1 },
+          { "type": "choose", "q": "Not only ___ the exam, but she also got the highest grade.", "options": ["she passed", "did she pass", "passed she"], "answer": 1 },
+          { "type": "choose", "q": "Only when the results came out ___ how well we had done.", "options": ["we realised", "did we realise", "we did realise"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["have", "Never", "so", "I", "been", "nervous"], "answer": "Never have I been so nervous" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"غير مسبوق\" in English is...", "options": ["remarkable", "unprecedented", "scarcely"], "answer": 1 },
+        { "q": "Little ___ that the company was about to collapse.", "options": ["they knew", "did they know", "knew they"], "answer": 1 },
+        { "q": "No sooner had I arrived ___ it started raining.", "options": ["when", "than", "then"], "answer": 1 },
+        { "q": "The plan is ___ perfect, but it's a good start.", "options": ["by no means", "scarcely had", "rarely"], "answer": 0 },
+        { "q": "Under no circumstances ___ leave the door open.", "options": ["you should", "should you", "you must"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "c1-u1-l2",
+      "order": 2,
+      "title_en": "Mixed conditionals",
+      "title_ar": "الشروط المختلطة",
+      "words": [
+        { "en": "hindsight", "ar": "الحكمة بأثر رجعي", "def": "understanding a situation only after it has happened", "example": "In hindsight, I should have saved more money." },
+        { "en": "pursue", "ar": "يسعى وراء", "def": "try to achieve something over time", "example": "She decided to pursue a career in medicine." },
+        { "en": "fluent", "ar": "طليق (في لغة)", "def": "able to speak a language easily and well", "example": "He's fluent in three languages." },
+        { "en": "circumstances", "ar": "ظروف", "def": "the conditions that affect a situation", "example": "Under the circumstances, we did our best." },
+        { "en": "inevitably", "ar": "حتماً / أكيد", "def": "in a way that cannot be avoided", "example": "Inevitably, prices went up." },
+        { "en": "path", "ar": "طريق / مسار", "def": "a way of life or career direction", "example": "Everyone follows a different path." }
+      ],
+      "reading": {
+        "title": "Two paths",
+        "text": "Mariam and her twin brother Ziad grew up in the same flat in Assiut, went to the same school and had almost identical grades. At eighteen, however, their paths separated. Mariam accepted a place at a university in Cairo to study languages, while Ziad stayed at home to help run the family's furniture business.\n\nToday, Mariam works as a conference interpreter in Brussels. \"If I hadn't moved to Cairo, I wouldn't be living abroad now,\" she reflects. \"And if I weren't so stubborn, I probably wouldn't have pursued interpreting at all — my teachers kept telling me it was too competitive.\" She is fluent in English, French and German, but admits that she misses her family. \"If I lived closer, I would have been at my nephew's birth last year.\"\n\nZiad, meanwhile, has turned the small workshop into a company that exports furniture to the Gulf. \"In hindsight, staying was the right decision for me,\" he says. \"If I had gone to university in Cairo, I would probably be working for someone else now. And if I weren't so attached to this town, I wouldn't have fought so hard to keep the business going when times were tough.\"\n\nBoth twins agree that their circumstances, rather than their abilities, shaped their lives. Inevitably, each sometimes wonders about the other path. But neither, they say, would swap.",
+        "questions": [
+          { "q": "Why did Mariam's teachers discourage her from interpreting?", "options": ["It was badly paid.", "It was too competitive.", "She wasn't fluent."], "answer": 1 },
+          { "q": "What does Ziad believe would be true if he had gone to university in Cairo?", "options": ["He would be an interpreter.", "He would probably be working for someone else.", "He would live in the Gulf."], "answer": 1 },
+          { "q": "According to the twins, what mainly shaped their lives?", "options": ["their abilities", "their parents' wishes", "their circumstances"], "answer": 2 }
+        ]
+      },
+      "grammar": {
+        "title": "Mixed conditionals",
+        "explanation_en": "Mixed conditionals combine different times. (1) Past condition → present result: If + had + past participle, would + base verb (If I hadn't moved, I wouldn't be living abroad now). (2) Present / general condition → past result: If + past simple, would have + past participle (If I weren't so stubborn, I wouldn't have pursued it). Use \"were\" for all persons in formal English.",
+        "explanation_ar": "الشروط المختلطة بتخلط بين زمنين. النوع الأول: شرط في الماضي ونتيجته في الحاضر، والجملة بتبقى If وبعدها had والتصريف التالت، وبعدين would والفعل في شكله الأصلي. مثلاً If I hadn't moved, I wouldn't be living abroad now يعني \"لو مكنتش نقلت، مكنتش هبقى عايش برّه دلوقتي\". النوع التاني: صفة أو حالة موجودة طول الوقت أثرت على حاجة في الماضي، والجملة بتبقى If وبعدها ماضي بسيط، وبعدين would have والتصريف التالت. مثلاً If I weren't so stubborn, I wouldn't have tried يعني \"لو مكنتش عنيد كده، مكنتش حاولت\". وفي الإنجليزي الرسمي بنستخدم were مع كل الضماير.",
+        "examples": ["If I had learned to drive, I wouldn't need a taxi now.", "If she weren't so talented, she wouldn't have got the role.", "If we had booked earlier, we would be on the beach right now."],
+        "exercises": [
+          { "type": "choose", "q": "If I had studied medicine, I ___ a doctor now.", "options": ["would have been", "would be", "will be"], "answer": 1 },
+          { "type": "choose", "q": "If he ___ so shy, he would have spoken to her at the party.", "options": ["weren't", "hadn't been", "isn't"], "answer": 0 },
+          { "type": "choose", "q": "If you hadn't missed the flight, you ___ in Paris now.", "options": ["would be", "would have been", "were"], "answer": 0 },
+          { "type": "order", "q": "Put the words in order:", "words": ["If", "I had", "saved,", "I would", "be", "rich now"], "answer": "If I had saved, I would be rich now" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"الحكمة بأثر رجعي\" in English is...", "options": ["hindsight", "circumstance", "path"], "answer": 0 },
+        { "q": "If I hadn't eaten so much, I ___ sick now.", "options": ["wouldn't feel", "wouldn't have felt", "won't feel"], "answer": 0 },
+        { "q": "If she ___ afraid of flying, she would have visited us last year.", "options": ["weren't", "isn't", "won't be"], "answer": 0 },
+        { "q": "He decided to ___ his dream of becoming a pilot.", "options": ["pursue", "inevitably", "fluent"], "answer": 0 },
+        { "q": "Which is a mixed conditional?", "options": ["If it rains, I'll stay home.", "If I had taken the job, I'd be in Dubai now.", "If I were you, I'd go."], "answer": 1 }
+      ]
+    },
+    {
+      "id": "c1-u1-l3",
+      "order": 3,
+      "title_en": "Focusing with cleft sentences",
+      "title_ar": "التركيز بالجمل المشطورة",
+      "words": [
+        { "en": "consistency", "ar": "الاستمرارية / الثبات", "def": "doing something in the same way over time", "example": "Consistency is the key to success." },
+        { "en": "motivation", "ar": "الحافز / الدافع", "def": "the reason or desire to do something", "example": "I lost my motivation after a few weeks." },
+        { "en": "misconception", "ar": "فكرة غلط", "def": "a wrong belief about something", "example": "It's a common misconception that adults can't learn languages." },
+        { "en": "underestimate", "ar": "يستهين بـ", "def": "think something is smaller or less important than it is", "example": "Don't underestimate the power of sleep." },
+        { "en": "deliberate", "ar": "مقصود / متعمّد", "def": "done on purpose, with careful thought", "example": "Improvement needs deliberate practice." },
+        { "en": "breakthrough", "ar": "نقلة / إنجاز مهم", "def": "an important discovery or success", "example": "The breakthrough came after months of work." }
+      ],
+      "reading": {
+        "title": "What really makes you fluent",
+        "text": "Ask most learners why they haven't reached fluency, and they'll tell you it's a lack of talent. Research suggests otherwise. What separates successful learners from the rest is not ability but habits.\n\nOne common misconception is that you need long study sessions. In fact, it's consistency that matters most. What the brain needs is frequent, spaced exposure — twenty minutes every day is far more effective than three hours once a week. It was this discovery, made in memory research more than a century ago, that led to modern spaced-repetition apps.\n\nAnother factor learners underestimate is the role of output. Many people spend years listening and reading but rarely speak. What they often find, when they finally do, is that their passive knowledge is much larger than their active vocabulary. It's only through deliberate speaking and writing practice that this gap begins to close.\n\nMotivation, too, is widely misunderstood. What most people expect is to feel motivated first and then start studying. Psychologists argue that it usually works the other way round: it's action that creates motivation. Small daily wins build momentum, and momentum makes the next session easier.\n\nFinally, there's the plateau that many intermediate learners hit. What frustrates them is the feeling that they've stopped improving. But it's precisely at this stage that the breakthrough tends to come, provided they keep going and gradually challenge themselves with harder material. What doesn't work is waiting for the plateau to end by itself.",
+        "questions": [
+          { "q": "According to the text, what separates successful learners?", "options": ["talent", "habits", "long study sessions"], "answer": 1 },
+          { "q": "What do psychologists say about motivation?", "options": ["You must feel motivated before you start.", "Action creates motivation.", "Motivation can't be changed."], "answer": 1 },
+          { "q": "What should learners do when they hit a plateau?", "options": ["take a long break", "wait for it to end", "keep going and use harder material"], "answer": 2 }
+        ]
+      },
+      "grammar": {
+        "title": "Cleft sentences: It is... that / What... is...",
+        "explanation_en": "Cleft sentences split one idea into two parts to put focus on a particular element. \"It + be + focus + that/who...\" emphasises a person, thing, time or reason: It was Mona who called. \"What + clause + be + focus\" emphasises an action or idea: What I need is a holiday. / What she did was (to) resign.",
+        "explanation_ar": "الجمل المشطورة بنقسم فيها الفكرة لجزأين عشان نسلط الضوء على حتة معينة. النوع الأول بيبدأ بـ It is أو It was، وبعدها الحاجة اللي عايزين نركز عليها، وبعدها that أو who. مثلاً It was Mona who called يعني \"منى هي اللي اتصلت\" مش حد تاني. النوع التاني بيبدأ بـ What وبعدها جملة، وبعدها is أو was، وبعدها الحاجة اللي بنركز عليها: What I need is a holiday يعني \"اللي أنا محتاجه فعلاً هو أجازة\". ولو بنركز على فعل نقول What she did was resign.",
+        "examples": ["It's consistency that makes the difference.", "What surprised me was how friendly everyone was.", "It was in 2015 that the project started."],
+        "exercises": [
+          { "type": "choose", "q": "___ I really want is more free time.", "options": ["That", "What", "It"], "answer": 1 },
+          { "type": "choose", "q": "It was my brother ___ told me the news.", "options": ["who", "what", "which he"], "answer": 0 },
+          { "type": "choose", "q": "What he did ___ call the police.", "options": ["is", "was", "did"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["need", "What", "is", "practice", "you"], "answer": "What you need is practice" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"فكرة غلط\" in English is...", "options": ["misconception", "breakthrough", "motivation"], "answer": 0 },
+        { "q": "___ was the noise that woke me up.", "options": ["What", "It", "That"], "answer": 1 },
+        { "q": "What annoys me ___ people who talk during films.", "options": ["is", "it is", "are being"], "answer": 0 },
+        { "q": "Don't ___ how much time this project will take.", "options": ["underestimate", "deliberate", "consistency"], "answer": 0 },
+        { "q": "It's not the money ___ matters, it's the experience.", "options": ["what", "that", "who"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "c1-u1-l4",
+      "order": 4,
+      "title_en": "Idioms for the workplace",
+      "title_ar": "تعبيرات في الشغل",
+      "words": [
+        { "en": "on the same page", "ar": "فاهمين بعض / على نفس الموجة", "def": "agreeing and understanding the same thing", "example": "Let's make sure we're all on the same page." },
+        { "en": "cut corners", "ar": "يكروت / يستسهل", "def": "do something badly to save time or money", "example": "Never cut corners on safety." },
+        { "en": "go the extra mile", "ar": "يعمل أكتر من المطلوب", "def": "make more effort than expected", "example": "She always goes the extra mile for clients." },
+        { "en": "back to the drawing board", "ar": "نرجع لنقطة الصفر", "def": "start planning again after a failure", "example": "The idea failed, so it's back to the drawing board." },
+        { "en": "a steep learning curve", "ar": "حاجة صعبة في الأول ومحتاجة تتعلم بسرعة", "def": "a situation where you must learn a lot quickly", "example": "The new job had a steep learning curve." },
+        { "en": "touch base", "ar": "نتواصل / نطمّن على بعض", "def": "briefly contact someone to update each other", "example": "Let's touch base next week." }
+      ],
+      "reading": {
+        "title": "Lessons from a failed launch",
+        "text": "When our start-up launched its delivery app in Alexandria, we were convinced it would be an instant hit. We'd raised money, hired a talented team and worked around the clock. Three months later, fewer than two hundred people were using it regularly. Looking back, the warning signs were there from the beginning.\n\nThe first problem was that we were never really on the same page. The developers thought we were building a premium service; the marketing team was promoting it as the cheapest option in town. Nobody stopped to touch base and check that the message matched the product.\n\nThe second problem was pressure. Because we'd promised investors a launch date, we started to cut corners. Testing was rushed, and the first version crashed every time users tried to pay by card. Customers who had a bad first experience simply deleted the app.\n\nBut not everything went wrong. Our customer support team went the extra mile, personally calling every user who complained and offering free deliveries. Several of those users became our most loyal customers and gave us honest feedback that turned out to be invaluable.\n\nSo it was back to the drawing board. We spent two months interviewing users, rebuilt the payment system and chose a single, clear message. For most of us, it was a steep learning curve, but the relaunch a year later was a genuine success. The biggest lesson? Speed matters, but not as much as listening.",
+        "questions": [
+          { "q": "What was the first problem the team had?", "options": ["They had no money.", "Teams weren't aligned on what the product was.", "The app was too expensive."], "answer": 1 },
+          { "q": "What happened because they cut corners?", "options": ["The payment system crashed.", "They missed the launch date.", "Investors left."], "answer": 0 },
+          { "q": "What does the writer see as the biggest lesson?", "options": ["Launch as fast as possible.", "Listening matters more than speed.", "Never take investors' money."], "answer": 1 }
+        ]
+      },
+      "grammar": {
+        "title": "Using idioms naturally",
+        "explanation_en": "Idioms are fixed expressions: you usually can't change their words (say \"cut corners\", not \"cut edges\"). Many work idioms are informal-to-neutral — they suit meetings, emails to colleagues and conversation, but are less common in very formal reports. Idioms still follow normal grammar: the verb changes tense (we cut corners / we've been cutting corners) and pronouns fit in (I'll touch base with you).",
+        "explanation_ar": "التعبيرات الاصطلاحية جمل ثابتة، ومعناها مش بييجي من معنى كل كلمة لوحدها. فمينفعش تغيّر كلماتها، يعني بنقول cut corners ومنقولش cut edges. أغلب تعبيرات الشغل دي مناسبة للاجتماعات والإيميلات بين الزملاء والكلام العادي، لكن قليل ما تيجي في التقارير الرسمية أوي. وكمان التعبير بيمشي على قواعد الجرامر العادية: الفعل بيتصرّف في الزمن المناسب، زي we've been cutting corners، والضماير بتتحط في مكانها، زي I'll touch base with you.",
+        "examples": ["We need to get everyone on the same page before the meeting.", "They cut corners, and the building failed the inspection.", "I'll touch base with you after lunch."],
+        "exercises": [
+          { "type": "choose", "q": "The client rejected all our ideas, so it's back to the ___.", "options": ["drawing board", "drawing table", "starting board"], "answer": 0 },
+          { "type": "choose", "q": "Which idiom means \"make more effort than expected\"?", "options": ["cut corners", "go the extra mile", "touch base"], "answer": 1 },
+          { "type": "choose", "q": "Which context suits \"Let's touch base tomorrow\" best?", "options": ["a legal contract", "a message to a colleague", "an academic essay"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["same page", "We're", "on", "not", "the"], "answer": "We're not on the same page" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"يكروت / يستسهل\" is closest to...", "options": ["go the extra mile", "cut corners", "touch base"], "answer": 1 },
+        { "q": "Learning a new system in a week was a ___.", "options": ["steep learning curve", "drawing board", "same page"], "answer": 0 },
+        { "q": "Before we start, let's make sure we're all ___.", "options": ["on the same page", "cutting corners", "back to the drawing board"], "answer": 0 },
+        { "q": "She ___ the extra mile for every customer.", "options": ["goes", "makes", "does"], "answer": 0 },
+        { "q": "\"Touch base\" means...", "options": ["to start again", "to contact briefly for an update", "to work late"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "c1-u1-l5",
+      "order": 5,
+      "title_en": "Hedging and formal register",
+      "title_ar": "التحفّظ واللغة الرسمية",
+      "words": [
+        { "en": "tend to", "ar": "يميل إلى / غالباً بيـ", "def": "usually do or be something", "example": "Prices tend to rise in summer." },
+        { "en": "suggest", "ar": "يشير إلى", "def": "show that something is probably true", "example": "The data suggests a link between sleep and memory." },
+        { "en": "to some extent", "ar": "لحد ما / لدرجة ما", "def": "partly, not completely", "example": "I agree with you to some extent." },
+        { "en": "significant", "ar": "كبير / ملحوظ", "def": "large or important enough to notice", "example": "There was a significant increase in sales." },
+        { "en": "it could be argued", "ar": "ممكن يتقال إن", "def": "a formal way to introduce a possible view", "example": "It could be argued that the policy failed." },
+        { "en": "findings", "ar": "نتايج (بحث)", "def": "the results of research", "example": "The findings were published last month." }
+      ],
+      "reading": {
+        "title": "Social media and young people: what the research says",
+        "text": "Few topics generate as much public debate as the effect of social media on young people's mental health. Headlines frequently claim that platforms such as Instagram and TikTok are \"destroying\" a generation. The research, however, presents a considerably more nuanced picture.\n\nA number of large studies suggest that there is a link between heavy social media use and higher levels of anxiety and low self-esteem, particularly among teenage girls. Yet the size of this effect tends to be smaller than headlines imply. Moreover, most studies show correlation rather than causation: it is possible that young people who already feel anxious are more likely to spend time online, rather than the other way round.\n\nIt could also be argued that the type of use matters more than the amount. Passive scrolling and comparing oneself with others appear to be associated with lower well-being, whereas actively messaging friends or joining supportive communities may, to some extent, have a positive effect. For young people in rural areas or minority groups, online communities can provide a sense of belonging that is otherwise difficult to find.\n\nThe findings, taken together, would seem to indicate that simple bans are unlikely to be effective. Researchers generally recommend a more balanced approach: teaching digital literacy in schools, encouraging platforms to limit features that are designed to maximise screen time, and helping parents to discuss online experiences openly with their children rather than merely restricting access.\n\nIn short, while concerns about social media are by no means unfounded, the evidence does not appear to support the claim that it is the single, or even the main, cause of a mental health crisis among the young.",
+        "questions": [
+          { "q": "According to the text, how do headlines compare to the research?", "options": ["They are more extreme than the research.", "They are exactly the same.", "They underestimate the problem."], "answer": 0 },
+          { "q": "What does \"correlation rather than causation\" mean here?", "options": ["Social media definitely causes anxiety.", "The two are connected, but one may not cause the other.", "There is no connection at all."], "answer": 1 },
+          { "q": "What do researchers generally recommend?", "options": ["banning social media for teenagers", "a balanced approach including digital literacy", "ignoring the issue"], "answer": 1 }
+        ]
+      },
+      "grammar": {
+        "title": "Hedging: softening claims in formal English",
+        "explanation_en": "In academic and professional writing, we avoid sounding too certain. Hedging tools: modal verbs (may, might, could), verbs (suggest, appear to, seem to, tend to), adverbs (possibly, generally, arguably, to some extent), and impersonal phrases (It could be argued that..., It would seem that..., There is evidence to suggest that...). Compare: \"Social media causes anxiety.\" (too strong) vs. \"Social media may contribute to anxiety.\" (hedged).",
+        "explanation_ar": "في الكتابة الأكاديمية والرسمية بنحاول منبانش متأكدين زيادة عن اللزوم، وده اسمه التحفّظ (hedging). وفيه كذا أداة نعمل بيها ده. الأفعال الناقصة زي may و might و could. وأفعال زي suggest و appear to و seem to و tend to. وكلمات زي possibly و generally و arguably و to some extent. وكمان جمل محايدة زي It could be argued that... و It would seem that... قارن بين الجملتين: Social media causes anxiety فيها جزم زيادة، لكن Social media may contribute to anxiety أدق وأكثر احترافية.",
+        "examples": ["The results suggest that sleep improves memory.", "It could be argued that the policy was introduced too quickly.", "Younger employees tend to prefer flexible hours."],
+        "exercises": [
+          { "type": "choose", "q": "Which sentence is the most hedged?", "options": ["This proves the drug works.", "This may indicate that the drug is effective.", "The drug works."], "answer": 1 },
+          { "type": "choose", "q": "Prices ___ to rise during Ramadan.", "options": ["tend", "suggest", "argue"], "answer": 0 },
+          { "type": "choose", "q": "It ___ be argued that the plan was too ambitious.", "options": ["could", "does", "is"], "answer": 0 },
+          { "type": "order", "q": "Put the words in order:", "words": ["suggest", "The findings", "a link", "between", "the two"], "answer": "The findings suggest a link between the two" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"لحد ما\" in English is...", "options": ["to some extent", "significant", "findings"], "answer": 0 },
+        { "q": "Which word makes a claim softer?", "options": ["definitely", "arguably", "always"], "answer": 1 },
+        { "q": "The ___ of the study were surprising.", "options": ["findings", "tend", "suggest"], "answer": 0 },
+        { "q": "There was a ___ increase in unemployment last year.", "options": ["significant", "hedging", "extent"], "answer": 0 },
+        { "q": "Which is most appropriate in an academic essay?", "options": ["Everyone knows this is true.", "There is evidence to suggest that this is true.", "This is 100% true."], "answer": 1 }
+      ]
+    }
+  ]
+}

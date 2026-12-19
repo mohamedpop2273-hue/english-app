@@ -1,0 +1,404 @@
+{
+  "a1-u1-l1": {
+    "title": "First day in class",
+    "lines": [
+      { "who": "Teacher", "text": "Good morning! What's your name?" },
+      { "who": "Ali", "text": "Hello. My name is Ali." },
+      { "who": "Teacher", "text": "Nice to meet you, Ali. Where are you from?" },
+      { "who": "Ali", "text": "I'm from Tanta. It's a city in Egypt." },
+      { "who": "Teacher", "text": "How old are you?" },
+      { "who": "Ali", "text": "I'm nineteen years old." }
+    ],
+    "questions": [
+      { "q": "Where is Ali from?", "options": ["Cairo", "Tanta", "Aswan"], "answer": 1 },
+      { "q": "How old is Ali?", "options": ["18", "19", "20"], "answer": 1 }
+    ],
+    "dictation": ["My name is Ali.", "I'm from Tanta."]
+  },
+  "a1-u1-l2": {
+    "title": "A family photo",
+    "lines": [
+      { "who": "Sara", "text": "Is this your family?" },
+      { "who": "Karim", "text": "Yes. This is my mother and this is my father." },
+      { "who": "Sara", "text": "Who is this girl?" },
+      { "who": "Karim", "text": "That's my sister, Hana. She is twelve." },
+      { "who": "Sara", "text": "Do you have a brother?" },
+      { "who": "Karim", "text": "Yes, I have one brother. He is married and he has a baby." }
+    ],
+    "questions": [
+      { "q": "How old is Hana?", "options": ["10", "12", "20"], "answer": 1 },
+      { "q": "Karim's brother has...", "options": ["a baby", "two children", "no children"], "answer": 0 }
+    ],
+    "dictation": ["This is my mother.", "I have one brother."]
+  },
+  "a1-u1-l3": {
+    "title": "What time do you get up?",
+    "lines": [
+      { "who": "Nada", "text": "What time do you wake up?" },
+      { "who": "Omar", "text": "I wake up at six. I go to work at seven." },
+      { "who": "Nada", "text": "Wow, that's early! Do you eat breakfast?" },
+      { "who": "Omar", "text": "Yes, I eat bread and cheese and I drink tea." },
+      { "who": "Nada", "text": "When do you go home?" },
+      { "who": "Omar", "text": "I go home at four. Then I sleep for an hour!" }
+    ],
+    "questions": [
+      { "q": "What time does Omar go to work?", "options": ["at six", "at seven", "at four"], "answer": 1 },
+      { "q": "What does Omar drink in the morning?", "options": ["coffee", "milk", "tea"], "answer": 2 }
+    ],
+    "dictation": ["I wake up at six.", "I go home at four."]
+  },
+  "a1-u1-l4": {
+    "title": "At a restaurant",
+    "lines": [
+      { "who": "Waiter", "text": "Hello! What would you like?" },
+      { "who": "Mai", "text": "I'd like chicken and rice, please." },
+      { "who": "Waiter", "text": "Do you want vegetables too?" },
+      { "who": "Mai", "text": "No, thank you. I don't like vegetables." },
+      { "who": "Waiter", "text": "Something to drink?" },
+      { "who": "Mai", "text": "Orange juice, please. I'm very hungry!" }
+    ],
+    "questions": [
+      { "q": "What does Mai order?", "options": ["fish and rice", "chicken and rice", "pizza"], "answer": 1 },
+      { "q": "What does she drink?", "options": ["tea", "water", "orange juice"], "answer": 2 }
+    ],
+    "dictation": ["I don't like vegetables.", "I'm very hungry."]
+  },
+  "a1-u1-l5": {
+    "title": "A new friend",
+    "lines": [
+      { "who": "Lina", "text": "Where do you live, Hassan?" },
+      { "who": "Hassan", "text": "I live in Giza, near the pyramids." },
+      { "who": "Lina", "text": "Cool! What do you do?" },
+      { "who": "Hassan", "text": "I'm a student. I study computers." },
+      { "who": "Lina", "text": "What do you do at the weekend?" },
+      { "who": "Hassan", "text": "I usually play football. Do you like football?" },
+      { "who": "Lina", "text": "No, I don't. I like music." }
+    ],
+    "questions": [
+      { "q": "What does Hassan study?", "options": ["music", "computers", "football"], "answer": 1 },
+      { "q": "Does Lina like football?", "options": ["Yes, she does.", "No, she doesn't."], "answer": 1 }
+    ],
+    "dictation": ["Where do you live?", "I usually play football."]
+  },
+
+  "a2-u1-l1": {
+    "title": "Buying shoes",
+    "lines": [
+      { "who": "Assistant", "text": "Hi there. Can I help you?" },
+      { "who": "Youssef", "text": "Yes, I'm looking for running shoes. How much are these?" },
+      { "who": "Assistant", "text": "They're nine hundred pounds, but there's a twenty percent discount today." },
+      { "who": "Youssef", "text": "Great. Do you have them in size forty-three?" },
+      { "who": "Assistant", "text": "Let me check... Yes, we do. Would you like to try them on?" },
+      { "who": "Youssef", "text": "Yes, please. Can I pay by card?" },
+      { "who": "Assistant", "text": "Of course. Don't forget to keep your receipt." }
+    ],
+    "questions": [
+      { "q": "What size does Youssef need?", "options": ["42", "43", "44"], "answer": 1 },
+      { "q": "Why are the shoes cheaper today?", "options": ["They are old.", "There is a discount.", "They are a small size."], "answer": 1 }
+    ],
+    "dictation": ["How much are these shoes?", "Can I pay by card?"]
+  },
+  "a2-u1-l2": {
+    "title": "How was your weekend?",
+    "lines": [
+      { "who": "Reem", "text": "Hi Adam! How was your weekend?" },
+      { "who": "Adam", "text": "It was great, thanks. I visited my cousins in Ismailia." },
+      { "who": "Reem", "text": "Nice! What did you do there?" },
+      { "who": "Adam", "text": "We walked by the canal and had fish for lunch. What about you?" },
+      { "who": "Reem", "text": "I stayed at home. I was really tired, so I watched films all day." },
+      { "who": "Adam", "text": "That sounds relaxing too!" }
+    ],
+    "questions": [
+      { "q": "Where did Adam go?", "options": ["Alexandria", "Ismailia", "Luxor"], "answer": 1 },
+      { "q": "Why did Reem stay at home?", "options": ["She was ill.", "She was tired.", "It was raining."], "answer": 1 }
+    ],
+    "dictation": ["I visited my cousins.", "I stayed at home on Saturday."]
+  },
+  "a2-u1-l3": {
+    "title": "A holiday in Dahab",
+    "lines": [
+      { "who": "Mona", "text": "You look happy! Where did you go on holiday?" },
+      { "who": "Ziad", "text": "I went to Dahab with my friends. We took the bus from Cairo." },
+      { "who": "Mona", "text": "How long did it take?" },
+      { "who": "Ziad", "text": "About nine hours. It was long, but the sea was amazing." },
+      { "who": "Mona", "text": "Did you go diving?" },
+      { "who": "Ziad", "text": "Yes! I saw beautiful fish. I took a lot of photos." }
+    ],
+    "questions": [
+      { "q": "How did Ziad travel to Dahab?", "options": ["by plane", "by bus", "by car"], "answer": 1 },
+      { "q": "How long was the trip?", "options": ["about five hours", "about nine hours", "two days"], "answer": 1 }
+    ],
+    "dictation": ["We took the bus from Cairo.", "I saw beautiful fish."]
+  },
+  "a2-u1-l4": {
+    "title": "Plans for Eid",
+    "lines": [
+      { "who": "Heba", "text": "What are you going to do for Eid?" },
+      { "who": "Tamer", "text": "I'm going to visit my grandparents in the village." },
+      { "who": "Heba", "text": "Are you going to stay there long?" },
+      { "who": "Tamer", "text": "Just three days. Then I'm going to start a new job." },
+      { "who": "Heba", "text": "Congratulations! I'm not going to travel. I'm going to save money for a course." },
+      { "who": "Tamer", "text": "That's a good plan." }
+    ],
+    "questions": [
+      { "q": "How long is Tamer going to stay in the village?", "options": ["one day", "three days", "a week"], "answer": 1 },
+      { "q": "Why isn't Heba going to travel?", "options": ["She is going to save money.", "She is working.", "She is ill."], "answer": 0 }
+    ],
+    "dictation": ["I'm going to visit my grandparents.", "I'm going to start a new job."]
+  },
+  "a2-u1-l5": {
+    "title": "Choosing a flat",
+    "lines": [
+      { "who": "Nour", "text": "So, which flat do you prefer, the one in Maadi or the one in Nasr City?" },
+      { "who": "Sherif", "text": "The Maadi flat is quieter and it's nearer to my work." },
+      { "who": "Nour", "text": "But it's more expensive, right?" },
+      { "who": "Sherif", "text": "Yes, a little. The Nasr City flat is bigger and cheaper, but the traffic there is worse." },
+      { "who": "Nour", "text": "I think the quietest place is the best for you." },
+      { "who": "Sherif", "text": "I agree. I'll choose Maadi." }
+    ],
+    "questions": [
+      { "q": "Which flat is bigger?", "options": ["the Maadi flat", "the Nasr City flat"], "answer": 1 },
+      { "q": "Which flat does Sherif choose?", "options": ["Maadi", "Nasr City", "neither"], "answer": 0 }
+    ],
+    "dictation": ["It's nearer to my work.", "The traffic there is worse."]
+  },
+
+  "b1-u1-l1": {
+    "title": "Catching up with an old friend",
+    "lines": [
+      { "who": "Rana", "text": "Mahmoud! I haven't seen you for ages. Are you still working at the bank?" },
+      { "who": "Mahmoud", "text": "No, I left two years ago. I've been at a tech start-up since then." },
+      { "who": "Rana", "text": "Really? What do you do there?" },
+      { "who": "Mahmoud", "text": "I'm in charge of customer support. I've hired a team of eight people." },
+      { "who": "Rana", "text": "That's impressive. Have you ever thought about going back to banking?" },
+      { "who": "Mahmoud", "text": "Not really. The salary was better, but I've learned much more at the start-up." }
+    ],
+    "questions": [
+      { "q": "When did Mahmoud leave the bank?", "options": ["last month", "two years ago", "five years ago"], "answer": 1 },
+      { "q": "Why does he prefer the start-up?", "options": ["The salary is higher.", "He has learned more.", "It's closer to home."], "answer": 1 }
+    ],
+    "dictation": ["I haven't seen you for ages.", "I've learned much more at the start-up."]
+  },
+  "b1-u1-l2": {
+    "title": "Should students wear uniforms?",
+    "lines": [
+      { "who": "Host", "text": "Today's question: should university students wear uniforms? Karim, what do you think?" },
+      { "who": "Karim", "text": "In my opinion, they should. It saves money, and nobody feels embarrassed about their clothes." },
+      { "who": "Host", "text": "Salma, do you agree?" },
+      { "who": "Salma", "text": "Not really. I think students are adults. They should be free to choose." },
+      { "who": "Karim", "text": "That's a fair point, but uniforms also make people feel equal." },
+      { "who": "Salma", "text": "Maybe in schools, but I don't think universities should force anyone." }
+    ],
+    "questions": [
+      { "q": "What is one advantage of uniforms, according to Karim?", "options": ["They look nice.", "They save money.", "They are comfortable."], "answer": 1 },
+      { "q": "What is Salma's main argument?", "options": ["Uniforms are expensive.", "Students are adults and should choose.", "Uniforms are ugly."], "answer": 1 }
+    ],
+    "dictation": ["In my opinion, they should.", "I don't think universities should force anyone."]
+  },
+  "b1-u1-l3": {
+    "title": "A strange night",
+    "lines": [
+      { "who": "Laila", "text": "You won't believe what happened to me last night." },
+      { "who": "Hany", "text": "What? Tell me!" },
+      { "who": "Laila", "text": "I was walking home from the metro when the electricity went off in the whole street." },
+      { "who": "Hany", "text": "That must have been scary." },
+      { "who": "Laila", "text": "A bit! While I was looking for my phone, a cat jumped out in front of me. I screamed so loudly that a neighbour opened his window." },
+      { "who": "Hany", "text": "That's hilarious!" }
+    ],
+    "questions": [
+      { "q": "What was Laila doing when the electricity went off?", "options": ["She was sleeping.", "She was walking home.", "She was cooking."], "answer": 1 },
+      { "q": "What made her scream?", "options": ["a cat", "a neighbour", "her phone"], "answer": 0 }
+    ],
+    "dictation": ["I was walking home from the metro.", "A cat jumped out in front of me."]
+  },
+  "b1-u1-l4": {
+    "title": "Exam advice",
+    "lines": [
+      { "who": "Student", "text": "I'm really worried about the exam next week." },
+      { "who": "Teacher", "text": "Don't worry. If you review a little every day, you'll be fine." },
+      { "who": "Student", "text": "What if I forget everything on the day?" },
+      { "who": "Teacher", "text": "You won't forget if you sleep well the night before. Unless you stay up all night, your brain will remember." },
+      { "who": "Student", "text": "OK. And if I don't understand a question?" },
+      { "who": "Teacher", "text": "If that happens, skip it and come back later." }
+    ],
+    "questions": [
+      { "q": "What does the teacher advise the student to do every day?", "options": ["review a little", "study all night", "do nothing"], "answer": 0 },
+      { "q": "What should the student do if he doesn't understand a question?", "options": ["leave the exam", "skip it and come back later", "ask a friend"], "answer": 1 }
+    ],
+    "dictation": ["If you review every day, you'll be fine.", "Skip it and come back later."]
+  },
+  "b1-u1-l5": {
+    "title": "A phone call at work",
+    "lines": [
+      { "who": "Receptionist", "text": "Good morning, Nile Travel. How can I help you?" },
+      { "who": "Caller", "text": "Hello. Could I speak to Mr. Samir, please?" },
+      { "who": "Receptionist", "text": "I'm afraid he's in a meeting. Would you like to leave a message?" },
+      { "who": "Caller", "text": "Yes, please. Could you ask him to call me back this afternoon? My name is Dalia Fouad." },
+      { "who": "Receptionist", "text": "Of course. Would you mind spelling your surname?" },
+      { "who": "Caller", "text": "Not at all. F-O-U-A-D. Thank you so much, I really appreciate it." }
+    ],
+    "questions": [
+      { "q": "Why can't Mr. Samir answer?", "options": ["He's on holiday.", "He's in a meeting.", "He's ill."], "answer": 1 },
+      { "q": "What does Dalia want?", "options": ["a refund", "Mr. Samir to call her back", "a new booking"], "answer": 1 }
+    ],
+    "dictation": ["Could I speak to Mr. Samir, please?", "Would you like to leave a message?"]
+  },
+
+  "b2-u1-l1": {
+    "title": "Interview practice",
+    "lines": [
+      { "who": "Interviewer", "text": "Could you tell me about a challenge you've faced at work?" },
+      { "who": "Candidate", "text": "Sure. Last year our team lost its biggest client, and I was responsible for winning them back." },
+      { "who": "Interviewer", "text": "What did you do?" },
+      { "who": "Candidate", "text": "I'd been working with them for three years, so I arranged a meeting and listened to their complaints. We changed our process completely." },
+      { "who": "Interviewer", "text": "And the outcome?" },
+      { "who": "Candidate", "text": "They signed a new contract within two months, and it was even bigger than the first one." }
+    ],
+    "questions": [
+      { "q": "What was the candidate's challenge?", "options": ["finding a new job", "winning back a lost client", "training new staff"], "answer": 1 },
+      { "q": "What was the final outcome?", "options": ["The client left.", "The client signed a bigger contract.", "The candidate was promoted."], "answer": 1 }
+    ],
+    "dictation": ["I was responsible for winning them back.", "They signed a new contract within two months."]
+  },
+  "b2-u1-l2": {
+    "title": "A podcast about smartphones",
+    "lines": [
+      { "who": "Host", "text": "Welcome back. Today we're asking: are we too dependent on our phones?" },
+      { "who": "Guest", "text": "Well, a recent study found that the average person checks their phone over a hundred times a day." },
+      { "who": "Host", "text": "That's incredible. Why is it so hard to stop?" },
+      { "who": "Guest", "text": "Many apps are designed to keep us scrolling. Notifications are sent constantly to pull us back." },
+      { "who": "Host", "text": "So what can people do?" },
+      { "who": "Guest", "text": "Simple things help. Turn off notifications, and keep your phone out of the bedroom at night." }
+    ],
+    "questions": [
+      { "q": "How often does the average person check their phone, according to the study?", "options": ["about ten times a day", "over a hundred times a day", "once an hour"], "answer": 1 },
+      { "q": "What does the guest recommend?", "options": ["buying a new phone", "turning off notifications", "using more apps"], "answer": 1 }
+    ],
+    "dictation": ["Many apps are designed to keep us scrolling.", "Notifications are sent constantly."]
+  },
+  "b2-u1-l3": {
+    "title": "A debate on fast fashion",
+    "lines": [
+      { "who": "Moderator", "text": "Our topic tonight is fast fashion. Nadine, you're against it." },
+      { "who": "Nadine", "text": "Yes. Although cheap clothes seem convenient, they create huge amounts of waste." },
+      { "who": "Moderator", "text": "Amr, how would you respond?" },
+      { "who": "Amr", "text": "I understand the environmental concerns. However, for many families, cheap clothing is a necessity, not a choice." },
+      { "who": "Nadine", "text": "That's true, but despite the low prices, people end up buying more and spending more overall." },
+      { "who": "Amr", "text": "Perhaps. Whereas wealthy people can choose quality, poorer families often can't." }
+    ],
+    "questions": [
+      { "q": "What is Nadine's main argument?", "options": ["Fast fashion creates waste.", "Clothes are too expensive.", "Fashion is boring."], "answer": 0 },
+      { "q": "What point does Amr make?", "options": ["Cheap clothes are a necessity for many families.", "Fast fashion is good for the environment.", "Everyone should buy quality clothes."], "answer": 0 }
+    ],
+    "dictation": ["Although cheap clothes seem convenient, they create waste.", "However, cheap clothing is a necessity."]
+  },
+  "b2-u1-l4": {
+    "title": "If only...",
+    "lines": [
+      { "who": "Farida", "text": "I can't believe I missed the flight to Istanbul." },
+      { "who": "Adel", "text": "What happened?" },
+      { "who": "Farida", "text": "I left home late. If I had left an hour earlier, I wouldn't have got stuck in traffic." },
+      { "who": "Adel", "text": "That's awful. Did you lose the ticket?" },
+      { "who": "Farida", "text": "Yes. I wish I had bought the flexible ticket. It would have cost only a bit more." },
+      { "who": "Adel", "text": "Well, now you know for next time." }
+    ],
+    "questions": [
+      { "q": "Why did Farida miss her flight?", "options": ["She forgot her passport.", "She left late and got stuck in traffic.", "The flight was cancelled."], "answer": 1 },
+      { "q": "What does she regret?", "options": ["not buying a flexible ticket", "choosing Istanbul", "travelling alone"], "answer": 0 }
+    ],
+    "dictation": ["If I had left earlier, I wouldn't have missed it.", "I wish I had bought the flexible ticket."]
+  },
+  "b2-u1-l5": {
+    "title": "Office news",
+    "lines": [
+      { "who": "Ayman", "text": "Did you hear what the manager said in the meeting?" },
+      { "who": "Salma", "text": "No, I was out. What did she say?" },
+      { "who": "Ayman", "text": "She said the company was opening a new branch in Dubai next year." },
+      { "who": "Salma", "text": "Really? Did she say who would go?" },
+      { "who": "Ayman", "text": "She told us that they would choose two people from our team. She also warned us not to share the news yet." },
+      { "who": "Salma", "text": "Then maybe you shouldn't have told me!" }
+    ],
+    "questions": [
+      { "q": "What did the manager announce?", "options": ["a new branch in Dubai", "salary increases", "a new manager"], "answer": 0 },
+      { "q": "What did she warn the team about?", "options": ["not to be late", "not to share the news yet", "not to travel"], "answer": 1 }
+    ],
+    "dictation": ["She said the company was opening a new branch.", "She warned us not to share the news."]
+  },
+
+  "c1-u1-l1": {
+    "title": "A lecture on urban planning",
+    "lines": [
+      { "who": "Lecturer", "text": "Seldom in modern history has a single city grown as rapidly as Cairo did in the second half of the twentieth century." },
+      { "who": "Lecturer", "text": "Not only did the population triple, but informal neighbourhoods expanded far faster than planners could respond." },
+      { "who": "Lecturer", "text": "Only in the last two decades have governments begun to treat these areas as part of the city rather than a problem to be removed." },
+      { "who": "Lecturer", "text": "Under no circumstances, many researchers argue, should residents be relocated without genuine consultation." },
+      { "who": "Lecturer", "text": "Little did early planners realise how resilient these communities would prove to be." }
+    ],
+    "questions": [
+      { "q": "What happened to Cairo's population, according to the lecturer?", "options": ["It doubled.", "It tripled.", "It fell."], "answer": 1 },
+      { "q": "What do many researchers insist on?", "options": ["removing informal areas quickly", "genuine consultation before relocating residents", "building a new capital"], "answer": 1 }
+    ],
+    "dictation": ["Not only did the population triple, but the city expanded.", "Little did early planners realise how resilient they were."]
+  },
+  "c1-u1-l2": {
+    "title": "Career crossroads",
+    "lines": [
+      { "who": "Interviewer", "text": "You trained as a doctor but now run a food company. How did that happen?" },
+      { "who": "Guest", "text": "Honestly, if I hadn't burned out during my residency, I'd probably still be in a hospital today." },
+      { "who": "Interviewer", "text": "Do you ever regret leaving medicine?" },
+      { "who": "Guest", "text": "Sometimes. But if I weren't so impatient by nature, I wouldn't have taken the risk of starting a business at all." },
+      { "who": "Interviewer", "text": "And if you could go back?" },
+      { "who": "Guest", "text": "In hindsight, I'd make the same choice, but I'd ask for help much sooner." }
+    ],
+    "questions": [
+      { "q": "Why did the guest leave medicine?", "options": ["He was fired.", "He burned out.", "He moved abroad."], "answer": 1 },
+      { "q": "What would he do differently?", "options": ["stay in medicine", "ask for help sooner", "never start a business"], "answer": 1 }
+    ],
+    "dictation": ["If I hadn't burned out, I'd still be in a hospital.", "In hindsight, I'd make the same choice."]
+  },
+  "c1-u1-l3": {
+    "title": "Advice from a polyglot",
+    "lines": [
+      { "who": "Host", "text": "You speak seven languages. What's your secret?" },
+      { "who": "Guest", "text": "There isn't really a secret. What makes the difference is showing up every single day, even for ten minutes." },
+      { "who": "Host", "text": "Surely talent plays a role?" },
+      { "who": "Guest", "text": "It's habits, not talent, that separate people who succeed. What most learners underestimate is how much they need to speak, even badly, from day one." },
+      { "who": "Host", "text": "And when you feel stuck?" },
+      { "who": "Guest", "text": "It's exactly then that you should push yourself with something slightly too difficult." }
+    ],
+    "questions": [
+      { "q": "According to the guest, what makes the difference?", "options": ["talent", "studying every day", "living abroad"], "answer": 1 },
+      { "q": "What should you do when you feel stuck?", "options": ["take a long break", "try something slightly too difficult", "change languages"], "answer": 1 }
+    ],
+    "dictation": ["What makes the difference is showing up every day.", "It's habits, not talent, that separate people."]
+  },
+  "c1-u1-l4": {
+    "title": "Project kick-off",
+    "lines": [
+      { "who": "Manager", "text": "Before we dive in, I want to make sure we're all on the same page about the deadline." },
+      { "who": "Designer", "text": "Realistically, it's tight. We'll need to be careful not to cut corners on testing." },
+      { "who": "Manager", "text": "Agreed. Kareem, I know the new software has a steep learning curve for you." },
+      { "who": "Kareem", "text": "It does, but I'm getting there. I'll touch base with the developers tomorrow." },
+      { "who": "Manager", "text": "Great. And if the client rejects the first draft, it's back to the drawing board, so let's go the extra mile now." }
+    ],
+    "questions": [
+      { "q": "What is the designer worried about?", "options": ["the budget", "cutting corners on testing", "the client's location"], "answer": 1 },
+      { "q": "What will Kareem do tomorrow?", "options": ["start a new project", "touch base with the developers", "take a day off"], "answer": 1 }
+    ],
+    "dictation": ["We need to make sure we're all on the same page.", "Let's go the extra mile now."]
+  },
+  "c1-u1-l5": {
+    "title": "Presenting research findings",
+    "lines": [
+      { "who": "Researcher", "text": "Our findings suggest that remote work may, to some extent, improve productivity for certain roles." },
+      { "who": "Researcher", "text": "However, it would seem that the effect is far from universal. Junior employees, in particular, tend to report feeling isolated." },
+      { "who": "Researcher", "text": "It could be argued that the benefits depend less on location than on how well teams communicate." },
+      { "who": "Researcher", "text": "Further research is clearly needed before any firm conclusions can be drawn." }
+    ],
+    "questions": [
+      { "q": "Which group tends to feel isolated?", "options": ["managers", "junior employees", "freelancers"], "answer": 1 },
+      { "q": "What does the researcher conclude?", "options": ["Remote work is always better.", "More research is needed.", "Offices should close."], "answer": 1 }
+    ],
+    "dictation": ["Our findings suggest that remote work may improve productivity.", "Further research is clearly needed."]
+  }
+}

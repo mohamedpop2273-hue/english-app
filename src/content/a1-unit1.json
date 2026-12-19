@@ -1,0 +1,219 @@
+{
+  "id": "a1-u1",
+  "level": "A1",
+  "order": 1,
+  "title_en": "Hello and Daily Life",
+  "title_ar": "أهلاً والحياة اليومية",
+  "lessons": [
+    {
+      "id": "a1-u1-l1",
+      "order": 1,
+      "title_en": "Nice to meet you",
+      "title_ar": "اتشرفت بمعرفتك",
+      "words": [
+        { "en": "name", "ar": "اسم", "def": "what people call you", "example": "My name is Sara." },
+        { "en": "student", "ar": "طالب / طالبة", "def": "a person who studies", "example": "I am a student." },
+        { "en": "friend", "ar": "صاحب / صاحبة", "def": "a person you like and know well", "example": "Omar is my friend." },
+        { "en": "from", "ar": "من (بلد)", "def": "the place you come from", "example": "I am from Egypt." },
+        { "en": "city", "ar": "مدينة", "def": "a big town", "example": "Cairo is a big city." },
+        { "en": "years old", "ar": "عنده ... سنة", "def": "your age", "example": "I am 20 years old." }
+      ],
+      "reading": {
+        "title": "Meet Sara",
+        "text": "Hello! My name is Sara. I am 20 years old. I am from Egypt. I live in Alexandria. It is a big city by the sea. I am a student at the university. My friend is Omar. He is from Cairo. He is 21 years old. We are in the same class. Omar is funny and kind. We are good friends.",
+        "questions": [
+          { "q": "Where is Sara from?", "options": ["Cairo", "Egypt", "the sea"], "answer": 1 },
+          { "q": "How old is Omar?", "options": ["20", "21", "22"], "answer": 1 },
+          { "q": "Sara and Omar are...", "options": ["teachers", "brothers", "good friends"], "answer": 2 }
+        ]
+      },
+      "grammar": {
+        "title": "The verb \"to be\": am / is / are",
+        "explanation_en": "Use \"am\" with I, \"is\" with he / she / it, and \"are\" with you / we / they. We often shorten them: I'm, he's, you're.",
+        "explanation_ar": "في الإنجليزي لازم نحط فعل \"يكون\" في الجملة، حتى لو في العربي مش بنقوله. مع I بنقول am، ومع he و she و it بنقول is، ومع you و we و they بنقول are. يعني \"أنا طالب\" تبقى I am a student.",
+        "examples": ["I am a student.", "She is from Cairo.", "We are friends."],
+        "exercises": [
+          { "type": "choose", "q": "I ___ from Egypt.", "options": ["am", "is", "are"], "answer": 0 },
+          { "type": "choose", "q": "Omar ___ my friend.", "options": ["am", "is", "are"], "answer": 1 },
+          { "type": "choose", "q": "They ___ students.", "options": ["am", "is", "are"], "answer": 2 },
+          { "type": "order", "q": "Put the words in order:", "words": ["name", "My", "Sara", "is"], "answer": "My name is Sara" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"صاحب\" in English is...", "options": ["friend", "city", "name"], "answer": 0 },
+        { "q": "She ___ 20 years old.", "options": ["am", "is", "are"], "answer": 1 },
+        { "q": "Choose the correct sentence.", "options": ["I student.", "I am a student.", "I is a student."], "answer": 1 },
+        { "q": "Cairo is a big ___.", "options": ["city", "friend", "student"], "answer": 0 },
+        { "q": "You ___ my friend.", "options": ["am", "is", "are"], "answer": 2 }
+      ]
+    },
+    {
+      "id": "a1-u1-l2",
+      "order": 2,
+      "title_en": "My family",
+      "title_ar": "عيلتي",
+      "words": [
+        { "en": "mother", "ar": "أم / ماما", "def": "your female parent", "example": "My mother is a doctor." },
+        { "en": "father", "ar": "أب / بابا", "def": "your male parent", "example": "My father works in a bank." },
+        { "en": "brother", "ar": "أخ", "def": "a boy with the same parents as you", "example": "I have one brother." },
+        { "en": "sister", "ar": "أخت", "def": "a girl with the same parents as you", "example": "My sister is ten." },
+        { "en": "married", "ar": "متجوز / متجوزة", "def": "having a husband or wife", "example": "My brother is married." },
+        { "en": "children", "ar": "أطفال / عيال", "def": "young people; sons and daughters", "example": "They have two children." }
+      ],
+      "reading": {
+        "title": "Ahmed's family",
+        "text": "My name is Ahmed. I have a big family. My father is a teacher and my mother is a nurse. I have one brother and two sisters. My brother, Karim, is 25. He is married and he has two children. My sisters are Mona and Laila. They are students. We live in Giza. On Friday, we all have lunch together at my grandmother's house.",
+        "questions": [
+          { "q": "What is Ahmed's mother's job?", "options": ["teacher", "nurse", "student"], "answer": 1 },
+          { "q": "How many sisters does Ahmed have?", "options": ["one", "two", "three"], "answer": 1 },
+          { "q": "Karim has...", "options": ["no children", "one child", "two children"], "answer": 2 }
+        ]
+      },
+      "grammar": {
+        "title": "have / has + my, your, his, her",
+        "explanation_en": "Use \"have\" with I / you / we / they and \"has\" with he / she / it. Possessive words come before the noun: my, your, his, her, our, their.",
+        "explanation_ar": "عشان تقول \"عندي\" بنستخدم have مع I و you و we و they، وبنستخدم has مع he و she و it. وعشان تقول \"بتاعي\" أو \"بتاعه\" بنحط الكلمة قبل الاسم: my (بتاعي)، your (بتاعك)، his (بتاعه)، her (بتاعها). يعني \"أخويا\" تبقى my brother.",
+        "examples": ["I have two sisters.", "She has a brother.", "His father is a teacher."],
+        "exercises": [
+          { "type": "choose", "q": "My brother ___ two children.", "options": ["have", "has"], "answer": 1 },
+          { "type": "choose", "q": "We ___ a big family.", "options": ["have", "has"], "answer": 0 },
+          { "type": "choose", "q": "Mona is ___ sister. (أخت أحمد)", "options": ["his", "her", "my"], "answer": 0 },
+          { "type": "order", "q": "Put the words in order:", "words": ["have", "I", "brother", "one"], "answer": "I have one brother" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"أخت\" in English is...", "options": ["brother", "sister", "mother"], "answer": 1 },
+        { "q": "She ___ a car.", "options": ["have", "has"], "answer": 1 },
+        { "q": "\"His mother\" means...", "options": ["مامتها", "مامته", "مامتي"], "answer": 1 },
+        { "q": "My brother is ___. He has a wife.", "options": ["married", "children", "student"], "answer": 0 },
+        { "q": "They ___ three children.", "options": ["have", "has"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "a1-u1-l3",
+      "order": 3,
+      "title_en": "My day",
+      "title_ar": "يومي",
+      "words": [
+        { "en": "wake up", "ar": "يصحى من النوم", "def": "stop sleeping", "example": "I wake up at 7." },
+        { "en": "breakfast", "ar": "فطار", "def": "the first meal of the day", "example": "I eat breakfast at home." },
+        { "en": "work", "ar": "شغل / يشتغل", "def": "a job; to do a job", "example": "She works in an office." },
+        { "en": "go home", "ar": "يروّح البيت", "def": "return to your house", "example": "I go home at 5." },
+        { "en": "every day", "ar": "كل يوم", "def": "on all days", "example": "I drink tea every day." },
+        { "en": "sleep", "ar": "ينام", "def": "rest with your eyes closed at night", "example": "I sleep at 11." }
+      ],
+      "reading": {
+        "title": "Youssef's day",
+        "text": "Youssef wakes up at 6:30 every day. He drinks tea and eats breakfast with his family. He takes the metro to work. He works in a phone shop in downtown Cairo. He has lunch at 2. He goes home at 6. In the evening, he watches football or plays games with his friends. He sleeps at 11.",
+        "questions": [
+          { "q": "What time does Youssef wake up?", "options": ["6:00", "6:30", "7:30"], "answer": 1 },
+          { "q": "How does he go to work?", "options": ["by car", "by bus", "by metro"], "answer": 2 },
+          { "q": "Where does he work?", "options": ["in a phone shop", "in a bank", "in a school"], "answer": 0 }
+        ]
+      },
+      "grammar": {
+        "title": "Present simple: I work / he works",
+        "explanation_en": "Use the present simple for habits and routines. Add -s or -es to the verb with he / she / it: he works, she watches, it goes.",
+        "explanation_ar": "المضارع البسيط بنستخدمه للحاجات اللي بنعملها على طول، زي روتين كل يوم. الفعل بيفضل زي ما هو مع I و you و we و they. أما مع he و she و it فبنزود s في آخر الفعل: he works، she sleeps. ولو الفعل آخره ch أو sh أو o بنزود es: watches، goes.",
+        "examples": ["I wake up at 7.", "He works in a shop.", "She watches TV in the evening."],
+        "exercises": [
+          { "type": "choose", "q": "She ___ at 7 every day.", "options": ["wake up", "wakes up"], "answer": 1 },
+          { "type": "choose", "q": "I ___ tea in the morning.", "options": ["drink", "drinks"], "answer": 0 },
+          { "type": "choose", "q": "He ___ TV at night.", "options": ["watch", "watchs", "watches"], "answer": 2 },
+          { "type": "order", "q": "Put the words in order:", "words": ["home", "goes", "He", "at 6"], "answer": "He goes home at 6" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"فطار\" in English is...", "options": ["lunch", "breakfast", "sleep"], "answer": 1 },
+        { "q": "My father ___ in a bank.", "options": ["work", "works"], "answer": 1 },
+        { "q": "We ___ at 11 pm.", "options": ["sleep", "sleeps"], "answer": 0 },
+        { "q": "\"every day\" means...", "options": ["كل يوم", "النهارده", "بكرة"], "answer": 0 },
+        { "q": "She ___ to school by bus.", "options": ["go", "gos", "goes"], "answer": 2 }
+      ]
+    },
+    {
+      "id": "a1-u1-l4",
+      "order": 4,
+      "title_en": "Food I like",
+      "title_ar": "الأكل اللي بحبه",
+      "words": [
+        { "en": "like", "ar": "يحب (حاجة)", "def": "think something is nice", "example": "I like pizza." },
+        { "en": "rice", "ar": "رز", "def": "small white grains we cook and eat", "example": "We eat rice with chicken." },
+        { "en": "chicken", "ar": "فراخ", "def": "a bird we eat as meat", "example": "My mother cooks chicken on Friday." },
+        { "en": "vegetables", "ar": "خضار", "def": "plants we eat, like carrots", "example": "Vegetables are good for you." },
+        { "en": "sweet", "ar": "مسكّر / حلو الطعم", "def": "with a sugar taste", "example": "Basbousa is very sweet." },
+        { "en": "hungry", "ar": "جعان", "def": "wanting food", "example": "I am hungry. Let's eat!" }
+      ],
+      "reading": {
+        "title": "Nour likes koshari",
+        "text": "Nour loves Egyptian food. Her favourite food is koshari. She eats it every week with her friends. She likes rice and vegetables, but she doesn't like fish. Her brother Ali likes fish a lot. He doesn't like vegetables. For dessert, they both like basbousa because it is very sweet. They don't drink coffee. They drink tea.",
+        "questions": [
+          { "q": "What is Nour's favourite food?", "options": ["fish", "koshari", "basbousa"], "answer": 1 },
+          { "q": "Ali doesn't like...", "options": ["fish", "vegetables", "basbousa"], "answer": 1 },
+          { "q": "What do they drink?", "options": ["coffee", "juice", "tea"], "answer": 2 }
+        ]
+      },
+      "grammar": {
+        "title": "Negatives: don't / doesn't",
+        "explanation_en": "To make a negative in the present simple, use \"don't\" + verb with I / you / we / they, and \"doesn't\" + verb with he / she / it. After doesn't, the verb has no -s.",
+        "explanation_ar": "عشان تنفي في المضارع البسيط، يعني تقول \"مش بحب\" أو \"مش بيشرب\"، بنحط don't قبل الفعل مع I و you و we و they، وبنحط doesn't مع he و she و it. خد بالك: بعد doesn't الفعل بيرجع من غير s. يعني نقول She doesn't like، ومينفعش نقول She doesn't likes.",
+        "examples": ["I don't like fish.", "He doesn't eat meat.", "They don't drink coffee."],
+        "exercises": [
+          { "type": "choose", "q": "I ___ like coffee.", "options": ["don't", "doesn't"], "answer": 0 },
+          { "type": "choose", "q": "She ___ eat chicken.", "options": ["don't", "doesn't"], "answer": 1 },
+          { "type": "choose", "q": "Choose the correct sentence.", "options": ["He doesn't likes fish.", "He doesn't like fish.", "He don't like fish."], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["don't", "We", "fish", "like"], "answer": "We don't like fish" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"جعان\" in English is...", "options": ["sweet", "hungry", "like"], "answer": 1 },
+        { "q": "My sister ___ like rice.", "options": ["don't", "doesn't"], "answer": 1 },
+        { "q": "\"خضار\" in English is...", "options": ["vegetables", "chicken", "rice"], "answer": 0 },
+        { "q": "You ___ eat breakfast.", "options": ["don't", "doesn't"], "answer": 0 },
+        { "q": "Basbousa is very ___.", "options": ["hungry", "sweet", "rice"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "a1-u1-l5",
+      "order": 5,
+      "title_en": "Asking questions",
+      "title_ar": "إزاي تسأل",
+      "words": [
+        { "en": "where", "ar": "فين", "def": "asks about a place", "example": "Where do you live?" },
+        { "en": "what", "ar": "إيه", "def": "asks about a thing", "example": "What do you do?" },
+        { "en": "when", "ar": "إمتى", "def": "asks about a time", "example": "When do you sleep?" },
+        { "en": "live", "ar": "يعيش / يسكن", "def": "have your home in a place", "example": "I live in Tanta." },
+        { "en": "weekend", "ar": "الويك إند / الإجازة", "def": "Friday and Saturday (in Egypt)", "example": "I visit my family at the weekend." },
+        { "en": "usually", "ar": "عادةً / غالباً", "def": "most of the time", "example": "I usually walk to work." }
+      ],
+      "reading": {
+        "title": "A short interview",
+        "text": "Mai: Hi, Hassan. Where do you live?\nHassan: I live in Mansoura.\nMai: What do you do?\nHassan: I'm an engineer.\nMai: Do you like your job?\nHassan: Yes, I do. It's interesting.\nMai: What do you usually do at the weekend?\nHassan: I usually play football with my friends.\nMai: Does your wife play football too?\nHassan: No, she doesn't. She reads books.",
+        "questions": [
+          { "q": "Where does Hassan live?", "options": ["Cairo", "Mansoura", "Tanta"], "answer": 1 },
+          { "q": "Does Hassan like his job?", "options": ["Yes, he does.", "No, he doesn't."], "answer": 0 },
+          { "q": "What does Hassan's wife do at the weekend?", "options": ["plays football", "reads books", "works"], "answer": 1 }
+        ]
+      },
+      "grammar": {
+        "title": "Questions: Do you...? / Does he...?",
+        "explanation_en": "To ask a question in the present simple, put \"Do\" or \"Does\" before the subject: Do you like...? Does she work...? Question words come first: Where do you live? Short answers: Yes, I do. / No, she doesn't.",
+        "explanation_ar": "عشان تسأل في المضارع البسيط بنحط Do في الأول مع I و you و we و they، وبنحط Does مع he و she و it. مثلاً Do you like tea? يعني \"بتحب الشاي؟\". ولو عندك كلمة سؤال زي Where أو What بتيجي الأول خالص: Where do you live? والإجابة القصيرة: Yes, I do أو No, she doesn't. وزي النفي، بعد Does الفعل بيبقى من غير s.",
+        "examples": ["Do you like tea?", "Where does she work?", "What do you do at the weekend?"],
+        "exercises": [
+          { "type": "choose", "q": "___ you live in Cairo?", "options": ["Do", "Does"], "answer": 0 },
+          { "type": "choose", "q": "Where ___ your brother work?", "options": ["do", "does"], "answer": 1 },
+          { "type": "choose", "q": "Does she like coffee? — No, she ___.", "options": ["don't", "doesn't", "isn't"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["do", "live", "Where", "you"], "answer": "Where do you live" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"فين\" in English is...", "options": ["what", "where", "when"], "answer": 1 },
+        { "q": "___ he play football?", "options": ["Do", "Does", "Is"], "answer": 1 },
+        { "q": "What ___ you do at the weekend?", "options": ["do", "does"], "answer": 0 },
+        { "q": "Choose the correct question.", "options": ["Does she works here?", "Does she work here?", "Do she work here?"], "answer": 1 },
+        { "q": "\"usually\" means...", "options": ["أبداً", "عادةً", "دلوقتي"], "answer": 1 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "id": "a2-u1",
+  "level": "A2",
+  "order": 1,
+  "title_en": "Out and About",
+  "title_ar": "برّه البيت",
+  "lessons": [
+    {
+      "id": "a2-u1-l1",
+      "order": 1,
+      "title_en": "Going shopping",
+      "title_ar": "رايحين نشتري",
+      "words": [
+        { "en": "price", "ar": "سعر", "def": "how much money something costs", "example": "What's the price of this shirt?" },
+        { "en": "cheap", "ar": "رخيص", "def": "not costing much money", "example": "These shoes are cheap." },
+        { "en": "expensive", "ar": "غالي", "def": "costing a lot of money", "example": "That phone is too expensive." },
+        { "en": "size", "ar": "مقاس", "def": "how big clothes or shoes are", "example": "Do you have this in a bigger size?" },
+        { "en": "try on", "ar": "يقيس (هدوم)", "def": "put on clothes to see if they fit", "example": "Can I try on this jacket?" },
+        { "en": "receipt", "ar": "فاتورة / إيصال", "def": "a paper that shows what you paid", "example": "Keep the receipt, please." }
+      ],
+      "reading": {
+        "title": "At the mall",
+        "text": "Last Thursday, Rana went to City Stars mall to buy a jacket for the winter. There were many shops, and some jackets were very expensive. In one shop, she found a nice black jacket. She asked the shop assistant, \"How much is this?\" It was 1,200 pounds. \"Do you have it in a medium size?\" she asked. She tried it on, and it was perfect. She didn't have much cash, so she paid by card. The assistant gave her the receipt and said, \"You can change it within 14 days.\"",
+        "questions": [
+          { "q": "Why did Rana go to the mall?", "options": ["to buy shoes", "to buy a jacket", "to meet a friend"], "answer": 1 },
+          { "q": "How did she pay?", "options": ["in cash", "by card", "she didn't pay"], "answer": 1 },
+          { "q": "She can change the jacket within...", "options": ["7 days", "14 days", "a month"], "answer": 1 }
+        ]
+      },
+      "grammar": {
+        "title": "How much / How many + some / any",
+        "explanation_en": "Use \"How many\" with things you can count (shirts, apples) and \"How much\" with things you can't count (money, water) and for prices. Use \"some\" in positive sentences and \"any\" in negatives and questions.",
+        "explanation_ar": "How many بنستخدمها مع الحاجات اللي بتتعد زي shirts و apples، وHow much مع الحاجات اللي مش بتتعد زي money و water، وكمان لما نسأل على السعر: How much is this? وsome يعني \"شوية\" أو \"كام\"، بتيجي في الجملة العادية: I have some money. أما any بتيجي في النفي والسؤال: I don't have any money. Do you have any milk?",
+        "examples": ["How much is this bag?", "How many shirts do you want?", "We don't have any small sizes."],
+        "exercises": [
+          { "type": "choose", "q": "How ___ bottles of water do you need?", "options": ["much", "many"], "answer": 1 },
+          { "type": "choose", "q": "How ___ money do you have?", "options": ["much", "many"], "answer": 0 },
+          { "type": "choose", "q": "Sorry, we don't have ___ medium sizes.", "options": ["some", "any"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["this", "How", "jacket", "much", "is"], "answer": "How much is this jacket" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"غالي\" in English is...", "options": ["cheap", "expensive", "size"], "answer": 1 },
+        { "q": "Can I ___ these jeans?", "options": ["try on", "receipt", "price"], "answer": 0 },
+        { "q": "How ___ apples are in the bag?", "options": ["much", "many"], "answer": 1 },
+        { "q": "I'd like ___ bread, please.", "options": ["some", "any"], "answer": 0 },
+        { "q": "The paper you get after you pay is a...", "options": ["price", "receipt", "size"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "a2-u1-l2",
+      "order": 2,
+      "title_en": "Last weekend",
+      "title_ar": "الويك إند اللي فات",
+      "words": [
+        { "en": "visit", "ar": "يزور", "def": "go to see a person or place", "example": "I visited my grandparents." },
+        { "en": "stay", "ar": "يقعد / يفضل", "def": "remain in a place", "example": "We stayed at home on Saturday." },
+        { "en": "enjoy", "ar": "يستمتع / ينبسط", "def": "like doing something", "example": "Did you enjoy the film?" },
+        { "en": "tired", "ar": "تعبان", "def": "needing rest or sleep", "example": "I was very tired after work." },
+        { "en": "yesterday", "ar": "إمبارح", "def": "the day before today", "example": "I called him yesterday." },
+        { "en": "ago", "ar": "من (مدة)", "def": "before now", "example": "I started this job two years ago." }
+      ],
+      "reading": {
+        "title": "A quiet weekend",
+        "text": "Last weekend was very relaxing for Tarek. On Friday morning, he stayed in bed until ten because he was tired after a long week. Then he visited his grandmother in Shubra. She cooked molokhia and they talked for hours. In the evening, he watched a match on TV with his cousins. On Saturday, he cleaned his room and walked by the Nile with his girlfriend. They stopped at a café and talked about their plans. Tarek really enjoyed his weekend.",
+        "questions": [
+          { "q": "Why did Tarek stay in bed?", "options": ["He was ill.", "He was tired.", "It was raining."], "answer": 1 },
+          { "q": "Who cooked molokhia?", "options": ["Tarek", "his girlfriend", "his grandmother"], "answer": 2 },
+          { "q": "What did he do on Saturday?", "options": ["watched a match", "cleaned his room and walked by the Nile", "visited his grandmother"], "answer": 1 }
+        ]
+      },
+      "grammar": {
+        "title": "Past simple: regular verbs (-ed)",
+        "explanation_en": "Use the past simple for finished actions in the past. For regular verbs, add -ed: visit → visited, stay → stayed. Negative: didn't + verb. Question: Did you + verb?",
+        "explanation_ar": "الماضي البسيط بنستخدمه للحاجات اللي حصلت وخلصت. الأفعال العادية بنزود عليها ed: visit تبقى visited، وwatch تبقى watched. ولو الفعل آخره e بنزود d بس: live تبقى lived. وفي النفي بنقول didn't والفعل بيرجع عادي: I didn't watch. وفي السؤال بنقول Did you watch?",
+        "examples": ["I watched a film yesterday.", "She didn't visit her aunt.", "Did you enjoy the party?"],
+        "exercises": [
+          { "type": "choose", "q": "We ___ at home last night.", "options": ["stay", "stayed", "staying"], "answer": 1 },
+          { "type": "choose", "q": "She didn't ___ the match.", "options": ["watch", "watched"], "answer": 0 },
+          { "type": "choose", "q": "___ you visit your family last week?", "options": ["Do", "Did", "Were"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["visited", "yesterday", "I", "my aunt"], "answer": "I visited my aunt yesterday" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"إمبارح\" in English is...", "options": ["tomorrow", "yesterday", "ago"], "answer": 1 },
+        { "q": "They ___ the film a lot.", "options": ["enjoy", "enjoyed", "enjoys"], "answer": 1 },
+        { "q": "I moved to Cairo five years ___.", "options": ["ago", "yesterday", "last"], "answer": 0 },
+        { "q": "He ___ call me last night.", "options": ["don't", "didn't", "doesn't"], "answer": 1 },
+        { "q": "The past of \"live\" is...", "options": ["liveed", "lived", "lives"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "a2-u1-l3",
+      "order": 3,
+      "title_en": "A trip to Luxor",
+      "title_ar": "رحلة للأقصر",
+      "words": [
+        { "en": "trip", "ar": "رحلة", "def": "a journey to a place and back", "example": "We went on a trip to Aswan." },
+        { "en": "ticket", "ar": "تذكرة", "def": "a paper that lets you travel or enter", "example": "I bought a train ticket." },
+        { "en": "hotel", "ar": "فندق", "def": "a building where you pay to sleep", "example": "Our hotel was near the river." },
+        { "en": "temple", "ar": "معبد", "def": "an old building for religion", "example": "Karnak is a famous temple." },
+        { "en": "take photos", "ar": "يصوّر", "def": "use a camera or phone to make pictures", "example": "She took a lot of photos." },
+        { "en": "arrive", "ar": "يوصل", "def": "get to a place", "example": "The train arrived at 6 am." }
+      ],
+      "reading": {
+        "title": "Our trip to Luxor",
+        "text": "In March, my friends and I went to Luxor. We took the night train from Cairo. It was long, but we slept most of the way. We arrived early in the morning and went to our hotel. It was small but clean, and it had a beautiful view of the Nile. In the afternoon, we saw Karnak Temple. It was huge! We took hundreds of photos. The next day, we woke up at 5 am and flew in a hot air balloon. I felt a bit scared, but it was the best part of the trip.",
+        "questions": [
+          { "q": "How did they travel to Luxor?", "options": ["by plane", "by bus", "by train"], "answer": 2 },
+          { "q": "What was special about the hotel?", "options": ["It was big.", "It had a Nile view.", "It was expensive."], "answer": 1 },
+          { "q": "What was the best part of the trip?", "options": ["the train", "Karnak Temple", "the hot air balloon"], "answer": 2 }
+        ]
+      },
+      "grammar": {
+        "title": "Past simple: irregular verbs",
+        "explanation_en": "Many common verbs are irregular in the past: go → went, take → took, see → saw, have → had, buy → bought, feel → felt. You need to learn them. In negatives and questions, use did + the base verb: I didn't go. Did you see it?",
+        "explanation_ar": "فيه أفعال كتير مش بتاخد ed في الماضي، وليها شكل مختلف لازم تحفظه: go تبقى went، وsee تبقى saw، وtake تبقى took، وhave تبقى had، وbuy تبقى bought. بس في النفي والسؤال بنرجع للفعل الأصلي بعد did: I didn't go ومش I didn't went.",
+        "examples": ["We went to Luxor in March.", "I saw Karnak Temple.", "Did you buy the tickets?"],
+        "exercises": [
+          { "type": "choose", "q": "We ___ the train to Aswan.", "options": ["taked", "took", "take"], "answer": 1 },
+          { "type": "choose", "q": "She ___ a lot of temples.", "options": ["saw", "seed", "sees"], "answer": 0 },
+          { "type": "choose", "q": "I didn't ___ any souvenirs.", "options": ["bought", "buy", "buyed"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["went", "Luxor", "to", "We", "last year"], "answer": "We went to Luxor last year" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"يوصل\" in English is...", "options": ["arrive", "trip", "ticket"], "answer": 0 },
+        { "q": "The past of \"go\" is...", "options": ["goed", "went", "gone"], "answer": 1 },
+        { "q": "We ___ a great time in Luxor.", "options": ["have", "had", "haved"], "answer": 1 },
+        { "q": "Did you ___ the balloon?", "options": ["see", "saw", "seen"], "answer": 0 },
+        { "q": "You need a ___ to take the train.", "options": ["temple", "ticket", "hotel"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "a2-u1-l4",
+      "order": 4,
+      "title_en": "Making plans",
+      "title_ar": "نعمل خطط",
+      "words": [
+        { "en": "plan", "ar": "خطة / يخطط", "def": "something you decide to do later", "example": "What are your plans for Eid?" },
+        { "en": "next week", "ar": "الأسبوع الجاي", "def": "the week after this one", "example": "I'm going to start next week." },
+        { "en": "save money", "ar": "يحوّش فلوس", "def": "keep money to use later", "example": "I'm saving money for a car." },
+        { "en": "course", "ar": "كورس", "def": "a set of classes", "example": "She's taking an English course." },
+        { "en": "invite", "ar": "يعزم", "def": "ask someone to come to an event", "example": "They invited us to the wedding." },
+        { "en": "probably", "ar": "غالباً / على الأغلب", "def": "very likely", "example": "I'll probably stay home." }
+      ],
+      "reading": {
+        "title": "Plans for the summer",
+        "text": "Salma just finished her exams, and she has big plans for the summer. First, she is going to take a computer course because she wants a better job. She is also going to work part-time in her uncle's pharmacy to save money. In August, her family is going to spend a week in Marsa Matrouh. Salma is going to invite her best friend, Hana, to come with them. \"I'm not going to sleep all summer like last year,\" she laughs.",
+        "questions": [
+          { "q": "Why is Salma going to take a computer course?", "options": ["She wants a better job.", "Her uncle told her.", "It is free."], "answer": 0 },
+          { "q": "Where is she going to work?", "options": ["in a bank", "in a pharmacy", "in a hotel"], "answer": 1 },
+          { "q": "Who is Salma going to invite?", "options": ["her uncle", "her cousin", "her best friend"], "answer": 2 }
+        ]
+      },
+      "grammar": {
+        "title": "Future plans: be going to",
+        "explanation_en": "Use am / is / are + going to + verb to talk about plans and intentions you already decided. Negative: I'm not going to... Question: Are you going to...?",
+        "explanation_ar": "لما يكون عندك خطة ومقرر خلاص تعمل حاجة، بنستخدم am أو is أو are وبعدها going to وبعدها الفعل. مثلاً I'm going to study يعني \"ناوي أذاكر\". وفي النفي: I'm not going to... وفي السؤال: Are you going to...? وبنستخدم is مع he و she زي ما اتعلمنا قبل كده.",
+        "examples": ["I'm going to start a new course.", "She isn't going to travel this year.", "Are you going to invite Omar?"],
+        "exercises": [
+          { "type": "choose", "q": "We ___ going to visit Alexandria.", "options": ["am", "is", "are"], "answer": 2 },
+          { "type": "choose", "q": "He's going ___ a new phone.", "options": ["buy", "to buy", "buying"], "answer": 1 },
+          { "type": "choose", "q": "___ you going to come to the party?", "options": ["Do", "Are", "Will"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["going", "I'm", "save", "to", "money"], "answer": "I'm going to save money" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"يحوّش فلوس\" in English is...", "options": ["save money", "plan", "invite"], "answer": 0 },
+        { "q": "She ___ going to study medicine.", "options": ["am", "is", "are"], "answer": 1 },
+        { "q": "They're not going ___ this weekend.", "options": ["travel", "to travel", "travelled"], "answer": 1 },
+        { "q": "\"next week\" means...", "options": ["الأسبوع اللي فات", "الأسبوع الجاي", "الأسبوع ده"], "answer": 1 },
+        { "q": "I'll ___ be late. The traffic is bad.", "options": ["probably", "course", "plan"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "a2-u1-l5",
+      "order": 5,
+      "title_en": "Comparing places",
+      "title_ar": "نقارن بين الأماكن",
+      "words": [
+        { "en": "crowded", "ar": "زحمة", "def": "with too many people", "example": "The metro is crowded in the morning." },
+        { "en": "quiet", "ar": "هادي", "def": "with little noise", "example": "My village is very quiet." },
+        { "en": "far", "ar": "بعيد", "def": "a long way away", "example": "The airport is far from here." },
+        { "en": "near", "ar": "قريب", "def": "a short way away", "example": "Is there a bank near here?" },
+        { "en": "modern", "ar": "حديث / مودرن", "def": "new and using new ideas", "example": "New Cairo has modern buildings." },
+        { "en": "traffic", "ar": "زحمة عربيات / مرور", "def": "cars on the road", "example": "The traffic was terrible today." }
+      ],
+      "reading": {
+        "title": "Cairo or Ismailia?",
+        "text": "Khaled grew up in Ismailia, but now he works in Cairo. He often compares the two cities. \"Cairo is bigger and more exciting than Ismailia,\" he says. \"There are more jobs, cafés, and things to do. But it's also more crowded, and the traffic is much worse. Ismailia is quieter and cleaner, and life is cheaper there. People are friendlier too. In Cairo, my work is near my flat, but my family is far away. I think Ismailia is the best place to live, but Cairo is the best place to work.\"",
+        "questions": [
+          { "q": "Where does Khaled work now?", "options": ["Ismailia", "Cairo", "Alexandria"], "answer": 1 },
+          { "q": "Which city is cheaper?", "options": ["Cairo", "Ismailia"], "answer": 1 },
+          { "q": "Khaled thinks Cairo is the best place to...", "options": ["live", "work", "relax"], "answer": 1 }
+        ]
+      },
+      "grammar": {
+        "title": "Comparatives and superlatives",
+        "explanation_en": "Short adjectives: add -er / -est (cheap → cheaper → the cheapest). Long adjectives: more / the most (expensive → more expensive → the most expensive). Irregular: good → better → the best, bad → worse → the worst. Use \"than\" after a comparative.",
+        "explanation_ar": "عشان تقارن بين حاجتين: لو الصفة قصيرة بنزود er وبعدها than، زي cheaper than يعني \"أرخص من\". ولو الصفة طويلة بنحط more قبلها: more expensive than. وعشان تقول \"الأكتر\" أو \"الأحسن\" بنستخدم the + est أو the most: the cheapest، the most expensive. وفيه كلمات ليها شكل خاص: good تبقى better وبعدين the best، وbad تبقى worse وبعدين the worst.",
+        "examples": ["Ismailia is quieter than Cairo.", "Cairo is more crowded than Tanta.", "This is the best café in town."],
+        "exercises": [
+          { "type": "choose", "q": "The metro is ___ than the bus.", "options": ["fast", "faster", "fastest"], "answer": 1 },
+          { "type": "choose", "q": "This phone is ___ expensive than that one.", "options": ["more", "most", "much"], "answer": 0 },
+          { "type": "choose", "q": "Today's traffic is the ___ this week.", "options": ["bad", "worse", "worst"], "answer": 2 },
+          { "type": "order", "q": "Put the words in order:", "words": ["than", "is", "Cairo", "bigger", "Ismailia"], "answer": "Cairo is bigger than Ismailia" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"هادي\" in English is...", "options": ["crowded", "quiet", "modern"], "answer": 1 },
+        { "q": "My flat is ___ than yours.", "options": ["small", "smaller", "smallest"], "answer": 1 },
+        { "q": "She is the ___ student in the class.", "options": ["good", "better", "best"], "answer": 2 },
+        { "q": "The opposite of \"near\" is...", "options": ["far", "quiet", "traffic"], "answer": 0 },
+        { "q": "Gold is ___ than silver.", "options": ["expensiver", "more expensive", "most expensive"], "answer": 1 }
+      ]
+    }
+  ]
+}

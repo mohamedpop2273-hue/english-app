@@ -1,0 +1,26 @@
+[
+  { "level": "A1", "skill": "grammar", "q": "She ___ a teacher.", "options": ["am", "is", "are", "be"], "answer": 1 },
+  { "level": "A1", "skill": "vocabulary", "q": "My mother's son is my ___.", "options": ["sister", "uncle", "brother", "father"], "answer": 2 },
+  { "level": "A1", "skill": "grammar", "q": "___ you like coffee?", "options": ["Are", "Does", "Do", "Is"], "answer": 2 },
+  { "level": "A1", "skill": "reading", "passage": "Hi, I'm Ali. I'm from Aswan. I work in a hotel. I start work at 8 am and I finish at 4 pm.", "q": "What time does Ali finish work?", "options": ["8 am", "4 pm", "8 pm", "4 am"], "answer": 1 },
+
+  { "level": "A2", "skill": "grammar", "q": "We ___ to Alexandria last summer.", "options": ["go", "goes", "went", "have gone"], "answer": 2 },
+  { "level": "A2", "skill": "vocabulary", "q": "This shirt is too ___. I can't pay 2,000 pounds!", "options": ["cheap", "expensive", "small", "quiet"], "answer": 1 },
+  { "level": "A2", "skill": "grammar", "q": "Cairo is ___ than Luxor.", "options": ["big", "bigger", "biggest", "more big"], "answer": 1 },
+  { "level": "A2", "skill": "reading", "passage": "Dear Sara, I'm sorry I can't come to your party on Friday. I'm going to visit my grandmother in Tanta because she is ill. Can we meet next week? Love, Nada", "q": "Why can't Nada go to the party?", "options": ["She is ill.", "She is working.", "She is visiting her grandmother.", "She doesn't like parties."], "answer": 2 },
+
+  { "level": "B1", "skill": "grammar", "q": "I ___ here since 2019.", "options": ["work", "am working", "have worked", "worked"], "answer": 2 },
+  { "level": "B1", "skill": "grammar", "q": "If it ___ tomorrow, we'll stay at home.", "options": ["will rain", "rains", "rained", "raining"], "answer": 1 },
+  { "level": "B1", "skill": "vocabulary", "q": "She got a ___ and is now the team manager.", "options": ["salary", "colleague", "promotion", "deadline"], "answer": 2 },
+  { "level": "B1", "skill": "reading", "passage": "Many people believe that working from home makes employees lazy. However, a recent survey found that 65% of remote workers felt more productive at home, mainly because they didn't waste time commuting.", "q": "According to the survey, why do remote workers feel more productive?", "options": ["They work longer hours.", "They don't spend time travelling to work.", "Their managers watch them.", "They are lazy."], "answer": 1 },
+
+  { "level": "B2", "skill": "grammar", "q": "The new hospital ___ at the moment.", "options": ["is building", "is being built", "has built", "builds"], "answer": 1 },
+  { "level": "B2", "skill": "grammar", "q": "If I had known about the problem, I ___ you.", "options": ["would help", "will help", "would have helped", "had helped"], "answer": 2 },
+  { "level": "B2", "skill": "vocabulary", "q": "There is no ___ that this medicine works; nobody has tested it.", "options": ["evidence", "benefit", "outcome", "opinion"], "answer": 0 },
+  { "level": "B2", "skill": "reading", "passage": "Although electric cars produce no emissions while driving, critics point out that the electricity used to charge them often comes from burning fossil fuels. Whether they are truly 'green' therefore depends largely on how a country generates its power.", "q": "What is the main point of the passage?", "options": ["Electric cars are always better for the environment.", "Electric cars are bad for the environment.", "How green electric cars are depends on the source of electricity.", "Fossil fuels are cheaper than electricity."], "answer": 2 },
+
+  { "level": "C1", "skill": "grammar", "q": "Never ___ such a disorganised meeting.", "options": ["I have attended", "have I attended", "I attended", "did I attended"], "answer": 1 },
+  { "level": "C1", "skill": "grammar", "q": "If she hadn't missed the flight, she ___ in Paris now.", "options": ["would be", "would have been", "will be", "had been"], "answer": 0 },
+  { "level": "C1", "skill": "vocabulary", "q": "The results ___ that there may be a link, but more research is needed.", "options": ["prove", "suggest", "deny", "confirm"], "answer": 1 },
+  { "level": "C1", "skill": "reading", "passage": "The minister's statement was carefully worded: while acknowledging 'certain shortcomings' in the programme's implementation, it stopped well short of admitting that the policy itself had been misguided.", "q": "What does the writer imply about the minister's statement?", "options": ["It fully admitted the policy was wrong.", "It avoided accepting that the policy itself was a mistake.", "It praised the programme without criticism.", "It announced the end of the programme."], "answer": 1 }
+]

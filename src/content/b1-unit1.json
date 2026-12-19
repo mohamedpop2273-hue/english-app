@@ -1,0 +1,219 @@
+{
+  "id": "b1-u1",
+  "level": "B1",
+  "order": 1,
+  "title_en": "Work and Opinions",
+  "title_ar": "الشغل والآراء",
+  "lessons": [
+    {
+      "id": "b1-u1-l1",
+      "order": 1,
+      "title_en": "Work experience",
+      "title_ar": "خبرة الشغل",
+      "words": [
+        { "en": "experience", "ar": "خبرة", "def": "knowledge or skill you get from doing something", "example": "I have three years of experience in sales." },
+        { "en": "colleague", "ar": "زميل شغل", "def": "a person you work with", "example": "My colleagues are very helpful." },
+        { "en": "salary", "ar": "مرتب", "def": "money you get every month for your job", "example": "The salary is good, but the hours are long." },
+        { "en": "apply for", "ar": "يقدّم على", "def": "formally ask for a job or place", "example": "I applied for a job at a bank." },
+        { "en": "promotion", "ar": "ترقية", "def": "moving to a higher position at work", "example": "She got a promotion last month." },
+        { "en": "skill", "ar": "مهارة", "def": "an ability to do something well", "example": "Communication is an important skill." }
+      ],
+      "reading": {
+        "title": "From call centre to manager",
+        "text": "Dina has worked in customer service for six years. She started at a call centre in Smart Village straight after university. \"At first, I found it really stressful,\" she says. \"Some customers shouted at me, and the shifts were long.\" But she learned a lot. She has developed strong communication skills, and she has become good at solving problems quickly. Two years ago, she got a promotion to team leader. Since then, she has trained more than forty new colleagues. Dina has never worked abroad, but she has applied for a manager position with an international company in Dubai. \"I haven't heard back yet,\" she says, \"but even if I don't get it, I've learned that every difficult job teaches you something useful.\"",
+        "questions": [
+          { "q": "How long has Dina worked in customer service?", "options": ["two years", "four years", "six years"], "answer": 2 },
+          { "q": "What did she find difficult at first?", "options": ["the salary", "angry customers and long shifts", "her manager"], "answer": 1 },
+          { "q": "What is the main idea of the text?", "options": ["Call centres are bad places to work.", "Difficult jobs can help you grow.", "Dubai has better jobs than Egypt."], "answer": 1 }
+        ]
+      },
+      "grammar": {
+        "title": "Present perfect for experience and unfinished time",
+        "explanation_en": "Use have / has + past participle to talk about life experience without a specific time (I've worked abroad), and about actions that started in the past and continue now, often with \"for\" (a period) and \"since\" (a starting point). Don't use it with finished time words like \"yesterday\" or \"in 2020\" — use the past simple instead.",
+        "explanation_ar": "المضارع التام بيتكوّن من have أو has وبعدها التصريف التالت للفعل. بنستخدمه في حالتين: الأولى لما تتكلم عن خبرة في حياتك من غير ما تحدد إمتى، زي I've worked abroad يعني \"اشتغلت برّه قبل كده\". والتانية لحاجة بدأت زمان ولسه مستمرة، ومعاها for للمدة (for six years) وsince لنقطة البداية (since 2019). خد بالك: لو قلت وقت محدد خلص زي yesterday أو in 2020، استخدم الماضي البسيط مش المضارع التام.",
+        "examples": ["I've never been to Dubai.", "She has worked here since 2019.", "We've known each other for ten years."],
+        "exercises": [
+          { "type": "choose", "q": "He ___ in this company for five years.", "options": ["works", "has worked", "worked yesterday"], "answer": 1 },
+          { "type": "choose", "q": "I've lived in Cairo ___ 2018.", "options": ["for", "since", "ago"], "answer": 1 },
+          { "type": "choose", "q": "Which sentence is correct?", "options": ["I have seen him yesterday.", "I saw him yesterday.", "I have saw him yesterday."], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["never", "abroad", "I've", "worked"], "answer": "I've never worked abroad" }
+        ]
+      },
+      "quiz": [
+        { "q": "A person you work with is a...", "options": ["colleague", "customer", "salary"], "answer": 0 },
+        { "q": "She ___ three promotions so far.", "options": ["got", "has got", "gets"], "answer": 1 },
+        { "q": "We've been friends ___ ten years.", "options": ["since", "for", "from"], "answer": 1 },
+        { "q": "\"apply for a job\" means...", "options": ["يسيب الشغل", "يقدّم على شغل", "يتطرد من الشغل"], "answer": 1 },
+        { "q": "___ you ever met a famous person?", "options": ["Did", "Have", "Do"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b1-u1-l2",
+      "order": 2,
+      "title_en": "Giving your opinion",
+      "title_ar": "إزاي تقول رأيك",
+      "words": [
+        { "en": "in my opinion", "ar": "من وجهة نظري", "def": "a phrase to give your view", "example": "In my opinion, remote work is better." },
+        { "en": "agree", "ar": "يوافق", "def": "have the same opinion", "example": "I agree with you completely." },
+        { "en": "disagree", "ar": "مش موافق / يختلف", "def": "have a different opinion", "example": "Sorry, I disagree." },
+        { "en": "advantage", "ar": "ميزة", "def": "a good point about something", "example": "One advantage is saving time." },
+        { "en": "disadvantage", "ar": "عيب", "def": "a bad point about something", "example": "The main disadvantage is the cost." },
+        { "en": "commute", "ar": "المشوار للشغل", "def": "the trip between home and work", "example": "My commute takes an hour." }
+      ],
+      "reading": {
+        "title": "Should we work from home?",
+        "text": "Since 2020, many Egyptian companies have let employees work from home some days a week. But is it a good idea? Mostafa, a software developer, thinks it is. \"In my opinion, the biggest advantage is that I don't waste two hours a day on my commute. I'm more productive at home, and I spend more time with my kids.\" His colleague Heba disagrees. \"I think people should come to the office. At home, there are too many distractions, and I feel lonely. You also learn a lot by talking to colleagues face to face.\" Their manager believes the answer is somewhere in the middle. \"Employees should be in the office at least two days a week, but they shouldn't have to come every day.\"",
+        "questions": [
+          { "q": "What is Mostafa's main reason for liking home working?", "options": ["He earns more.", "He doesn't waste time commuting.", "He doesn't like his colleagues."], "answer": 1 },
+          { "q": "Why does Heba prefer the office?", "options": ["Her home is far.", "There are fewer distractions and she learns from colleagues.", "Her manager told her."], "answer": 1 },
+          { "q": "The word \"distractions\" means things that...", "options": ["help you focus", "take your attention away", "make you tired"], "answer": 1 }
+        ]
+      },
+      "grammar": {
+        "title": "Opinions and advice: should / shouldn't",
+        "explanation_en": "Use \"should\" + base verb to give advice or say what you think is the right thing. Use \"shouldn't\" for the opposite. Opinion phrases: I think..., I don't think... should, In my opinion..., I (don't) agree with...",
+        "explanation_ar": "should معناها \"المفروض\"، وبعدها الفعل في شكله الأصلي من غير to: You should rest. وshouldn't معناها \"المفروض متعملش\". ولما تقول رأيك تقدر تبدأ بـ I think أو In my opinion. خد بالك من حاجة: في الإنجليزي بنقول I don't think you should أكتر من I think you shouldn't، يعني بننفي think نفسها.",
+        "examples": ["I think companies should allow remote work.", "You shouldn't work all night.", "I don't think we should cancel the meeting."],
+        "exercises": [
+          { "type": "choose", "q": "You look tired. You ___ go to bed early.", "options": ["should", "shouldn't", "should to"], "answer": 0 },
+          { "type": "choose", "q": "Students ___ use their phones in exams.", "options": ["should", "shouldn't"], "answer": 1 },
+          { "type": "choose", "q": "Which is more natural?", "options": ["I think you shouldn't go.", "I don't think you should go."], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["should", "more", "We", "water", "drink"], "answer": "We should drink more water" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"عيب\" (bad point) in English is...", "options": ["advantage", "disadvantage", "opinion"], "answer": 1 },
+        { "q": "I ___ with you. That's a great idea.", "options": ["agree", "disagree", "opinion"], "answer": 0 },
+        { "q": "You ___ eat so much sugar. It's bad for you.", "options": ["should", "shouldn't"], "answer": 1 },
+        { "q": "Your trip to work every day is your...", "options": ["commute", "salary", "skill"], "answer": 0 },
+        { "q": "She should ___ a doctor.", "options": ["see", "to see", "seeing"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "b1-u1-l3",
+      "order": 3,
+      "title_en": "Telling a story",
+      "title_ar": "إزاي تحكي قصة",
+      "words": [
+        { "en": "suddenly", "ar": "فجأة", "def": "quickly and without warning", "example": "Suddenly, the lights went out." },
+        { "en": "realise", "ar": "ياخد باله / يدرك", "def": "understand something you didn't notice before", "example": "I realised I'd left my wallet at home." },
+        { "en": "lucky", "ar": "محظوظ", "def": "having good things happen by chance", "example": "We were lucky to find a taxi." },
+        { "en": "embarrassed", "ar": "محرج / مكسوف", "def": "feeling shy or ashamed in front of others", "example": "I felt so embarrassed when I fell." },
+        { "en": "in the end", "ar": "في الآخر", "def": "finally, after everything", "example": "In the end, everything was fine." },
+        { "en": "stranger", "ar": "حد غريب", "def": "a person you don't know", "example": "A stranger helped me with my bag." }
+      ],
+      "reading": {
+        "title": "The wrong wedding",
+        "text": "Last summer, my cousin invited me to her wedding in a hotel in Heliopolis. I was running late because the traffic was terrible. When I finally arrived, the music was playing and people were dancing. I didn't see any of my relatives, but the hall was huge, so I wasn't worried. I sat down at a table and started eating. While I was eating, a man asked me, \"Are you from the bride's side or the groom's side?\" I said, \"The bride's. She's my cousin, Yasmine.\" He looked confused. \"The bride's name is Rania,\" he said. Suddenly, I realised I was at the wrong wedding! I was so embarrassed. I apologised and ran to the next hall. Luckily, my cousin's wedding hadn't started yet. In the end, it became the funniest story of the night.",
+        "questions": [
+          { "q": "Why was the writer late?", "options": ["She got lost.", "The traffic was bad.", "She woke up late."], "answer": 1 },
+          { "q": "What was happening when she arrived at the first hall?", "options": ["People were eating dessert.", "People were dancing.", "Everyone was leaving."], "answer": 1 },
+          { "q": "How did she realise her mistake?", "options": ["She saw the bride.", "A man told her the bride's name.", "Her cousin called her."], "answer": 1 }
+        ]
+      },
+      "grammar": {
+        "title": "Past continuous vs past simple",
+        "explanation_en": "Use the past continuous (was / were + -ing) for a longer action in progress in the past, and the past simple for a short action that interrupted it. \"While\" often goes with the past continuous, \"when\" with the past simple: While I was eating, a man asked me...",
+        "explanation_ar": "الماضي المستمر بيتكوّن من was أو were وبعدها الفعل بـ ing، وبنستخدمه لحاجة كانت بتحصل في الماضي ولسه مخلصتش، زي I was eating يعني \"كنت باكل\". والماضي البسيط بنستخدمه للحاجة القصيرة اللي حصلت في النص وقطعتها. مثلاً While I was eating, a man asked me يعني \"وأنا باكل، راجل سألني\". غالباً while بتيجي مع الماضي المستمر، وwhen بتيجي مع الماضي البسيط.",
+        "examples": ["I was driving when my phone rang.", "While they were dancing, the lights went out.", "What were you doing at 9 pm?"],
+        "exercises": [
+          { "type": "choose", "q": "I ___ TV when you called.", "options": ["watched", "was watching", "am watching"], "answer": 1 },
+          { "type": "choose", "q": "While we were walking, it ___ to rain.", "options": ["started", "was starting", "starts"], "answer": 0 },
+          { "type": "choose", "q": "They ___ dinner at 8 o'clock last night.", "options": ["were having", "was having", "have"], "answer": 0 },
+          { "type": "order", "q": "Put the words in order:", "words": ["was", "rang", "I", "sleeping", "when", "the phone"], "answer": "I was sleeping when the phone rang" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"فجأة\" in English is...", "options": ["luckily", "suddenly", "in the end"], "answer": 1 },
+        { "q": "She ___ her keys while she was running.", "options": ["dropped", "was dropping", "drops"], "answer": 0 },
+        { "q": "A person you don't know is a...", "options": ["colleague", "stranger", "relative"], "answer": 1 },
+        { "q": "We ___ football when the storm started.", "options": ["played", "were playing", "was playing"], "answer": 1 },
+        { "q": "I felt ___ when I called her by the wrong name.", "options": ["lucky", "embarrassed", "suddenly"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b1-u1-l4",
+      "order": 4,
+      "title_en": "Talking about the future",
+      "title_ar": "الكلام عن المستقبل",
+      "words": [
+        { "en": "goal", "ar": "هدف", "def": "something you want to achieve", "example": "My goal is to speak English fluently." },
+        { "en": "achieve", "ar": "يحقق", "def": "succeed in doing something", "example": "You'll achieve a lot if you work hard." },
+        { "en": "unless", "ar": "إلا لو", "def": "except if", "example": "I won't go unless you come with me." },
+        { "en": "improve", "ar": "يتحسن / يحسّن", "def": "get or make better", "example": "My English has improved a lot." },
+        { "en": "on time", "ar": "في الميعاد", "def": "not late", "example": "Please arrive on time." },
+        { "en": "deadline", "ar": "آخر ميعاد", "def": "the last time to finish something", "example": "The deadline is Thursday." }
+      ],
+      "reading": {
+        "title": "A message from your coach",
+        "text": "Hi team, I hope you're all well. This month is very important for our project. If we finish the design by Thursday, the client will test the app next week. If they like it, we'll probably get a bigger contract for next year. But if we miss the deadline, they won't be happy, and they may choose another company. So please don't leave tasks until the last minute. Unless there's a real emergency, I'll expect everyone in the meeting at 10 am every day. I know it's a lot of work, but I'm sure we'll achieve our goal if we work together. When the project is finished, I'll take everyone out for dinner! Best, Amr",
+        "questions": [
+          { "q": "What will happen if the team finishes the design by Thursday?", "options": ["They'll go to dinner.", "The client will test the app.", "They'll lose the contract."], "answer": 1 },
+          { "q": "What may happen if they miss the deadline?", "options": ["The client may choose another company.", "Amr will cancel dinner.", "Nothing will happen."], "answer": 0 },
+          { "q": "\"Unless there's a real emergency\" means...", "options": ["only if there is an emergency", "except if there is an emergency", "because there is an emergency"], "answer": 1 }
+        ]
+      },
+      "grammar": {
+        "title": "First conditional: If + present, will + verb",
+        "explanation_en": "Use the first conditional for real or likely situations in the future: If + present simple, will / won't + verb. Don't use \"will\" after \"if\". \"Unless\" means \"if not\": Unless you hurry, you'll be late = If you don't hurry, you'll be late.",
+        "explanation_ar": "الشرط الأول بنستخدمه لحاجة ممكن تحصل فعلاً في المستقبل. الجملة بتبقى كده: If وبعدها مضارع بسيط، وبعدين will والفعل. مثلاً If it rains, we'll stay home يعني \"لو الدنيا مطرت هنقعد في البيت\". وأهم غلطة: متحطش will بعد if، فمينفعش نقول If it will rain. وunless معناها \"إلا لو\" أو \"لو مش\"، فـ Unless you study, you'll fail معناها نفس If you don't study, you'll fail.",
+        "examples": ["If you study every day, you'll improve quickly.", "We won't finish on time if we don't start now.", "Unless it rains, we'll go to the beach."],
+        "exercises": [
+          { "type": "choose", "q": "If it ___ tomorrow, we'll cancel the trip.", "options": ["rains", "will rain", "rained"], "answer": 0 },
+          { "type": "choose", "q": "If you call me, I ___ help you.", "options": ["help", "will help", "helped"], "answer": 1 },
+          { "type": "choose", "q": "You'll miss the bus ___ you leave now.", "options": ["if", "unless", "when"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["If", "hard,", "you'll", "you", "pass", "study"], "answer": "If you study hard, you'll pass" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"آخر ميعاد\" in English is...", "options": ["goal", "deadline", "on time"], "answer": 1 },
+        { "q": "If she ___ early, she'll catch the train.", "options": ["leaves", "will leave", "left"], "answer": 0 },
+        { "q": "I won't go ___ you come with me.", "options": ["if", "unless", "because"], "answer": 1 },
+        { "q": "My English has ___ since I started this app.", "options": ["achieved", "improved", "deadline"], "answer": 1 },
+        { "q": "If we don't hurry, we ___ late.", "options": ["are", "will be", "were"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b1-u1-l5",
+      "order": 5,
+      "title_en": "Polite requests at work",
+      "title_ar": "الطلبات بأدب في الشغل",
+      "words": [
+        { "en": "request", "ar": "طلب", "def": "the act of asking for something politely", "example": "I have a small request." },
+        { "en": "available", "ar": "متاح / فاضي", "def": "free to do something or be used", "example": "Are you available on Monday?" },
+        { "en": "mind", "ar": "يمانع / يضايقه", "def": "be unhappy about something", "example": "Do you mind if I open the window?" },
+        { "en": "attach", "ar": "يرفق (ملف)", "def": "add a file to an email", "example": "I've attached the report." },
+        { "en": "reschedule", "ar": "يغيّر الميعاد", "def": "change the time of a meeting", "example": "Can we reschedule the meeting?" },
+        { "en": "appreciate", "ar": "يقدّر", "def": "be thankful for something", "example": "I really appreciate your help." }
+      ],
+      "reading": {
+        "title": "An email to a manager",
+        "text": "Dear Ms. Hanan,\nI hope you're doing well. I'm writing to ask for a small favour. Would it be possible to reschedule our meeting from Tuesday to Wednesday morning? I have a doctor's appointment on Tuesday that I can't change. Also, could you please send me the latest sales figures before the meeting? I'd like to prepare a short presentation. I've attached a draft of the report, and I'd appreciate any comments you have. Would you mind if my colleague Sherif joined us? He worked on the numbers with me and can answer technical questions.\nThank you in advance for your understanding.\nBest regards,\nAdel",
+        "questions": [
+          { "q": "Why does Adel want to change the meeting?", "options": ["He's travelling.", "He has a doctor's appointment.", "Sherif isn't available."], "answer": 1 },
+          { "q": "What does Adel ask Ms. Hanan to send?", "options": ["a presentation", "the latest sales figures", "a draft report"], "answer": 1 },
+          { "q": "What is the tone of the email?", "options": ["angry", "very informal", "polite and professional"], "answer": 2 }
+        ]
+      },
+      "grammar": {
+        "title": "Polite requests: Could you...? Would you mind...?",
+        "explanation_en": "To ask politely, use \"Could you + verb?\" or \"Would it be possible to + verb?\". \"Would you mind + verb-ing?\" asks someone to do something. \"Would you mind if I + past simple?\" asks for permission. Note: \"Would you mind...?\" — answer \"No, not at all\" if you agree!",
+        "explanation_ar": "عشان تطلب حاجة بأدب في الشغل بنقول Could you والفعل، زي Could you send me the file? أو Would it be possible to والفعل. وفيه كمان Would you mind وبعدها الفعل بـ ing، يعني \"تمانع تعمل كذا؟\": Would you mind closing the door? ولو عايز تستأذن تقول Would you mind if I وبعدها فعل في الماضي. وخد بالك: لو حد سألك Would you mind وأنت موافق، ترد بـ No, not at all، لأن معناها \"لأ، مش ممانع خالص\".",
+        "examples": ["Could you send me the report, please?", "Would you mind waiting a few minutes?", "Would you mind if I left early today?"],
+        "exercises": [
+          { "type": "choose", "q": "Would you mind ___ the door?", "options": ["close", "closing", "to close"], "answer": 1 },
+          { "type": "choose", "q": "___ you help me with this, please?", "options": ["Could", "Should", "Must"], "answer": 0 },
+          { "type": "choose", "q": "\"Would you mind if I sat here?\" — You agree. You say:", "options": ["Yes, I mind.", "No, not at all.", "Yes, please don't."], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["you", "the file", "Could", "send", "me"], "answer": "Could you send me the file" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"يغيّر الميعاد\" in English is...", "options": ["attach", "reschedule", "appreciate"], "answer": 1 },
+        { "q": "Would you mind ___ me later?", "options": ["call", "calling", "to call"], "answer": 1 },
+        { "q": "I really ___ your help.", "options": ["appreciate", "available", "request"], "answer": 0 },
+        { "q": "Are you ___ for a quick call at 3?", "options": ["mind", "available", "attach"], "answer": 1 },
+        { "q": "Would it be possible ___ the deadline?", "options": ["extend", "to extend", "extending"], "answer": 1 }
+      ]
+    }
+  ]
+}

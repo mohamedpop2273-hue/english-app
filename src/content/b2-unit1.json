@@ -1,0 +1,219 @@
+{
+  "id": "b2-u1",
+  "level": "B2",
+  "order": 1,
+  "title_en": "Ideas and Arguments",
+  "title_ar": "أفكار ونقاشات",
+  "lessons": [
+    {
+      "id": "b2-u1-l1",
+      "order": 1,
+      "title_en": "The job interview",
+      "title_ar": "انترفيو الشغل",
+      "words": [
+        { "en": "candidate", "ar": "مرشّح / متقدّم", "def": "a person applying for a job", "example": "We interviewed five candidates." },
+        { "en": "strength", "ar": "نقطة قوة", "def": "a quality that makes you good at something", "example": "My main strength is attention to detail." },
+        { "en": "weakness", "ar": "نقطة ضعف", "def": "a quality that is not good enough", "example": "My weakness is that I'm sometimes too self-critical." },
+        { "en": "responsible for", "ar": "مسؤول عن", "def": "having the job of dealing with something", "example": "I'm responsible for the marketing budget." },
+        { "en": "challenge", "ar": "تحدّي", "def": "something difficult that tests your ability", "example": "Moving abroad was a big challenge." },
+        { "en": "outcome", "ar": "نتيجة", "def": "the final result of something", "example": "The outcome of the project was very positive." }
+      ],
+      "reading": {
+        "title": "Interview tips from a recruiter",
+        "text": "Nadia Fawzy has been working as a recruiter for an international bank in Cairo for almost a decade, and she has interviewed hundreds of candidates. According to her, most people make the same mistakes. \"The biggest one is giving general answers,\" she explains. \"When I ask about your strengths, don't just say 'I'm hard-working.' Tell me about a specific situation, what you were responsible for, and what the outcome was.\" She recommends a simple structure: describe the situation, the task, the action you took and the result. Nadia also says candidates are often too nervous about the weakness question. \"I'm not trying to trap anyone. I want to see if you're self-aware and if you've been working on improving.\" Finally, she advises preparing two or three questions for the interviewer. \"If a candidate has no questions, it often suggests they haven't been thinking seriously about the role.\"",
+        "questions": [
+          { "q": "According to Nadia, what is the most common mistake?", "options": ["arriving late", "giving general answers", "asking too many questions"], "answer": 1 },
+          { "q": "Why does she ask about weaknesses?", "options": ["to trap candidates", "to check self-awareness and improvement", "to reject weak candidates"], "answer": 1 },
+          { "q": "Having no questions for the interviewer suggests that a candidate...", "options": ["is very confident", "hasn't thought seriously about the job", "already knows everything"], "answer": 1 }
+        ]
+      },
+      "grammar": {
+        "title": "Present perfect continuous",
+        "explanation_en": "Use have / has been + -ing to emphasise the duration of an activity that started in the past and is still continuing, or has just stopped with visible results. Compare: I've been working here for five years (focus on duration) vs. I've worked on three big projects (focus on results / completed actions). State verbs (know, like, believe) are not normally used in the continuous form.",
+        "explanation_ar": "المضارع التام المستمر بيتكوّن من have أو has been وبعدها الفعل بـ ing. بنستخدمه لما نركز على المدة، يعني نشاط بدأ زمان ولسه مستمر، أو لسه خالص وأثره باين. قارن بين الجملتين: I've been working here for five years الكلام فيها عن طول المدة، وI've worked on three projects الكلام فيها عن العدد والنتيجة. ومتستخدموش مع أفعال الحالة زي know و like و believe، فبنقول I've known him ومش I've been knowing him.",
+        "examples": ["She's been looking for a job since March.", "I've been learning English for two years.", "You look tired — have you been working late?"],
+        "exercises": [
+          { "type": "choose", "q": "He ___ for a new job for months, but he hasn't found one.", "options": ["has looked", "has been looking", "looks"], "answer": 1 },
+          { "type": "choose", "q": "I ___ her since we were children.", "options": ["have known", "have been knowing", "know"], "answer": 0 },
+          { "type": "choose", "q": "Your eyes are red. ___ crying?", "options": ["Did you", "Have you been", "Are you been"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["been", "here", "working", "I've", "since 2021"], "answer": "I've been working here since 2021" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"نقطة قوة\" in English is...", "options": ["weakness", "strength", "challenge"], "answer": 1 },
+        { "q": "They ___ the house all morning, and it's still not finished.", "options": ["have painted", "have been painting", "painted"], "answer": 1 },
+        { "q": "The final result of something is the...", "options": ["candidate", "outcome", "challenge"], "answer": 1 },
+        { "q": "Which sentence is correct?", "options": ["I've been knowing him for years.", "I've known him for years."], "answer": 1 },
+        { "q": "I'm ___ training new employees.", "options": ["responsible of", "responsible for", "responsible to"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b2-u1-l2",
+      "order": 2,
+      "title_en": "Technology and society",
+      "title_ar": "التكنولوجيا والمجتمع",
+      "words": [
+        { "en": "privacy", "ar": "الخصوصية", "def": "the right to keep your personal life private", "example": "Many apps don't respect our privacy." },
+        { "en": "rely on", "ar": "يعتمد على", "def": "depend on someone or something", "example": "We rely on our phones for everything." },
+        { "en": "artificial intelligence", "ar": "الذكاء الاصطناعي", "def": "computer systems that can do tasks that need human thinking", "example": "Artificial intelligence is changing many jobs." },
+        { "en": "replace", "ar": "يحل محل / يستبدل", "def": "take the place of something", "example": "Will robots replace teachers?" },
+        { "en": "widespread", "ar": "منتشر", "def": "existing in many places or among many people", "example": "Online shopping is now widespread." },
+        { "en": "concern", "ar": "قلق / مخاوف", "def": "a feeling of worry about something", "example": "There are concerns about fake news." }
+      ],
+      "reading": {
+        "title": "Is AI a threat to jobs?",
+        "text": "Artificial intelligence has been described as the biggest technological change since the internet. Tools that can write, translate and design are now being used by millions of people every day, and many tasks that were once done by humans are increasingly being handled by machines. In Egypt, call centres, translation offices and design studios are among the sectors that are expected to be affected first. However, experts argue that the picture is more complicated than simply \"robots replacing people\". New jobs are being created in areas such as data analysis and AI training, and workers who learn to use these tools are often found to be more productive. The real concern, many say, is not that work will disappear, but that people who are not given the chance to develop new skills will be left behind. For this reason, governments and companies are being urged to invest in training programmes, especially for young people.",
+        "questions": [
+          { "q": "Which sectors in Egypt are expected to be affected first?", "options": ["farming and building", "call centres, translation and design", "banks and hospitals"], "answer": 1 },
+          { "q": "According to experts, what is the real concern?", "options": ["All jobs will disappear.", "People without new skills will be left behind.", "AI is too expensive."], "answer": 1 },
+          { "q": "\"Urged\" in the last sentence is closest in meaning to...", "options": ["strongly encouraged", "forbidden", "paid"], "answer": 0 }
+        ]
+      },
+      "grammar": {
+        "title": "The passive voice",
+        "explanation_en": "Form the passive with be + past participle. Use it when the action is more important than who does it, or when the doer is unknown or obvious. Change \"be\" for each tense: is used, was used, is being used, has been used, will be used. Add \"by\" only if the doer is important.",
+        "explanation_ar": "المبني للمجهول بيتكوّن من be في الزمن المناسب وبعدها التصريف التالت للفعل. بنستخدمه لما يكون الفعل نفسه أهم من اللي عمله، أو لما منعرفش مين عمله. وbe بتتغير على حسب الزمن: في المضارع is used، وفي الماضي was used، وفي المستمر is being used، وفي التام has been used، وفي المستقبل will be used. ولو عايز تقول مين اللي عمل الحاجة زوّد by، بس استخدمها لو ده مهم بس.",
+        "examples": ["The app is used by millions of people.", "New jobs are being created.", "The report will be published next week."],
+        "exercises": [
+          { "type": "choose", "q": "English ___ all over the world.", "options": ["speaks", "is spoken", "is speaking"], "answer": 1 },
+          { "type": "choose", "q": "The new bridge ___ at the moment.", "options": ["is being built", "is built", "has built"], "answer": 0 },
+          { "type": "choose", "q": "The results ___ announced tomorrow.", "options": ["are", "will be", "have"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["were", "The pyramids", "built", "thousands of years ago"], "answer": "The pyramids were built thousands of years ago" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"الخصوصية\" in English is...", "options": ["privacy", "concern", "replace"], "answer": 0 },
+        { "q": "Many jobs ___ by AI in the future.", "options": ["will replace", "will be replaced", "are replacing"], "answer": 1 },
+        { "q": "Too many people ___ social media for news.", "options": ["rely on", "replace", "concern"], "answer": 0 },
+        { "q": "This film ___ in Egypt last year.", "options": ["was made", "made", "is making"], "answer": 0 },
+        { "q": "Something that exists among many people is...", "options": ["widespread", "artificial", "private"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "b2-u1-l3",
+      "order": 3,
+      "title_en": "Arguing a point",
+      "title_ar": "إزاي تدافع عن رأيك",
+      "words": [
+        { "en": "argue", "ar": "يجادل / يقول حجّة", "def": "give reasons to support an opinion", "example": "Some people argue that uniforms limit creativity." },
+        { "en": "evidence", "ar": "دليل", "def": "facts that show something is true", "example": "There's no evidence that it works." },
+        { "en": "benefit", "ar": "فايدة", "def": "a helpful or good effect", "example": "Exercise has many health benefits." },
+        { "en": "on the other hand", "ar": "من ناحية تانية", "def": "used to introduce a contrasting point", "example": "It's cheap. On the other hand, it's not very good." },
+        { "en": "convince", "ar": "يقنع", "def": "make someone believe something", "example": "She convinced me to join the gym." },
+        { "en": "point of view", "ar": "وجهة نظر", "def": "a way of thinking about something", "example": "I understand your point of view." }
+      ],
+      "reading": {
+        "title": "Should university be free for everyone?",
+        "text": "In Egypt, public universities are almost free, while private universities can cost hundreds of thousands of pounds a year. Some people argue that all higher education should be free. They believe that education is a right, not a privilege, and that a country benefits when more young people become doctors, engineers and teachers. Although this sounds fair, others point out that free education is very expensive for the state. Public universities are often overcrowded, and some lecture halls have more than a thousand students. Critics argue that, whereas private universities can afford modern labs and smaller classes, public ones struggle to give students individual attention. On the other hand, there is little evidence that charging higher fees automatically improves quality. A possible compromise might be to keep public education free, but to offer scholarships for private universities based on students' grades and family income. In this way, talented students would not be excluded simply because they cannot pay.",
+        "questions": [
+          { "q": "What is one argument for free university?", "options": ["Private universities are bad.", "Education is a right and the country benefits.", "Students prefer large classes."], "answer": 1 },
+          { "q": "What problem do public universities face?", "options": ["They are too expensive.", "They are overcrowded.", "They have no teachers."], "answer": 1 },
+          { "q": "What compromise does the writer suggest?", "options": ["Close private universities.", "Make all universities expensive.", "Keep public education free and offer scholarships for private ones."], "answer": 2 }
+        ]
+      },
+      "grammar": {
+        "title": "Linking contrast: although, however, whereas, despite",
+        "explanation_en": "\"Although\" + clause joins two contrasting ideas in one sentence. \"However\" starts a new sentence and is followed by a comma. \"Whereas\" compares two different facts. \"Despite / In spite of\" + noun or -ing (not a full clause): Despite the cost, ... / Despite being expensive, ...",
+        "explanation_ar": "دي كلمات بنستخدمها عشان نربط فكرتين عكس بعض. although معناها \"بالرغم إن\"، وبعدها جملة كاملة فيها فاعل وفعل. however معناها \"لكن\" أو \"ومع ذلك\"، وبتيجي في أول جملة جديدة وبعدها فصلة. whereas بنستخدمها لما نقارن بين حاجتين مختلفين، وتتقال \"في حين إن\". أما despite فمعناها \"بالرغم من\"، وبعدها اسم أو فعل بـ ing بس، مش جملة كاملة. يعني نقول Despite the rain أو Despite being tired، ومنقولش Despite it was raining.",
+        "examples": ["Although it was expensive, we bought it.", "The plan is good. However, it needs more time.", "Despite the traffic, we arrived on time."],
+        "exercises": [
+          { "type": "choose", "q": "___ he studied hard, he failed the exam.", "options": ["Although", "Despite", "However"], "answer": 0 },
+          { "type": "choose", "q": "___ the bad weather, the match continued.", "options": ["Although", "Despite", "Whereas"], "answer": 1 },
+          { "type": "choose", "q": "Cairo is crowded, ___ Siwa is very quiet.", "options": ["whereas", "despite", "however"], "answer": 0 },
+          { "type": "order", "q": "Put the words in order:", "words": ["tired,", "Although", "kept", "she", "working", "she was"], "answer": "Although she was tired, she kept working" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"دليل\" in English is...", "options": ["benefit", "evidence", "argue"], "answer": 1 },
+        { "q": "It's a good job. ___, the salary is low.", "options": ["However", "Although", "Despite"], "answer": 0 },
+        { "q": "___ being rich, he's not happy.", "options": ["Although", "Despite", "Whereas"], "answer": 1 },
+        { "q": "Her speech ___ me to change my mind.", "options": ["argued", "convinced", "benefited"], "answer": 1 },
+        { "q": "Which sentence is correct?", "options": ["Despite it was late, we stayed.", "Although it was late, we stayed."], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b2-u1-l4",
+      "order": 4,
+      "title_en": "Regrets and what-ifs",
+      "title_ar": "الندم ولو كان",
+      "words": [
+        { "en": "regret", "ar": "يندم / ندم", "def": "feel sorry about something you did or didn't do", "example": "I regret not studying harder." },
+        { "en": "opportunity", "ar": "فرصة", "def": "a chance to do something", "example": "It was a great opportunity to travel." },
+        { "en": "decision", "ar": "قرار", "def": "a choice you make", "example": "Leaving my job was a hard decision." },
+        { "en": "turn down", "ar": "يرفض (عرض)", "def": "refuse an offer", "example": "He turned down the job offer." },
+        { "en": "look back", "ar": "يبص ورا / يفتكر اللي فات", "def": "think about the past", "example": "When I look back, I'm proud of what I did." },
+        { "en": "consequence", "ar": "عاقبة / نتيجة", "def": "a result of an action, often bad", "example": "Every decision has consequences." }
+      ],
+      "reading": {
+        "title": "The scholarship I didn't take",
+        "text": "Ten years ago, Hesham was offered a scholarship to do a master's degree in Germany. It was an amazing opportunity, but his father was ill at the time, and Hesham didn't want to leave his family. He turned it down. \"For years, I asked myself what would have happened if I had gone,\" he says. \"If I had accepted, I would have learned German, and maybe I would have got a job in Europe. My life would have been completely different.\" But when he looks back now, he doesn't see it only as a mistake. \"If I hadn't stayed, I wouldn't have spent my father's last two years with him. I wouldn't have met my wife, either. So I don't really regret it.\" Hesham's story shows that decisions we see as missed chances can also have positive consequences that we only notice later.",
+        "questions": [
+          { "q": "Why did Hesham turn down the scholarship?", "options": ["He failed the language test.", "His father was ill.", "He got a job in Cairo."], "answer": 1 },
+          { "q": "What would have happened if he had gone, in his opinion?", "options": ["He would have learned German.", "He would have met his wife.", "He would have stayed with his father."], "answer": 0 },
+          { "q": "How does Hesham feel about his decision now?", "options": ["He deeply regrets it.", "He doesn't really regret it.", "He is angry with his father."], "answer": 1 }
+        ]
+      },
+      "grammar": {
+        "title": "Third conditional + I wish / If only",
+        "explanation_en": "Use the third conditional for imaginary situations in the past: If + had + past participle, would have + past participle. It talks about things that didn't happen. To express regret about the past, use \"I wish / If only + had + past participle\": I wish I had studied harder.",
+        "explanation_ar": "الشرط التالت بنستخدمه لحاجة محصلتش في الماضي وبنتخيل لو كانت حصلت. الجملة بتبقى كده: If وبعدها had والتصريف التالت، وبعدين would have والتصريف التالت. مثلاً If I had studied, I would have passed يعني \"لو كنت ذاكرت كنت نجحت\"، والحقيقة إني مذاكرتش ومنجحتش. وعشان تعبّر عن الندم على حاجة فاتت تقول I wish أو If only وبعدها had والتصريف التالت: I wish I had listened يعني \"يا ريتني كنت سمعت الكلام\".",
+        "examples": ["If I had left earlier, I wouldn't have missed the train.", "She would have come if you had invited her.", "I wish I had taken that job."],
+        "exercises": [
+          { "type": "choose", "q": "If I ___ about the party, I would have come.", "options": ["knew", "had known", "would know"], "answer": 1 },
+          { "type": "choose", "q": "If she had studied, she ___ the exam.", "options": ["would pass", "would have passed", "had passed"], "answer": 1 },
+          { "type": "choose", "q": "I wish I ___ that phone. It's terrible.", "options": ["didn't buy", "hadn't bought", "wouldn't buy"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["had", "If", "you", "asked,", "I would have", "helped"], "answer": "If you had asked, I would have helped" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"يرفض عرض\" in English is...", "options": ["look back", "turn down", "regret"], "answer": 1 },
+        { "q": "If we ___ the map, we wouldn't have got lost.", "options": ["had checked", "checked", "would check"], "answer": 0 },
+        { "q": "I wish I ___ to my mother's advice.", "options": ["listened", "had listened", "would listen"], "answer": 1 },
+        { "q": "A chance to do something is an...", "options": ["opportunity", "consequence", "decision"], "answer": 0 },
+        { "q": "He ___ the job if he had applied.", "options": ["would get", "would have got", "had got"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "b2-u1-l5",
+      "order": 5,
+      "title_en": "What did they say?",
+      "title_ar": "قالوا إيه؟",
+      "words": [
+        { "en": "claim", "ar": "يدّعي / يقول إن", "def": "say something is true without proof", "example": "He claims he didn't see the message." },
+        { "en": "admit", "ar": "يعترف", "def": "agree that something bad is true", "example": "She admitted that she was wrong." },
+        { "en": "deny", "ar": "ينكر", "def": "say something is not true", "example": "The company denied the rumours." },
+        { "en": "announce", "ar": "يعلن", "def": "tell people something officially", "example": "They announced a new product." },
+        { "en": "warn", "ar": "يحذّر", "def": "tell someone about a possible danger", "example": "Doctors warned that it could be dangerous." },
+        { "en": "rumour", "ar": "إشاعة", "def": "a story that may not be true", "example": "There's a rumour that the manager is leaving." }
+      ],
+      "reading": {
+        "title": "The office rumour",
+        "text": "On Monday morning, a rumour spread around the office that the company was going to close the Alexandria branch. Mahmoud said he had heard it from someone in HR. He claimed that the decision had already been made and that everyone would be moved to Cairo. Several employees were worried and asked their manager what was going on. At first, she said she couldn't comment. But on Wednesday, the CEO sent an email to all staff. He denied that the branch would close and explained that they were only planning to move to a bigger building. He admitted that the company should have communicated earlier and promised that nobody would lose their job. He also warned employees not to share unconfirmed information. Mahmoud later told his colleagues that he had misunderstood a conversation in the kitchen.",
+        "questions": [
+          { "q": "What was the rumour about?", "options": ["salary cuts", "closing the Alexandria branch", "a new manager"], "answer": 1 },
+          { "q": "What was the real plan?", "options": ["to move to a bigger building", "to move everyone to Cairo", "to hire new staff"], "answer": 0 },
+          { "q": "What did the CEO admit?", "options": ["that the rumour was true", "that they should have communicated earlier", "that Mahmoud was right"], "answer": 1 }
+        ]
+      },
+      "grammar": {
+        "title": "Reported speech",
+        "explanation_en": "When we report what someone said, the tense usually moves one step back: present → past, past / present perfect → past perfect, will → would, can → could. Pronouns and time words change too (today → that day, tomorrow → the next day). Use reporting verbs: say (that), tell someone (that), claim, admit, deny, warn someone (not) to + verb.",
+        "explanation_ar": "الكلام المنقول هو إنك تحكي اللي حد قاله. غالباً الزمن بيرجع خطوة لورا: المضارع يبقى ماضي، والماضي يبقى ماضي تام (had + التصريف التالت)، وwill تبقى would، وcan تبقى could. مثلاً لو قال \"I am tired\" تحكيها He said he was tired. وكمان الضماير وكلمات الوقت بتتغير: today تبقى that day، وtomorrow تبقى the next day. وخد بالك من الفرق: بنقول say that من غير شخص بعدها، لكن tell لازم بعدها الشخص: He told me that...",
+        "examples": ["\"I'm leaving.\" → She said she was leaving.", "\"We will help.\" → They promised they would help.", "\"Don't be late.\" → He warned us not to be late."],
+        "exercises": [
+          { "type": "choose", "q": "\"I can swim.\" → He said he ___ swim.", "options": ["can", "could", "will"], "answer": 1 },
+          { "type": "choose", "q": "\"I saw the film.\" → She said she ___ the film.", "options": ["had seen", "has seen", "sees"], "answer": 0 },
+          { "type": "choose", "q": "He ___ me that the meeting was cancelled.", "options": ["said", "told", "spoke"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["she", "said", "She", "was", "busy"], "answer": "She said she was busy" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"ينكر\" in English is...", "options": ["admit", "deny", "announce"], "answer": 1 },
+        { "q": "\"I will call you.\" → He said he ___ call me.", "options": ["will", "would", "can"], "answer": 1 },
+        { "q": "She ___ that she had made a mistake.", "options": ["admitted", "denied", "warned"], "answer": 0 },
+        { "q": "The doctor warned him ___ smoke.", "options": ["not to", "don't", "to not"], "answer": 0 },
+        { "q": "A story that may not be true is a...", "options": ["claim", "rumour", "warning"], "answer": 1 }
+      ]
+    }
+  ]
+}
