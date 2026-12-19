@@ -72,6 +72,12 @@ export async function sendMagicLink(email: string): Promise<{ error?: string }> 
     if (/signups not allowed|not found|otp_disabled/i.test(error.message)) {
       return { error: "This email is not invited yet. Ask the app owner to invite you." };
     }
+    if (/rate limit|too many/i.test(error.message)) {
+      return { error: "Too many login emails were sent. Please wait a few minutes and try again." };
+    }
+    if (/for security purposes/i.test(error.message)) {
+      return { error: "Please wait a minute before asking for another login link." };
+    }
     return { error: error.message };
   }
   return {};
