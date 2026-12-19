@@ -7,8 +7,8 @@ import { Guard } from "@/components/Guard";
 import { Button, Card, Spinner } from "@/components/ui";
 import { findLesson, findUnit } from "@/lib/content";
 import { LEVEL_INFO } from "@/lib/levels";
-import { isLocalMode, ownerLearnerDetail, ownerLearners } from "@/lib/store";
-import type { Activity, OwnerLearner } from "@/lib/types";
+import { isLocalMode, ownerLearnerDetail, ownerLearners, ownerOverview } from "@/lib/store";
+import type { Activity, OwnerLearner, OwnerOverview } from "@/lib/types";
 
 const ACTIVITY_LABEL: Record<Activity, string> = {
   reading: "Reading",
@@ -144,10 +144,15 @@ function Owner() {
   const [list, setList] = useState<OwnerLearner[] | null>(null);
   const [err, setErr] = useState<string | null>(null);
 
+  const [overview, setOverview] = useState<OwnerOverview | null>(null);
+  const [ovErr, setOvErr] = useState<string | null>(null);
+
   const load = useCallback(() => {
     setErr(null);
     setList(null);
     ownerLearners().then(setList, (e) => setErr(e instanceof Error ? e.message : String(e)));
+    // Totals need fix-04; if it isn't installed yet the learner list still works.
+    ownerOverview().then(setOverview, (e) => setOvErr(e instanceof Error ? e.message : String(e)));
   }, []);
 
   useEffect(() => {
@@ -175,6 +180,48 @@ function Owner() {
         <Spinner />
       ) : (
         <>
+          {overview ? (
+            <Card className="flex flex-col gap-3">
+              <dl className="grid grid-cols-3 gap-2 text-center">
+                {[
+                  ["Learners", overview.learners],
+                  ["Active (7 days)", overview.active_7d],
+                  ["Minutes (7 days)", overview.minutes_7d],
+                  ["Lessons finished", overview.completions],
+                  ["Average score", overview.avg_score === null ? "–" : `${overview.avg_score}%`],
+                  ["Total minutes", overview.minutes_total],
+                  ["Words tracked", overview.words_tracked],
+                  ["Texts written", overview.writing_count],
+                  ["Conversations", overview.speaking_count],
+                ].map(([k, v]) => (
+                  <div key={k} className="rounded-xl bg-bg py-2">
+                    <dt className="text-[11px] text-muted">{k}</dt>
+                    <dd className="font-bold tabular-nums">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+              {overview.hardest.length > 0 && (
+                <div>
+                  <p className="mb-1 text-sm font-semibold">Hardest lessons (lowest average score)</p>
+                  <ul className="flex flex-col gap-1 text-sm">
+                    {overview.hardest.map((h) => (
+                      <li key={h.lesson_id} className="flex justify-between gap-3">
+                        <span className="min-w-0">{lessonName(h.lesson_id)}</span>
+                        <span className="shrink-0 tabular-nums text-muted">{h.avg_score}% · {h.attempts}×</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              {overview.xp_buckets.length > 0 && (
+                <p className="text-sm text-muted">
+                  XP spread: {overview.xp_buckets.map((b) => `${b.from}–${b.from + 99} XP: ${b.learners}`).join(" · ")}
+                </p>
+              )}
+            </Card>
+          ) : ovErr ? (
+            <p className="text-xs text-muted">Totals aren&apos;t available yet ({ovErr}).</p>
+          ) : null}
           <p className="text-sm text-muted">
             {list.length} {list.length === 1 ? "person" : "people"} · invite new learners in Supabase → Authentication → Users.
           </p>

@@ -3,11 +3,12 @@ import a2 from "@/content/a2-unit1.json";
 import b1 from "@/content/b1-unit1.json";
 import b2 from "@/content/b2-unit1.json";
 import c1 from "@/content/c1-unit1.json";
+import c2 from "@/content/c2-unit1.json";
 import listening from "@/content/listening.json";
-import type { Lesson, LessonProgress, Level, Listening, Unit } from "./types";
+import type { Lesson, LessonProgress, Level, Listening, Unit, Word } from "./types";
 import { levelIndex } from "./levels";
 
-export const UNITS: Unit[] = [a1, a2, b1, b2, c1] as Unit[];
+export const UNITS: Unit[] = [a1, a2, b1, b2, c1, c2] as Unit[];
 
 export const PASS_SCORE = 70; // unit review score needed to unlock the next unit
 
@@ -80,6 +81,36 @@ export function nextStep(level: Level | null, progress: LessonProgress[]):
     if (reviewStatus(unit, progress) === "open") return { kind: "review", unit };
   }
   return null;
+}
+
+export interface CatalogWord extends Word {
+  key: string; // lower-case English, unique
+  level: Level;
+  lessonId: string;
+  topic: string; // the lesson title, e.g. "My family"
+}
+
+/** Every vocabulary item in the course, in course order. */
+export const WORDS: CatalogWord[] = (() => {
+  const seen = new Set<string>();
+  const out: CatalogWord[] = [];
+  for (const u of UNITS)
+    for (const l of u.lessons)
+      for (const w of l.words) {
+        const key = w.en.toLowerCase();
+        if (seen.has(key)) continue;
+        seen.add(key);
+        out.push({ ...w, key, level: u.level, lessonId: l.id, topic: l.title_en });
+      }
+  return out;
+})();
+
+export function findWord(key: string) {
+  return WORDS.find((w) => w.key === key) ?? null;
+}
+
+export function lessonWords(lessonId: string) {
+  return WORDS.filter((w) => w.lessonId === lessonId);
 }
 
 export function wordsLearned(progress: LessonProgress[]) {

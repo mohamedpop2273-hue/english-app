@@ -1,0 +1,239 @@
+{
+  "id": "c2-u1",
+  "level": "C2",
+  "order": 1,
+  "title_en": "Mastery and Precision",
+  "title_ar": "الإتقان والدقة",
+  "lessons": [
+    {
+      "id": "c2-u1-l1",
+      "order": 1,
+      "title_en": "Formal hypotheticals",
+      "title_ar": "الافتراضات بالأسلوب الرسمي",
+      "words": [
+        { "en": "contingency", "ar": "احتمال طارئ / خطة بديلة", "def": "a possible future event that you must prepare for", "example": "We set aside money for every contingency." },
+        { "en": "unforeseen", "ar": "مش متوقع", "def": "not expected or predicted", "example": "Unforeseen delays pushed the launch back a month." },
+        { "en": "mitigate", "ar": "يخفف (من الضرر)", "def": "to make something bad less serious", "example": "Insurance can mitigate the cost of an accident." },
+        { "en": "liable", "ar": "مسؤول قانونياً", "def": "legally responsible for something", "example": "The company was held liable for the damage." },
+        { "en": "provision", "ar": "بند / ترتيب مسبق", "def": "a condition in an agreement, or something arranged in advance", "example": "The contract includes a provision for early termination." },
+        { "en": "in the event of", "ar": "في حالة", "def": "if something happens (formal)", "example": "In the event of fire, use the stairs." }
+      ],
+      "reading": {
+        "title": "Reading the small print",
+        "text": "Few people read a contract from beginning to end, yet the clauses they skip are often the ones that matter most. Consider a typical rental agreement. Buried in its later pages, there is usually a provision explaining who is liable should the property be damaged. Were a pipe to burst while the tenant is away, the outcome would depend entirely on a sentence most tenants have never seen.\n\nLawyers write in this way for a reason. Their task is to anticipate every contingency, however unlikely, and to fix in advance what each party must do. Hence the heavy, formal conditionals: Should the tenant wish to leave early, two months' notice must be given. Had the landlord been informed of the fault, he would have been obliged to repair it. These structures, with their inverted word order, sound old-fashioned in conversation, but on paper they signal precision and authority.\n\nThe problem is that precision for the lawyer can mean confusion for everyone else. A clause that begins 'In the event of any unforeseen circumstances beyond the reasonable control of either party' may be perfectly clear to a judge, but to an ordinary reader it is a wall of words. Consumer groups have therefore campaigned for plain-language contracts, arguing that a document nobody understands cannot be called a genuine agreement.\n\nSome companies have responded. Their contracts now use short sentences, everyday vocabulary and clear headings, while keeping the legal force of the original. Interestingly, disputes have not increased; if anything, they have fallen, perhaps because customers finally know what they have agreed to. It seems that the best way to mitigate risk is not always to add another clause, but to make sure the existing ones are understood.",
+        "questions": [
+          { "q": "Why do lawyers use formal conditionals, according to the text?", "options": ["to sound friendly", "to anticipate every possible situation precisely", "to make contracts shorter"], "answer": 1 },
+          { "q": "What is the main criticism of traditional contracts?", "options": ["They are too cheap.", "Ordinary readers cannot understand them.", "Judges dislike them."], "answer": 1 },
+          { "q": "What happened when companies used plain-language contracts?", "options": ["Disputes increased sharply.", "Disputes did not increase and may have fallen.", "Customers stopped signing them."], "answer": 1 }
+        ]
+      },
+      "grammar": {
+        "title": "Inverted conditionals: Were…, Had…, Should…",
+        "explanation_en": "In formal writing, 'if' can be dropped and the auxiliary moved to the front. Should + subject + verb = if something happens (possible future): Should you need help, call us. Were + subject + to + verb = if something happened (unlikely/hypothetical): Were prices to rise, demand would fall. Had + subject + past participle = if something had happened (past): Had I known, I would have come. Negatives use 'not' after the subject: Had she not called, we would have left. Never contract them: say 'Had I not', never 'Hadn't I'.",
+        "explanation_ar": "في الكتابة الرسمية تقدر تشيل if وتقدّم الفعل المساعد لأول الجملة. Should + فاعل + فعل يعني «لو حصل كذا» في المستقبل: Should you need help, call us. و Were + فاعل + to + فعل يعني افتراض بعيد: Were prices to rise, demand would fall. و Had + فاعل + التصريف التالت يعني «لو كان حصل» في الماضي: Had I known, I would have come. وفي النفي حط not بعد الفاعل: Had she not called. وماتختصرش أبداً: Had I not مش Hadn't I.",
+        "examples": [
+          "Should you have any questions, please contact our office.",
+          "Were the company to collapse, thousands would lose their jobs.",
+          "Had we left earlier, we would have caught the train."
+        ],
+        "exercises": [
+          { "type": "choose", "q": "___ you require further information, do not hesitate to ask.", "options": ["If", "Should", "Were"], "answer": 1 },
+          { "type": "choose", "q": "___ I known about the meeting, I would have attended.", "options": ["Had", "Should", "If had"], "answer": 0 },
+          { "type": "choose", "q": "Were the government ___ taxes, prices would rise.", "options": ["raise", "to raise", "raised"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["Had", "not", "she", "warned", "us", "we", "would", "have", "failed"], "answer": "Had she not warned us we would have failed" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"في حالة\" in formal English is...", "options": ["in the event of", "in spite of", "by way of"], "answer": 0 },
+        { "q": "To make a bad situation less serious is to...", "options": ["mitigate", "liable", "provision"], "answer": 0 },
+        { "q": "Choose the correct sentence.", "options": ["Hadn't I seen it, I wouldn't believe it.", "Had I not seen it, I wouldn't have believed it.", "Had not I seen it, I wouldn't have believed it."], "answer": 1 },
+        { "q": "___ the flight be cancelled, passengers will receive a full refund.", "options": ["Were", "Should", "Had"], "answer": 1 },
+        { "q": "The company was held ___ for the accident.", "options": ["liable", "unforeseen", "contingent"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "c2-u1-l2",
+      "order": 2,
+      "title_en": "Nominalisation and academic style",
+      "title_ar": "تحويل الأفعال لأسماء في الأسلوب الأكاديمي",
+      "words": [
+        { "en": "deterioration", "ar": "تدهور", "def": "the process of becoming worse", "example": "There has been a steady deterioration in air quality." },
+        { "en": "proliferation", "ar": "انتشار سريع", "def": "a rapid increase in number", "example": "The proliferation of smartphones changed how we read news." },
+        { "en": "implementation", "ar": "تنفيذ", "def": "the act of putting a plan into action", "example": "The implementation of the policy took three years." },
+        { "en": "underpin", "ar": "يكون أساس لـ", "def": "to support or form the basis of something", "example": "Strong data underpins every good decision." },
+        { "en": "salient", "ar": "بارز / أهم", "def": "most noticeable or important", "example": "She summarised the salient points of the report." },
+        { "en": "exacerbate", "ar": "يزوّد المشكلة سوء", "def": "to make a problem worse", "example": "The heat exacerbated the water shortage." }
+      ],
+      "reading": {
+        "title": "Why academic writing sounds the way it does",
+        "text": "Compare two sentences. The first: 'Because the government changed the law quickly, many small businesses struggled.' The second: 'The rapid implementation of the new legislation contributed to widespread difficulty among small businesses.' Both describe the same events, but the second sounds unmistakably academic. The difference lies largely in a process linguists call nominalisation: turning verbs and adjectives into nouns.\n\nNominalisation has genuine advantages. By converting 'changed quickly' into 'rapid implementation', a writer can treat an action as a thing, which can then be described, measured and connected to other things. It also allows ideas to be packed tightly together, so that a single sentence can carry the weight of a paragraph. In fields such as science and law, where precision and economy are valued, this density is often essential. The salient information sits in a few heavy noun phrases rather than being spread across several clauses.\n\nHowever, the same feature can exacerbate the difficulty of a text. When every action becomes a noun, the people who performed those actions tend to disappear. 'The deterioration of public trust' does not tell us who lost trust, or why. Critics argue that this vagueness is sometimes deliberate: responsibility is easier to avoid when no one appears to be doing anything. Moreover, readers must work harder to unpack long chains of nouns such as 'climate change adaptation policy implementation delays'.\n\nThe skilled writer, therefore, uses nominalisation selectively. Where a concept needs to be named and developed, a noun is the right tool. Where the reader needs to know who did what, a clear verb with a clear subject is usually better. Mastering academic English means knowing not only how to build these structures, but when to resist them.",
+        "questions": [
+          { "q": "What is nominalisation?", "options": ["using more verbs than nouns", "turning verbs and adjectives into nouns", "writing very short sentences"], "answer": 1 },
+          { "q": "What is one disadvantage mentioned?", "options": ["It hides who performed the action.", "It makes texts too informal.", "It cannot be used in science."], "answer": 0 },
+          { "q": "What does the writer recommend?", "options": ["Always avoid nominalisation.", "Use nominalisation in every sentence.", "Use it selectively, depending on what the reader needs."], "answer": 2 }
+        ]
+      },
+      "grammar": {
+        "title": "Nominalisation: verbs → noun phrases",
+        "explanation_en": "Nominalisation turns a clause into a noun phrase: 'Prices rose sharply' → 'a sharp rise in prices'; 'They failed to act' → 'their failure to act'. Typical patterns: adjective + noun + of/in (a significant increase in), possessive + noun (the committee's decision), noun + of + noun (the expansion of the market). Adverbs become adjectives (rapidly → rapid). Use it to name and develop ideas in formal writing, but keep a clear verb when you need to say who did what.",
+        "explanation_ar": "الـ nominalisation معناها تحوّل جملة فيها فعل لعبارة اسمية. مثلاً Prices rose sharply تبقى a sharp rise in prices. و They failed to act تبقى their failure to act. وأشهر الأشكال: صفة + اسم + of أو in (a significant increase in)، أو ملكية + اسم (the committee's decision)، أو اسم + of + اسم (the expansion of the market). والـ adverb بيتحول لـ adjective، يعني rapidly تبقى rapid. استخدمها في الكتابة الرسمية عشان تسمّي الأفكار وتطوّرها، بس لما عايز توضّح مين عمل إيه خلّي الفعل زي ما هو.",
+        "examples": [
+          "The economy grew slowly. → The slow growth of the economy",
+          "The council decided to close the library. → The council's decision to close the library",
+          "Unemployment increased significantly. → A significant increase in unemployment"
+        ],
+        "exercises": [
+          { "type": "choose", "q": "'The population expanded rapidly' becomes: 'the rapid ___ of the population'.", "options": ["expanding", "expansion", "expand"], "answer": 1 },
+          { "type": "choose", "q": "'They refused to cooperate' becomes: 'their ___ to cooperate'.", "options": ["refusal", "refusing", "refuse"], "answer": 0 },
+          { "type": "choose", "q": "Which phrase is correct? 'a dramatic ___ prices'", "options": ["fall of", "fall in", "fall at"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["The", "implementation", "of", "the", "plan", "was", "delayed"], "answer": "The implementation of the plan was delayed" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"تدهور\" in English is...", "options": ["proliferation", "deterioration", "implementation"], "answer": 1 },
+        { "q": "To make a problem worse is to...", "options": ["underpin", "exacerbate", "mitigate"], "answer": 1 },
+        { "q": "The nominalised form of 'decide' is...", "options": ["decisive", "decision", "decided"], "answer": 1 },
+        { "q": "'Sales increased sharply' as a noun phrase:", "options": ["a sharp increase in sales", "a sharply increase of sales", "sales' sharp increasing"], "answer": 0 },
+        { "q": "The ___ points are the most important ones.", "options": ["salient", "liable", "proliferate"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "c2-u1-l3",
+      "order": 3,
+      "title_en": "Ellipsis and substitution",
+      "title_ar": "الحذف والاستبدال في الكلام",
+      "words": [
+        { "en": "redundant", "ar": "زيادة / مالوش لازمة", "def": "not needed because it repeats something", "example": "Remove any redundant words from your essay." },
+        { "en": "concise", "ar": "مختصر ومفيد", "def": "short and clear, with no unnecessary words", "example": "Her answer was concise and convincing." },
+        { "en": "cohesion", "ar": "ترابط", "def": "the way parts of a text are connected", "example": "Linking words improve the cohesion of a paragraph." },
+        { "en": "implicit", "ar": "ضمني / مفهوم من غير ما يتقال", "def": "suggested but not stated directly", "example": "There was an implicit criticism in his comment." },
+        { "en": "verbose", "ar": "كلامه كتير ومطوّل", "def": "using more words than needed", "example": "The report was so verbose that nobody finished it." },
+        { "en": "streamline", "ar": "يبسّط ويسهّل", "def": "to make a system or text simpler and more efficient", "example": "We streamlined the application process." }
+      ],
+      "reading": {
+        "title": "Saying more with less",
+        "text": "Native speakers rarely repeat themselves in full. Asked whether they enjoyed a film, they are more likely to say 'I did' or 'Not really' than 'I enjoyed the film' or 'I did not really enjoy the film'. This habit of leaving words out, known as ellipsis, together with its close relative substitution, replacing a phrase with a short word such as 'so', 'one' or 'do', is one of the clearest markers of advanced fluency.\n\nLearners often produce sentences that are grammatically perfect yet strangely heavy. 'I wanted to visit the museum, but I did not have time to visit the museum' is correct, but no fluent speaker would say it. 'I wanted to visit the museum but didn't have time' or '…but didn't have time to' sounds natural because the listener can easily recover what is missing. The meaning is implicit in the context, so repeating it is redundant.\n\nSubstitution works in a similar way. 'Do you think it will rain?' 'I hope not.' 'I'm afraid so.' Here, 'not' and 'so' stand for entire clauses. 'Which jacket do you prefer?' 'The blue one.' 'One' replaces the noun. 'She said she'd finish the report today, and she did so.' 'Did so' replaces the whole verb phrase.\n\nThese devices do more than save time. They create cohesion, tying each sentence to the one before it and showing the listener that the speaker is following the conversation closely. A text without them feels verbose and mechanical; a text that overuses them can become confusing. The goal, as with most features of advanced English, is balance: be concise enough to sound natural, but never so economical that the reader has to guess what you mean.",
+        "questions": [
+          { "q": "What is ellipsis?", "options": ["repeating words for emphasis", "leaving out words the listener can understand", "using longer sentences"], "answer": 1 },
+          { "q": "In 'I'm afraid so', what does 'so' replace?", "options": ["a single noun", "a whole clause", "an adjective"], "answer": 1 },
+          { "q": "What risk does the writer mention?", "options": ["Overusing ellipsis can make a text confusing.", "Ellipsis is always incorrect in writing.", "Substitution makes texts longer."], "answer": 0 }
+        ]
+      },
+      "grammar": {
+        "title": "Ellipsis and substitution: so, not, one, do so",
+        "explanation_en": "Leave out words the listener can recover: 'She can swim but I can't (swim).' After hope, think, expect, suppose, be afraid: use 'so' for a positive clause and 'not' (or 'don't think so') for a negative one: 'Will it work?' 'I think so / I hope not.' Use 'one/ones' for countable nouns: 'the red one', 'the old ones'. Use 'do so' to replace a verb phrase in formal English: 'He promised to call and did so.' After 'to', you can keep 'to' and drop the verb: 'I'd love to.'",
+        "explanation_ar": "الحذف معناه إنك تشيل الكلام اللي المستمع يقدر يفهمه لوحده: She can swim but I can't. وبعد hope و think و expect و suppose و be afraid استخدم so لو الجملة مثبتة، و not لو منفية: I think so و I hope not. واستخدم one أو ones بدل الاسم اللي بيتعد: the red one و the old ones. وفي الأسلوب الرسمي do so بتاخد مكان الفعل وكل اللي بعده: He promised to call and did so. وبعد to ممكن تسيب to وتشيل الفعل: I'd love to.",
+        "examples": [
+          "\"Is the shop open on Fridays?\" \"I don't think so.\"",
+          "I don't like the large boxes; I'll take the small ones.",
+          "You were asked to submit the form, but you have not done so."
+        ],
+        "exercises": [
+          { "type": "choose", "q": "\"Will they cancel the trip?\" \"I hope ___.\"", "options": ["no", "not", "don't"], "answer": 1 },
+          { "type": "choose", "q": "These shoes are too tight. Have you got any bigger ___?", "options": ["one", "ones", "them"], "answer": 1 },
+          { "type": "choose", "q": "The minister was asked to resign but refused to ___.", "options": ["do it so", "do so", "so do"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["I", "wanted", "to", "help", "but", "couldn't"], "answer": "I wanted to help but couldn't" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"مختصر ومفيد\" in English is...", "options": ["verbose", "concise", "redundant"], "answer": 1 },
+        { "q": "\"Is it going to be difficult?\" \"I'm afraid ___.\"", "options": ["so", "it", "yes"], "answer": 0 },
+        { "q": "A text that uses too many words is...", "options": ["concise", "verbose", "implicit"], "answer": 1 },
+        { "q": "Which sentence uses ellipsis naturally?", "options": ["I can't come but Sara can.", "I can't come but Sara can come to it.", "I can't come but Sara she can come."], "answer": 0 },
+        { "q": "The way parts of a text connect is called...", "options": ["cohesion", "streamline", "provision"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "c2-u1-l4",
+      "order": 4,
+      "title_en": "Stance and evaluation",
+      "title_ar": "التعبير عن موقفك وتقييمك",
+      "words": [
+        { "en": "admittedly", "ar": "لازم أعترف إن", "def": "used to accept that something is true before making another point", "example": "Admittedly, the plan is expensive, but it will save money later." },
+        { "en": "conversely", "ar": "وبالعكس", "def": "in the opposite way", "example": "Prices rose in the city; conversely, they fell in rural areas." },
+        { "en": "notwithstanding", "ar": "بالرغم من", "def": "despite (very formal)", "example": "Notwithstanding the bad weather, the event was a success." },
+        { "en": "tenuous", "ar": "ضعيف / مش متين", "def": "very weak or uncertain", "example": "The link between the two events is tenuous at best." },
+        { "en": "compelling", "ar": "مقنع جداً", "def": "very convincing", "example": "She made a compelling case for change." },
+        { "en": "dubious", "ar": "مشكوك فيه", "def": "probably not true, honest or good", "example": "The figures come from a dubious source." }
+      ],
+      "reading": {
+        "title": "Reading between the lines of a review",
+        "text": "A good critic rarely says simply that a book is 'good' or 'bad'. Instead, the evaluation is woven into the language itself, through carefully chosen adverbs, adjectives and linking expressions. Learning to notice these signals is essential for understanding what a writer really thinks.\n\nConsider this sentence from a review of a recent historical novel: 'Admittedly, the research is impressive; the characters, however, are curiously lifeless.' The word 'admittedly' concedes a strength, but only to prepare the ground for a criticism. 'Curiously' adds a note of mild surprise, suggesting that the reviewer expected better. The overall judgement is negative, even though the first half of the sentence is positive.\n\nOther expressions reveal how confident a writer is. 'The evidence is compelling' shows strong agreement; 'the connection is tenuous' signals doubt; 'the statistics are dubious' goes further, hinting that the numbers may be unreliable or even manipulated. Words like 'arguably', 'ostensibly' and 'purportedly' allow a writer to report a claim while keeping a careful distance from it: 'The policy was ostensibly designed to help families' implies that its real purpose was something else.\n\nLinking expressions also carry stance. 'Notwithstanding its flaws, the film is a remarkable achievement' places the flaws in a subordinate position, making the praise dominant. Conversely, 'The film is visually stunning, yet ultimately hollow' ends on the criticism, which therefore stays with the reader. Advanced readers learn to follow these signals almost unconsciously; advanced writers learn to use them deliberately, so that every sentence communicates not only information but also an attitude towards it.",
+        "questions": [
+          { "q": "What is the reviewer's overall opinion of the historical novel?", "options": ["completely positive", "mostly negative despite praising the research", "neutral"], "answer": 1 },
+          { "q": "What does 'ostensibly designed to help families' suggest?", "options": ["It really helps families.", "Its real purpose may be different.", "It was designed by families."], "answer": 1 },
+          { "q": "Why does the end of a sentence matter, according to the text?", "options": ["The last idea tends to stay with the reader.", "Writers always put facts at the end.", "It is grammatically required."], "answer": 0 }
+        ]
+      },
+      "grammar": {
+        "title": "Stance adverbs and concession",
+        "explanation_en": "Stance adverbs show your attitude: certainty (undoubtedly, clearly), doubt (arguably, seemingly, ostensibly, purportedly), evaluation (curiously, regrettably, admittedly). Place them at the start of the clause or before the main verb: 'Arguably, it is the best solution' / 'It is arguably the best solution.' For concession, use admittedly/granted + point, then however/yet/but + your main point. Very formal: notwithstanding + noun ('Notwithstanding these concerns, …'). The idea you put last usually carries the most weight.",
+        "explanation_ar": "الـ stance adverbs بتبيّن رأيك وموقفك. فيه كلمات للتأكيد زي undoubtedly و clearly، وكلمات للشك زي arguably و seemingly و ostensibly و purportedly، وكلمات للتقييم زي curiously و regrettably و admittedly. حطها في أول الجملة أو قبل الفعل الأساسي: Arguably, it is the best solution أو It is arguably the best solution. ولو عايز تعترف بنقطة وبعدين تقول رأيك: ابدأ بـ admittedly أو granted، وبعدين however أو yet أو but وقول نقطتك الأساسية. وفي الأسلوب الرسمي جداً: notwithstanding + اسم. وخلي بالك إن الفكرة اللي بتيجي في الآخر هي اللي بتعلّم مع القارئ.",
+        "examples": [
+          "Admittedly, the hotel was expensive; the service, however, was outstanding.",
+          "The scheme was ostensibly launched to reduce traffic.",
+          "Notwithstanding the delays, the project was completed within budget."
+        ],
+        "exercises": [
+          { "type": "choose", "q": "___ the evidence is limited, but the conclusion still seems reasonable.", "options": ["Admittedly", "Conversely", "Undoubtedly"], "answer": 0 },
+          { "type": "choose", "q": "The link between the two studies is ___; more research is needed.", "options": ["compelling", "tenuous", "concise"], "answer": 1 },
+          { "type": "choose", "q": "Which word keeps the writer at a distance from a claim?", "options": ["clearly", "purportedly", "undoubtedly"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["It", "is", "arguably", "the", "finest", "novel", "of", "the", "decade"], "answer": "It is arguably the finest novel of the decade" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"مقنع جداً\" in English is...", "options": ["compelling", "dubious", "tenuous"], "answer": 0 },
+        { "q": "\"بالرغم من\" (very formal) is...", "options": ["notwithstanding", "conversely", "admittedly"], "answer": 0 },
+        { "q": "Something probably not true or honest is...", "options": ["dubious", "salient", "concise"], "answer": 0 },
+        { "q": "'Rents rose in the centre; ___, they fell in the suburbs.'", "options": ["conversely", "admittedly", "notwithstanding"], "answer": 0 },
+        { "q": "In 'The film is beautiful, yet hollow', the stronger idea is...", "options": ["beautiful", "hollow", "both equally"], "answer": 1 }
+      ]
+    },
+    {
+      "id": "c2-u1-l5",
+      "order": 5,
+      "title_en": "Irony and understatement",
+      "title_ar": "السخرية والتقليل المقصود",
+      "words": [
+        { "en": "understatement", "ar": "تقليل مقصود من الحاجة", "def": "saying something is less important or serious than it really is", "example": "Calling the storm 'a bit windy' was an understatement." },
+        { "en": "deadpan", "ar": "بوش جامد من غير ضحك", "def": "pretending to be serious when you are joking", "example": "He delivered the joke in a deadpan voice." },
+        { "en": "tongue-in-cheek", "ar": "بهزار / مش بجد", "def": "said as a joke, not meant seriously", "example": "Her tongue-in-cheek review made everyone laugh." },
+        { "en": "subtle", "ar": "خفيف ومش واضح أوي", "def": "not obvious; small but important", "example": "There is a subtle difference between the two words." },
+        { "en": "literal", "ar": "حرفي", "def": "using the basic, exact meaning of a word", "example": "Don't take his words too literally." },
+        { "en": "far from", "ar": "بعيد كل البعد عن", "def": "not at all", "example": "The results were far from perfect." }
+      ],
+      "reading": {
+        "title": "Why the British say 'not bad'",
+        "text": "Visitors to Britain are often puzzled by the national habit of understatement. A spectacular meal is described as 'not bad at all'; a disastrous storm that floods half a town is 'a bit of a nuisance'; a brilliant exam result earns the comment 'well, that's quite good'. To a listener who takes these words literally, the British can seem unenthusiastic or even rude. In reality, understatement is frequently a form of emphasis: the more dramatic the situation, the calmer the language.\n\nIrony works in a similar way, saying the opposite of what is meant. 'Lovely weather,' someone mutters as rain pours down. The words are positive, but the tone, the context and often a deadpan face make the real meaning clear. Much British humour depends on this gap between what is said and what is meant, which is why jokes delivered in a perfectly serious voice can be the funniest of all.\n\nFor learners, these features present a genuine challenge. Grammar and vocabulary are far from sufficient; understanding irony requires cultural knowledge and attention to subtle cues such as intonation and facial expression. A tongue-in-cheek comment in an email, without a smiling face to accompany it, may be read as a serious complaint. Misunderstandings in international workplaces frequently arise from exactly this kind of mismatch.\n\nThe solution is not to avoid irony, which is an important part of how many native speakers build rapport, but to become sensitive to it. When a statement seems surprisingly mild or oddly positive, ask whether the speaker might mean more, or the opposite. And when writing to people from other cultures, it is wise to use irony sparingly; what seems witty in London may simply seem confusing in Cairo or Tokyo.",
+        "questions": [
+          { "q": "Why might British understatement seem rude to visitors?", "options": ["Because they take the words literally.", "Because the British speak too loudly.", "Because visitors dislike the food."], "answer": 0 },
+          { "q": "What helps listeners understand irony in speech?", "options": ["only the dictionary meaning", "tone, context and facial expression", "longer sentences"], "answer": 1 },
+          { "q": "What does the writer advise when writing to people from other cultures?", "options": ["Never write emails.", "Use irony sparingly.", "Always use irony to build rapport."], "answer": 1 }
+        ]
+      },
+      "grammar": {
+        "title": "Litotes and softened negatives",
+        "explanation_en": "Understatement often uses a negative to express a positive (litotes): 'not bad' = good, 'not unlike' = similar to, 'not without problems' = with some problems, 'not exactly cheap' = expensive. Softeners reduce the force of a statement: 'a bit', 'rather', 'somewhat', 'slightly', 'hardly ideal'. 'Far from' + adjective/noun/-ing means 'not at all': 'far from easy'. To show irony in writing, context is essential; in formal writing prefer clear statements.",
+        "explanation_ar": "التقليل المقصود (litotes) بيستخدم النفي عشان يقول معنى إيجابي. not bad يعني كويس، و not unlike يعني شبه، و not without problems يعني فيه شوية مشاكل، و not exactly cheap يعني غالي. وفيه كلمات بتخفف الكلام زي a bit و rather و somewhat و slightly و hardly ideal. و far from + صفة أو اسم أو فعل بـ ing معناها «خالص مش كده»، زي far from easy. وفي الكتابة السخرية محتاجة سياق واضح، وفي الكتابة الرسمية الأحسن تكون مباشر.",
+        "examples": [
+          "The hotel was not exactly cheap, but it was worth it.",
+          "His explanation was far from convincing.",
+          "The plan is not without its risks."
+        ],
+        "exercises": [
+          { "type": "choose", "q": "'The test was not exactly easy' means it was...", "options": ["very easy", "quite difficult", "cancelled"], "answer": 1 },
+          { "type": "choose", "q": "The situation is ___ ideal: we have no staff and no budget.", "options": ["hardly", "far", "rather"], "answer": 0 },
+          { "type": "choose", "q": "'Not unlike' means...", "options": ["completely different from", "similar to", "better than"], "answer": 1 },
+          { "type": "order", "q": "Put the words in order:", "words": ["The", "results", "were", "far", "from", "satisfactory"], "answer": "The results were far from satisfactory" }
+        ]
+      },
+      "quiz": [
+        { "q": "\"حرفي\" in English is...", "options": ["literal", "subtle", "deadpan"], "answer": 0 },
+        { "q": "A joke said with a serious face is delivered...", "options": ["deadpan", "literally", "verbosely"], "answer": 0 },
+        { "q": "'Lovely weather!' (during a storm) is an example of...", "options": ["irony", "nominalisation", "ellipsis"], "answer": 0 },
+        { "q": "'Not bad at all' usually means...", "options": ["terrible", "quite good", "average"], "answer": 1 },
+        { "q": "Something not meant seriously is...", "options": ["tongue-in-cheek", "compelling", "liable"], "answer": 0 }
+      ]
+    }
+  ]
+}

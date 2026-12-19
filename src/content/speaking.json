@@ -1,0 +1,66 @@
+{
+  "roleplays": [
+    { "id": "r-a1-cafe", "level": "A1", "title": "At a café", "setting": "You are ordering a drink and something to eat.", "setting_ar": "إنت في كافيه وبتطلب مشروب وأكل.", "turns": [
+      { "partner": "Hello! What would you like to drink?", "task": "Ask for a drink politely.", "task_ar": "اطلب مشروب بأدب.", "example": "Can I have a coffee, please?", "keywords": ["can I have", "please"] },
+      { "partner": "Sure. Anything to eat?", "task": "Order something to eat.", "task_ar": "اطلب حاجة تاكلها.", "example": "Yes, a cheese sandwich, please.", "keywords": ["sandwich", "please"] },
+      { "partner": "That's eighty pounds.", "task": "Say you will pay by card and thank them.", "task_ar": "قول إنك هتدفع بالفيزا واشكره.", "example": "Here you are. Can I pay by card? Thank you!", "keywords": ["card", "thank you"] }
+    ]},
+    { "id": "r-a1-meet", "level": "A1", "title": "Meeting someone new", "setting": "You meet a new classmate.", "setting_ar": "بتقابل زميل جديد في الكورس.", "turns": [
+      { "partner": "Hi! I'm Adam. What's your name?", "task": "Say your name and say hello.", "task_ar": "قول اسمك وسلّم.", "example": "Hi Adam, my name is Mona. Nice to meet you.", "keywords": ["my name is", "nice to meet you"] },
+      { "partner": "Nice to meet you too. Where are you from?", "task": "Say where you are from.", "task_ar": "قول إنت منين.", "example": "I'm from Egypt. I live in Cairo.", "keywords": ["from", "live"] },
+      { "partner": "Cool! What do you do?", "task": "Say your job or what you study.", "task_ar": "قول بتشتغل إيه أو بتدرس إيه.", "example": "I'm a student. I study business.", "keywords": ["I'm a", "study"] }
+    ]},
+    { "id": "r-a2-hotel", "level": "A2", "title": "Hotel check-in", "setting": "You arrive at a hotel where you have a booking.", "setting_ar": "إنت واصل فندق وعندك حجز.", "turns": [
+      { "partner": "Good evening. How can I help you?", "task": "Say you have a booking and give your name.", "task_ar": "قول إن عندك حجز وقول اسمك.", "example": "Good evening. I have a booking for two nights. My name is Karim Hassan.", "keywords": ["booking", "nights"] },
+      { "partner": "Yes, I can see it. Would you like breakfast?", "task": "Ask what time breakfast is and if it is included.", "task_ar": "اسأل الفطار الساعة كام ولو داخل في السعر.", "example": "What time is breakfast? Is it included in the price?", "keywords": ["what time", "included"] },
+      { "partner": "From seven to ten, and yes, it's included.", "task": "Ask about the Wi-Fi password.", "task_ar": "اسأل على باسورد الواي فاي.", "example": "Great. Could you tell me the Wi-Fi password, please?", "keywords": ["could you", "password"] }
+    ]},
+    { "id": "r-a2-doctor", "level": "A2", "title": "At the doctor's", "setting": "You don't feel well and you visit a doctor.", "setting_ar": "إنت تعبان ورايح للدكتور.", "turns": [
+      { "partner": "Hello, what's the problem?", "task": "Describe how you feel.", "task_ar": "اوصف إنت حاسس بإيه.", "example": "I have a headache and a sore throat.", "keywords": ["I have", "headache"] },
+      { "partner": "How long have you had it?", "task": "Say since when.", "task_ar": "قول من إمتى.", "example": "Since Monday. I started feeling ill three days ago.", "keywords": ["since", "ago"] },
+      { "partner": "Take this medicine twice a day. Any questions?", "task": "Ask if you should take it before or after food.", "task_ar": "اسأل تاخده قبل ولا بعد الأكل.", "example": "Should I take it before or after meals?", "keywords": ["should I", "after"] }
+    ]},
+    { "id": "r-b1-interview", "level": "B1", "title": "Job interview", "setting": "You are in an interview for a job you want.", "turns": [
+      { "partner": "Thanks for coming. Can you tell me a little about yourself?", "task": "Introduce yourself and your experience.", "example": "Sure. I've worked in customer service for three years, and I really enjoy helping people solve problems.", "keywords": ["I've worked", "experience"] },
+      { "partner": "Why do you want to work here?", "task": "Give two reasons.", "example": "I'd like to work here because your company is growing fast, and I'd like to develop my skills in a bigger team.", "keywords": ["because", "I'd like"] },
+      { "partner": "What is one of your weaknesses?", "task": "Talk about a weakness and how you are improving it.", "example": "I used to find public speaking difficult, but I've been practising by giving short presentations at work.", "keywords": ["used to", "I've been"] }
+    ]},
+    { "id": "r-b1-shop", "level": "B1", "title": "Returning a product", "setting": "You want to return shoes that are too small.", "turns": [
+      { "partner": "Hi, how can I help?", "task": "Explain the problem.", "example": "I bought these shoes last week, but unfortunately they're too small.", "keywords": ["bought", "too small"] },
+      { "partner": "Do you have the receipt?", "task": "Answer and ask for an exchange or a refund.", "example": "Yes, here it is. Could I exchange them for a bigger size, or get a refund?", "keywords": ["exchange", "refund"] },
+      { "partner": "We don't have a bigger size, I'm afraid.", "task": "Decide politely what you want.", "example": "In that case, I'd prefer a refund, please.", "keywords": ["in that case", "prefer"] }
+    ]},
+    { "id": "r-b2-meeting", "level": "B2", "title": "Disagreeing in a meeting", "setting": "Your colleague suggests a plan you think is risky.", "turns": [
+      { "partner": "I think we should launch the app next week.", "task": "Disagree politely and give a reason.", "example": "I see your point, but I'm not sure we're ready. We still haven't finished testing the payment system.", "keywords": ["I see your point", "but"] },
+      { "partner": "But our competitors might launch first.", "task": "Acknowledge the risk and suggest a compromise.", "example": "That's a fair concern. What if we launched a small beta next week and the full version a month later?", "keywords": ["fair", "what if"] },
+      { "partner": "Hmm, that could work. Who would test the beta?", "task": "Make a clear proposal.", "example": "We could invite fifty of our most active users and ask them for feedback within two weeks.", "keywords": ["we could", "feedback"] }
+    ]},
+    { "id": "r-b2-landlord", "level": "B2", "title": "Talking to a landlord", "setting": "The heating in your flat has been broken for a week.", "turns": [
+      { "partner": "Hello, you called about a problem?", "task": "Explain the problem and how long it has lasted.", "example": "Yes, the heating has been broken for a week, and it's getting really cold at night.", "keywords": ["has been", "for a week"] },
+      { "partner": "I'm sorry, the repair man is very busy.", "task": "Insist politely and ask for a date.", "example": "I understand, but it really needs to be fixed soon. Could you give me a date when someone will come?", "keywords": ["needs to be", "could you"] },
+      { "partner": "Maybe next Thursday.", "task": "Ask for a temporary solution.", "example": "If it can't be sooner, would you be able to provide an electric heater until then?", "keywords": ["if", "would you be able to"] }
+    ]},
+    { "id": "r-c1-debate", "level": "C1", "title": "A panel discussion", "setting": "You are on a panel about technology in schools.", "turns": [
+      { "partner": "Should phones be banned in schools?", "task": "Give a nuanced opinion.", "example": "It's not a simple yes or no. While phones can be distracting, banning them outright ignores how useful they can be for research.", "keywords": ["while", "outright"] },
+      { "partner": "But studies show grades improve after bans.", "task": "Question the evidence and add a counterpoint.", "example": "Some studies do suggest that, although it's hard to separate the effect of the ban from other changes. What matters more is how phones are used.", "keywords": ["although", "what matters"] },
+      { "partner": "So what would you recommend?", "task": "Recommend a policy with justification.", "example": "I'd recommend clear rules: phones away during lessons, but allowed for specific tasks. That way students learn to use them responsibly.", "keywords": ["I'd recommend", "that way"] }
+    ]},
+    { "id": "r-c1-negotiation", "level": "C1", "title": "Salary negotiation", "setting": "You received a job offer, but the salary is lower than you expected.", "turns": [
+      { "partner": "We're pleased to offer you the position. Do you have any questions?", "task": "Thank them and raise the salary issue diplomatically.", "example": "Thank you, I'm delighted. Before accepting, I'd like to discuss the salary, which is somewhat below what I was expecting.", "keywords": ["delighted", "I'd like to discuss"] },
+      { "partner": "What figure did you have in mind?", "task": "Give a figure and justify it.", "example": "Given my five years of experience and the market rate for this role, I was thinking of something closer to twenty percent higher.", "keywords": ["given", "market rate"] },
+      { "partner": "That's above our budget.", "task": "Suggest alternatives to salary.", "example": "I understand. Would there be any flexibility on other benefits, such as remote working days or a review after six months?", "keywords": ["flexibility", "such as"] }
+    ]},
+    { "id": "r-c2-crisis", "level": "C2", "title": "Handling a difficult question", "setting": "You are a company spokesperson. A journalist asks about a product recall.", "turns": [
+      { "partner": "Isn't it true that your company knew about the fault for months?", "task": "Respond carefully without admitting more than the facts.", "example": "What I can say is that the issue was first reported in March, and our engineers began investigating immediately.", "keywords": ["what I can say", "immediately"] },
+      { "partner": "But customers say they were never warned.", "task": "Acknowledge the concern and explain what is being done.", "example": "Admittedly, our communication could have been faster. That is precisely why we are now contacting every affected customer directly.", "keywords": ["admittedly", "precisely why"] },
+      { "partner": "Will anyone take responsibility?", "task": "Answer with a formal hypothetical and a commitment.", "example": "Should the review find that procedures were not followed, we will act on its findings without hesitation.", "keywords": ["should", "without hesitation"] }
+    ]}
+  ],
+  "pronunciation": [
+    { "id": "p-pb", "title": "P and B", "why": "Arabic has no /p/ sound, so 'p' often becomes 'b'. Push a little air out for p.", "why_ar": "مفيش حرف p في العربي، فبيطلع b. طلّع نفس خفيف مع p.", "pairs": [["pen", "Ben"], ["pack", "back"], ["pill", "bill"]], "sentences": ["Please put the pen in the bag.", "Peter parked by the busy park."] },
+    { "id": "p-vf", "title": "V and F", "why": "Arabic has no /v/. Touch your top teeth to your lower lip and use your voice.", "why_ar": "مفيش حرف v في العربي. حط سنانك اللي فوق على شفايفك اللي تحت وطلّع صوت.", "pairs": [["fan", "van"], ["fine", "vine"], ["safe", "save"]], "sentences": ["I have a very valuable vase.", "Five vans arrived in the village."] },
+    { "id": "p-ie", "title": "Short i and long ee", "why": "'ship' is short, 'sheep' is long. Don't make every i long.", "why_ar": "ship قصيرة وsheep طويلة. ماتطوّلش كل i.", "pairs": [["ship", "sheep"], ["sit", "seat"], ["live", "leave"]], "sentences": ["Sit in this seat, please.", "Did you live here or leave last week?"] },
+    { "id": "p-th", "title": "TH sounds", "why": "Put your tongue between your teeth for 'th'. Don't say 'z' or 's' or 't'.", "why_ar": "حط لسانك بين سنانك في th. ماتقولهاش ز أو س أو ت.", "pairs": [["think", "sink"], ["three", "tree"], ["then", "zen"]], "sentences": ["I think there are three of them.", "This is the third thing they thought about."] },
+    { "id": "p-clusters", "title": "Consonant groups", "why": "Don't add a vowel before or inside groups like 'str' or 'spr' (say 'street', not 'estreet').", "why_ar": "ماتزوّدش حرف متحرك قبل أو جوّه الحروف المتجمعة (street مش استريت).", "pairs": [["street", "treat"], ["spring", "string"], ["school", "cool"]], "sentences": ["She studies at a school on Spring Street.", "The strong student spoke first."] }
+  ]
+}

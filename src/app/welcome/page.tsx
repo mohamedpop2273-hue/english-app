@@ -67,8 +67,8 @@ function Welcome() {
         <p className="font-semibold">How it works</p>
         <ol className="list-decimal pl-5 text-[15px] text-muted space-y-1">
           <li>Take a short placement test (about 10 minutes).</li>
-          <li>Get your level: A1 (beginner) to C1 (advanced).</li>
-          <li>Follow your daily lessons: words, reading, grammar and a quiz.</li>
+          <li>Get your level: A1 (beginner) to C2 (proficient).</li>
+          <li>Follow your daily plan: lessons, word review, writing, speaking and listening.</li>
         </ol>
         <Ar className="text-sm text-muted">
           هتعمل اختبار قصير يحدد مستواك، وبعدين تمشي على دروس يومية فيها كلمات جديدة وقراءة وقواعد واختبار صغير.

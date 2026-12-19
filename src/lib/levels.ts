@@ -31,6 +31,12 @@ export const LEVEL_INFO: Record<Level, { en: string; ar: string; canDo: string; 
     canDo: "Use fluent, flexible English for work and study, with idioms and nuance.",
     canDoAr: "تتكلم بطلاقة ومرونة في الشغل والدراسة، وتستخدم تعبيرات ومعاني دقيقة.",
   },
+  C2: {
+    en: "Proficient",
+    ar: "متمكّن",
+    canDo: "Understand almost everything, write precise formal texts, and catch irony and subtle meaning.",
+    canDoAr: "تفهم تقريباً كل حاجة، تكتب نصوص رسمية دقيقة، وتلقط السخرية والمعاني الخفية.",
+  },
 };
 
 /**

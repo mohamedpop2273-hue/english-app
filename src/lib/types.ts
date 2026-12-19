@@ -1,5 +1,5 @@
-export type Level = "A1" | "A2" | "B1" | "B2" | "C1";
-export const LEVELS: Level[] = ["A1", "A2", "B1", "B2", "C1"];
+export type Level = "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
+export const LEVELS: Level[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
 
 export type Skill = "grammar" | "vocabulary" | "reading";
 
@@ -81,6 +81,59 @@ export interface CompletionResult {
   day: ActivityDay;
   xp: number;
   streak: number;
+}
+
+/** One issue found by the free writing checker (LanguageTool). */
+export interface WritingIssue {
+  offset: number;
+  length: number;
+  message: string;
+  shortMessage: string;
+  replacements: string[];
+  rule: string; // rule description
+  category: string; // e.g. GRAMMAR, TYPOS, PUNCTUATION
+}
+
+export interface WritingFeedback {
+  issues: WritingIssue[];
+  checker: "languagetool";
+  minWords: number;
+}
+
+export interface WritingSubmission {
+  id: number;
+  lesson_id: string; // writing task id
+  text: string;
+  corrected: string;
+  feedback: WritingFeedback;
+  score: number;
+  level: string | null;
+  word_count: number;
+  created_at: string;
+}
+
+export interface ConversationRecord {
+  id: number;
+  scenario: string;
+  messages: { who: "partner" | "me"; text: string; score?: number }[];
+  feedback: { issues: number; words: number; keywordsHit: number; keywordsTotal: number };
+  level: string | null;
+  score: number;
+  created_at: string;
+}
+
+export interface OwnerOverview {
+  learners: number;
+  active_7d: number;
+  minutes_7d: number;
+  minutes_total: number;
+  completions: number;
+  avg_score: number | null;
+  xp_buckets: { from: number; learners: number }[];
+  hardest: { lesson_id: string; attempts: number; avg_score: number }[];
+  words_tracked: number;
+  writing_count: number;
+  speaking_count: number;
 }
 
 export interface OwnerLearner {

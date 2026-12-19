@@ -2,7 +2,9 @@
 
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
 import * as store from "@/lib/store";
-import { friendlyError } from "@/lib/progress";
+import { friendlyError, today } from "@/lib/progress";
+import { lessonWords, WORDS } from "@/lib/content";
+import { newWordState, type WordState } from "@/lib/srs";
 import type { CompletionInput, CompletionResult, Level, PlacementResult, UserData } from "@/lib/types";
 
 export { computeStreak } from "@/lib/progress";
@@ -24,6 +26,13 @@ interface Ctx {
   setName: (name: string, goal: number) => Promise<void>;
   finishPlacement: (r: PlacementResult) => Promise<void>;
   completeLesson: (input: CompletionInput) => Promise<CompletionResult>;
+  /** The learner's review list (null until loaded). */
+  words: WordState[] | null;
+  wordsError: string | null;
+  loadWords: () => Promise<void>;
+  saveWord: (w: WordState) => Promise<void>;
+  /** Adds practice minutes (no XP) to today. */
+  logStudy: (seconds: number) => Promise<void>;
 }
 
 const AppCtx = createContext<Ctx | null>(null);
@@ -128,6 +137,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     loadedFor.current = null;
     setUserId(null);
     setData(null);
+    setWords(null);
   };
 
   const setName = async (name: string, goal: number) => {
@@ -167,7 +177,52 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       },
     );
     setFlash(res.duplicate ? "Already saved ✓" : `Saved ✓ +${res.xpGained} XP`);
+    // New words go into the review list. If this fails they are added the next time the list loads.
+    const fresh = lessonWords(input.lessonId).map((w) => newWordState(w.key, w.ar, w.level, w.lessonId, today()));
+    store.addWords(userId, fresh).then(
+      () => setWords((list) => (list ? [...list, ...fresh.filter((f) => !list.some((x) => x.word === f.word))] : list)),
+      (e) => console.warn("Words will be added on next load:", e),
+    );
     return res;
+  };
+
+  const [words, setWords] = useState<WordState[] | null>(null);
+  const [wordsError, setWordsError] = useState<string | null>(null);
+
+  /** Loads the review list and adds any words from finished lessons that are missing. */
+  const loadWords = useCallback(async () => {
+    if (!userId || !data) return;
+    setWordsError(null);
+    try {
+      const list = await store.loadWords(userId);
+      const have = new Set(list.map((w) => w.word));
+      const done = new Set(data.progress.map((p) => p.lesson_id));
+      const missing = WORDS.filter((w) => done.has(w.lessonId) && !have.has(w.key)).map((w) =>
+        newWordState(w.key, w.ar, w.level, w.lessonId, today()),
+      );
+      if (missing.length) await store.addWords(userId, missing);
+      setWords([...list, ...missing]);
+    } catch (e) {
+      setWordsError(friendlyError(e));
+    }
+  }, [userId, data]);
+
+  const saveWord = async (w: WordState) => {
+    if (!userId) return;
+    await store.saveWord(userId, w);
+    setWords((list) => list && list.map((x) => (x.word === w.word ? w : x)));
+  };
+
+  const logStudy = async (seconds: number) => {
+    const r = await store.logStudy(seconds);
+    if (r.day)
+      setData((d) =>
+        d && {
+          ...d,
+          profile: { ...d.profile, streak: r.streak ?? d.profile.streak },
+          activity: [...d.activity.filter((a) => a.date !== r.day!.date), r.day!],
+        },
+      );
   };
 
   return (
@@ -176,6 +231,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         ready, userId, data, error, pending, flash,
         clearFlash: () => setFlash(null),
         reload, retryPending, startLocal, signOut, setName, finishPlacement, completeLesson,
+        words, wordsError, loadWords, saveWord, logStudy,
       }}
     >
       {children}

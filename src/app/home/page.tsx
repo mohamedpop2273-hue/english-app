@@ -8,6 +8,8 @@ import { Ar, Button, ButtonLink, Card, ProgressBar } from "@/components/ui";
 import { lessonStatus, nextStep, reviewStatus, unitStatus, UNITS, wordsLearned, reviewId } from "@/lib/content";
 import { LEVEL_INFO } from "@/lib/levels";
 import { isLocalMode, today } from "@/lib/store";
+import { todaysPlan } from "@/lib/plan";
+import { BottomNav } from "@/components/Nav";
 
 function Stat({ icon, value, label }: { icon: string; value: string | number; label: string }) {
   return (
@@ -30,7 +32,7 @@ function Dot({ status, n }: { status: "locked" | "open" | "done"; n: number | st
 }
 
 function Home() {
-  const { data, signOut, pending, retryPending, flash, clearFlash } = useApp();
+  const { data, signOut, pending, retryPending, flash, clearFlash, words, loadWords } = useApp();
   const [menu, setMenu] = useState(false);
   const [retrying, setRetrying] = useState(false);
   const [retryErr, setRetryErr] = useState<string | null>(null);
@@ -43,7 +45,12 @@ function Home() {
     return () => clearTimeout(t);
   }, [flash, clearFlash]);
 
+  useEffect(() => {
+    if (words === null && data) loadWords();
+  }, [words, data, loadWords]);
+
   if (!data) return null;
+  const plan = todaysPlan(data, words, null);
   const { profile, progress, placement, activity } = data;
   const level = profile.level;
   const step = nextStep(level, progress);
@@ -128,6 +135,27 @@ function Home() {
         <ProgressBar value={(todayMin / profile.daily_goal_min) * 100} className="mt-2" />
       </Card>
 
+      {plan.length > 0 && (
+        <Card className="flex flex-col gap-2">
+          <p className="font-semibold">Today&apos;s plan · about {plan.reduce((s, t) => s + t.minutes, 0)} min</p>
+          <ul className="flex flex-col gap-1">
+            {plan.map((t) => (
+              <li key={t.id}>
+                <Link href={t.href} className="flex items-center gap-3 rounded-xl py-1.5">
+                  <span className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-sm font-bold ${t.done ? "bg-ok text-white" : "border-2 border-line"}`}>
+                    {t.done ? "✓" : ""}
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <span className={`block font-medium ${t.done ? "text-muted line-through" : ""}`}>{t.title}</span>
+                    <span className="block truncate text-xs text-muted">{t.detail} · ~{t.minutes} min</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Card>
+      )}
+
       {step ? (
         <Card className="bg-brand! text-white border-0!">
           <p className="text-sm opacity-80">
@@ -159,7 +187,7 @@ function Home() {
               <ProgressBar value={placement.scores_per_skill[s]} className="mt-1" />
             </div>
           ))}
-          <p className="text-xs text-muted mt-1">Every lesson now includes listening and speaking practice. Writing arrives in a later update.</p>
+          <p className="text-xs text-muted mt-1">From your placement test. <Link href="/progress" className="underline">See your skills from lessons</Link>.</p>
         </Card>
       )}
 
@@ -213,6 +241,7 @@ function Home() {
       })}
 
       {!step && <ButtonLink href="/placement" variant="ghost">Retake placement test</ButtonLink>}
+      <BottomNav />
     </div>
   );
 }

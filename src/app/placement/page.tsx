@@ -26,7 +26,7 @@ function Placement() {
       <div className="flex min-h-dvh flex-col gap-5 py-10">
         <h1 className="text-3xl font-extrabold">Placement test</h1>
         <Card className="flex flex-col gap-2">
-          <p>20 questions · about 10 minutes</p>
+          <p>{PLACEMENT.length} questions · about 12 minutes</p>
           <p className="text-muted text-[15px]">
             Questions start easy and get harder. If you don&apos;t know an answer, just make your best guess. It&apos;s fine!
           </p>

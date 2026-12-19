@@ -5,9 +5,14 @@
  * - If not set → "local test mode": data is saved only in this browser (for testing on your PC).
  */
 import { createClient, SupabaseClient } from "@supabase/supabase-js";
+import type { WordState } from "./srs";
 import type {
+  Activity,
   ActivityDay,
   AttemptResult,
+  ConversationRecord,
+  OwnerOverview,
+  WritingSubmission,
   CompletionInput,
   CompletionResult,
   LessonProgress,
@@ -141,7 +146,7 @@ export function startLocal(): UserData {
 
 export async function signOut() {
   if (isLocalMode) {
-    for (const k of [LS_KEY, LS_SPEAK, LS_DONE]) localStorage.removeItem(k);
+    for (const k of [LS_KEY, LS_SPEAK, LS_DONE, LS_WORDS, LS_WRITING, LS_SPEAKING]) localStorage.removeItem(k);
     return;
   }
   const { error } = await supabase().auth.signOut();
@@ -272,7 +277,133 @@ export function removePending(id: string) {
   writeJSON(LS_PENDING, readJSON<Pending[]>(LS_PENDING, []).filter((p) => p.input.id !== id));
 }
 
+// ---------------- Vocabulary review ----------------
+const LS_WORDS = "english-app-local-words-v1";
+const WORD_COLS = "word,meaning_ar,ease,interval_days,due_date,reps,lapses,status,favorite,last_reviewed,level,lesson_id";
+
+export async function loadWords(userId: string): Promise<WordState[]> {
+  if (isLocalMode) return Object.values(readJSON<Record<string, WordState>>(LS_WORDS, {}));
+  const { data, error } = await supabase().from("user_words").select(WORD_COLS).eq("user_id", userId);
+  if (error) fail(error);
+  return (data ?? []) as WordState[];
+}
+
+/** Adds words to the learner's review list; words already there are left unchanged. */
+export async function addWords(userId: string, words: WordState[]) {
+  if (!words.length) return;
+  if (isLocalMode) {
+    const all = readJSON<Record<string, WordState>>(LS_WORDS, {});
+    for (const w of words) if (!all[w.word]) all[w.word] = w;
+    writeJSON(LS_WORDS, all);
+    return;
+  }
+  const { error } = await supabase()
+    .from("user_words")
+    .upsert(words.map((w) => ({ ...w, user_id: userId })), { onConflict: "user_id,word", ignoreDuplicates: true });
+  if (error) fail(error);
+}
+
+export async function saveWord(userId: string, w: WordState) {
+  if (isLocalMode) {
+    const all = readJSON<Record<string, WordState>>(LS_WORDS, {});
+    all[w.word] = w;
+    writeJSON(LS_WORDS, all);
+    return;
+  }
+  const { word, ...rest } = w;
+  const { error } = await supabase().from("user_words").update(rest).eq("user_id", userId).eq("word", word);
+  if (error) fail(error);
+}
+
+/** Adds practice time (no XP) to today and keeps the streak current. */
+export async function logStudy(seconds: number): Promise<{ day?: ActivityDay; streak?: number }> {
+  if (seconds < 30) return {};
+  if (isLocalMode) {
+    const d = readLocal() ?? startLocal();
+    const date = todayKey();
+    const old = d.activity.find((a) => a.date === date);
+    const day = { date, minutes: (old?.minutes ?? 0) + Math.max(1, Math.round(Math.min(seconds, 1800) / 60)), xp: old?.xp ?? 0 };
+    const activity = [...d.activity.filter((a) => a.date !== date), day];
+    const streak = computeStreak(activity.map((a) => a.date));
+    writeLocal({ ...d, activity, profile: { ...d.profile, streak } });
+    return { day, streak };
+  }
+  const { data, error } = await supabase().rpc("log_study", { p_seconds: Math.round(seconds), p_local_date: todayKey() });
+  if (error) fail(error);
+  const r = data as { logged: boolean; day?: ActivityDay; streak?: number };
+  return r.logged ? { day: r.day, streak: r.streak } : {};
+}
+
+// ---------------- Writing & speaking practice history ----------------
+const LS_WRITING = "english-app-local-writing-v1";
+const LS_SPEAKING = "english-app-local-conversations-v1";
+
+export async function saveWriting(userId: string, w: Omit<WritingSubmission, "id" | "created_at">) {
+  const row = { ...w, created_at: new Date().toISOString() };
+  if (isLocalMode) {
+    const list = readJSON<WritingSubmission[]>(LS_WRITING, []);
+    writeJSON(LS_WRITING, [...list, { ...row, id: list.length + 1 }].slice(-100));
+    return;
+  }
+  const { error } = await supabase().from("writing_submissions").insert({ ...w, user_id: userId });
+  if (error) fail(error);
+}
+
+export async function loadWriting(userId: string): Promise<WritingSubmission[]> {
+  if (isLocalMode) return readJSON<WritingSubmission[]>(LS_WRITING, []).reverse();
+  const { data, error } = await supabase()
+    .from("writing_submissions")
+    .select("id,lesson_id,text,corrected,feedback,score,level,word_count,created_at")
+    .eq("user_id", userId)
+    .order("created_at", { ascending: false })
+    .limit(50);
+  if (error) fail(error);
+  return (data ?? []) as WritingSubmission[];
+}
+
+export async function saveConversation(userId: string, c: Omit<ConversationRecord, "id" | "created_at">) {
+  if (isLocalMode) {
+    const list = readJSON<ConversationRecord[]>(LS_SPEAKING, []);
+    writeJSON(LS_SPEAKING, [...list, { ...c, id: list.length + 1, created_at: new Date().toISOString() }].slice(-100));
+    return;
+  }
+  const { error } = await supabase().from("conversations").insert({ ...c, user_id: userId });
+  if (error) fail(error);
+}
+
+export async function loadConversations(userId: string): Promise<ConversationRecord[]> {
+  if (isLocalMode) return readJSON<ConversationRecord[]>(LS_SPEAKING, []).reverse();
+  const { data, error } = await supabase()
+    .from("conversations")
+    .select("id,scenario,messages,feedback,level,score,created_at")
+    .eq("user_id", userId)
+    .order("created_at", { ascending: false })
+    .limit(50);
+  if (error) fail(error);
+  return (data ?? []) as ConversationRecord[];
+}
+
+/** The learner's own answers, for the progress page (local mode has none). */
+export async function loadMyAttempts(userId: string) {
+  if (isLocalMode) return [] as { activity: Activity; correct: boolean | null; score: number | null; created_at: string }[];
+  const { data, error } = await supabase()
+    .from("attempt_results")
+    .select("activity,correct,score,created_at")
+    .eq("user_id", userId)
+    .order("created_at", { ascending: false })
+    .limit(2000);
+  if (error) fail(error);
+  return (data ?? []) as { activity: Activity; correct: boolean | null; score: number | null; created_at: string }[];
+}
+
 // ---------------- Owner dashboard ----------------
+
+export async function ownerOverview(): Promise<OwnerOverview> {
+  const { data, error } = await supabase().rpc("owner_overview");
+  if (error) fail(error);
+  return data as OwnerOverview;
+}
+
 
 /** Allowed only for owners; the database refuses everyone else. */
 export async function ownerLearners(): Promise<OwnerLearner[]> {
