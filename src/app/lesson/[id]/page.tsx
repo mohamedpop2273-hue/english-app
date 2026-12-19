@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useApp } from "@/components/AppProvider";
 import { Guard } from "@/components/Guard";
 import { ChoiceQuestion, OrderQuestion } from "@/components/Questions";
@@ -10,7 +10,9 @@ import { Ar, Button, Card, SpeakButton, StepHeader } from "@/components/ui";
 import { Dictation, ListeningPlayer, RepeatAfterMe } from "@/components/Voice";
 import { findLesson, findListening, speakingSentences } from "@/lib/content";
 import { helpMode, HelpMode } from "@/lib/levels";
-import type { ChoiceQuestion as CQ, GrammarExercise, Lesson, Listening, Word } from "@/lib/types";
+import { newId, scoreOf, today, xpFor } from "@/lib/progress";
+import { useActiveTime } from "@/lib/useActiveTime";
+import type { Activity, AttemptResult, ChoiceQuestion as CQ, GrammarExercise, Lesson, Listening, SpeakingTry, Word } from "@/lib/types";
 
 type Screen =
   | { kind: "intro" }
@@ -197,20 +199,38 @@ function GrammarExplain({ g, mode }: { g: Lesson["grammar"]; mode: HelpMode }) {
   );
 }
 
+/** Which skill a graded screen belongs to (stored with each answer). */
+const ACTIVITY: Partial<Record<Screen["kind"], Activity>> = {
+  readQ: "reading",
+  listenQ: "listening",
+  dictation: "dictation",
+  ex: "grammar",
+  quiz: "quiz",
+  speak: "speaking",
+};
+
 function LessonPlayer({ id }: { id: string }) {
   const found = findLesson(id);
-  const { completeLesson, saveSpeaking } = useApp();
+  const { completeLesson } = useApp();
   const router = useRouter();
   const listening = findListening(id);
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const screens = useMemo(() => (found ? buildScreens(found.lesson, listening) : []), [id]);
   const [idx, setIdx] = useState(0);
   // Results are stored per screen, so going Back and answering again replaces the old answer.
-  const [results, setResults] = useState<Record<number, boolean>>({});
+  const [results, setResults] = useState<Record<number, { ok: boolean; secs: number }>>({});
   const [spokenBy, setSpokenBy] = useState<Record<number, number>>({}); // best score per speaking screen
+  const [tries, setTries] = useState<SpeakingTry[]>([]);
   const [saving, setSaving] = useState(false);
   const [err, setErr] = useState<string | null>(null);
-  const started = useRef(Date.now());
+  const activeSeconds = useActiveTime();
+  const shownAt = useRef(0);
+  // One id per finished lesson: retrying a failed save can never add XP twice.
+  const completionId = useRef(newId());
+
+  useEffect(() => {
+    shownAt.current = activeSeconds();
+  }, [idx, activeSeconds]);
 
   if (!found)
     return (
@@ -231,23 +251,40 @@ function LessonPlayer({ id }: { id: string }) {
   const next = () => setIdx((i) => i + 1);
   const back = () => setIdx((i) => Math.max(0, i - 1));
   const answered = (ok: boolean) => {
-    setResults((r) => ({ ...r, [idx]: ok }));
+    setResults((r) => ({ ...r, [idx]: { ok, secs: activeSeconds() - shownAt.current } }));
     next();
   };
 
-  const correct = Object.values(results).filter(Boolean).length;
+  // Every answer, tagged with its skill and position (sent to the database with the lesson).
+  const attempts: AttemptResult[] = [
+    ...Object.entries(results).map(([k, r]) => {
+      const sc = screens[Number(k)] as Extract<Screen, { i: number }>;
+      return { activity: ACTIVITY[sc.kind]!, item: sc.i, correct: r.ok, duration: r.secs };
+    }),
+    ...Object.entries(spokenBy).map(([k, best]) => {
+      const sc = screens[Number(k)] as Extract<Screen, { i: number }>;
+      return { activity: "speaking" as const, item: sc.i, score: best };
+    }),
+  ];
+  const correct = Object.values(results).filter((r) => r.ok).length;
   const spoken = Object.values(spokenBy);
-  const score = Math.round((correct / total) * 100);
+  const score = scoreOf(attempts);
   const speakingAvg = spoken.length ? Math.round(spoken.reduce((a, b) => a + b, 0) / spoken.length) : null;
-  // +2 XP for every sentence you practised out loud
-  const xp = 10 + Math.round(score / 10) + spoken.length * 2;
+  const xp = xpFor(lesson.id, attempts);
 
   async function finish() {
+    if (saving) return; // no double submits
     setSaving(true);
     setErr(null);
     try {
-      const minutes = Math.max(1, Math.round((Date.now() - started.current) / 60000));
-      await completeLesson(lesson.id, score, minutes, xp);
+      await completeLesson({
+        id: completionId.current,
+        lessonId: lesson.id,
+        date: today(),
+        activeSeconds: activeSeconds(),
+        results: attempts,
+        speaking: tries,
+      });
       router.replace("/home");
     } catch (e) {
       setErr(e instanceof Error ? e.message : "Could not save. Check your internet and try again.");
@@ -348,7 +385,9 @@ function LessonPlayer({ id }: { id: string }) {
           <RepeatAfterMe
             key={idx}
             sentence={s.sentence}
-            onAttempt={(transcript, sc) => saveSpeaking(lesson.id, s.sentence, transcript, sc)}
+            onAttempt={(transcript, sc) =>
+              setTries((t) => [...t, { target: s.sentence, transcript, score: sc }].slice(-30))
+            }
             onDone={(best) => {
               if (best !== null) setSpokenBy((m) => ({ ...m, [idx]: Math.max(m[idx] ?? 0, best) }));
               next();
@@ -412,8 +451,14 @@ function LessonPlayer({ id }: { id: string }) {
               <p className="text-2xl font-extrabold">{speakingAvg}/100</p>
             </Card>
           )}
-          {err && <p className="text-sm text-bad">{err}</p>}
-          <Button disabled={saving} onClick={finish}>{saving ? "Saving…" : "Continue"}</Button>
+          {err && (
+            <div role="alert" className="rounded-xl bg-bad-soft p-3 text-left text-sm text-bad">
+              <p className="font-semibold">Your lesson isn&apos;t saved yet.</p>
+              <p className="mt-1">{err}</p>
+              <p className="mt-1 text-muted">It&apos;s kept on this device, so you won&apos;t lose it.</p>
+            </div>
+          )}
+          <Button disabled={saving} onClick={finish}>{saving ? "Saving…" : err ? "Try again" : "Save and continue"}</Button>
         </div>
       )}
     </div>

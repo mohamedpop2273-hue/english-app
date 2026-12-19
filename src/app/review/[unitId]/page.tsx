@@ -2,13 +2,15 @@
 
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useApp } from "@/components/AppProvider";
 import { Guard } from "@/components/Guard";
 import { ChoiceQuestion } from "@/components/Questions";
 import { Button, Card, StepHeader } from "@/components/ui";
 import { findUnit, PASS_SCORE, reviewId, reviewStatus, UNITS } from "@/lib/content";
-import type { ChoiceQuestion as CQ } from "@/lib/types";
+import { newId, scoreOf, today } from "@/lib/progress";
+import { useActiveTime } from "@/lib/useActiveTime";
+import type { AttemptResult, ChoiceQuestion as CQ } from "@/lib/types";
 
 const COUNT = 10;
 
@@ -33,9 +35,36 @@ function Review({ unitId }: { unitId: string }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [unitId]);
   const [idx, setIdx] = useState(-1);
-  const [correct, setCorrect] = useState(0);
+  const [answers, setAnswers] = useState<AttemptResult[]>([]);
   const [saving, setSaving] = useState(false);
-  const started = useRef(Date.now());
+  const [err, setErr] = useState<string | null>(null);
+  const activeSeconds = useActiveTime();
+  const shownAt = useRef(0);
+  const completionId = useRef(newId());
+
+  useEffect(() => {
+    shownAt.current = activeSeconds();
+  }, [idx, activeSeconds]);
+
+  async function save() {
+    if (saving || !unit) return; // no double submits
+    setSaving(true);
+    setErr(null);
+    try {
+      await completeLesson({
+        id: completionId.current,
+        lessonId: reviewId(unit.id),
+        date: today(),
+        activeSeconds: activeSeconds(),
+        results: answers,
+        speaking: [],
+      });
+      router.replace("/home");
+    } catch (e) {
+      setErr(e instanceof Error ? e.message : "Could not save. Check your internet and try again.");
+      setSaving(false);
+    }
+  }
 
   if (!unit || !data) return <p className="py-10">Unit not found. <Link href="/home" className="text-brand underline">Back</Link></p>;
   if (reviewStatus(unit, data.progress) === "locked")
@@ -47,7 +76,8 @@ function Review({ unitId }: { unitId: string }) {
     );
 
   const done = idx >= questions.length;
-  const score = Math.round((correct / questions.length) * 100);
+  const correct = answers.filter((a) => a.correct).length;
+  const score = scoreOf(answers);
   const passed = score >= PASS_SCORE;
   const nextUnit = UNITS[UNITS.findIndex((u) => u.id === unit.id) + 1];
 
@@ -73,7 +103,7 @@ function Review({ unitId }: { unitId: string }) {
             options={questions[idx].options}
             answer={questions[idx].answer}
             onDone={(ok) => {
-              if (ok) setCorrect((c) => c + 1);
+              setAnswers((a) => [...a, { activity: "review", item: idx, correct: ok, duration: activeSeconds() - shownAt.current }]);
               setIdx((i) => i + 1);
             }}
           />
@@ -90,16 +120,15 @@ function Review({ unitId }: { unitId: string }) {
             {passed && nextUnit && <p className="mt-2 font-semibold">You unlocked {nextUnit.level}: {nextUnit.title_en} 🔓</p>}
             {!passed && <p className="mt-2 text-muted">Review the lessons and try again. You can do it!</p>}
           </Card>
-          <Button
-            disabled={saving}
-            onClick={async () => {
-              setSaving(true);
-              const minutes = Math.max(1, Math.round((Date.now() - started.current) / 60000));
-              await completeLesson(reviewId(unit.id), score, minutes, passed ? 20 : 5);
-              router.replace("/home");
-            }}
-          >
-            {saving ? "Saving…" : "Continue"}
+          {err && (
+            <div role="alert" className="rounded-xl bg-bad-soft p-3 text-left text-sm text-bad">
+              <p className="font-semibold">Your review isn&apos;t saved yet.</p>
+              <p className="mt-1">{err}</p>
+              <p className="mt-1 text-muted">It&apos;s kept on this device, so you won&apos;t lose it.</p>
+            </div>
+          )}
+          <Button disabled={saving} onClick={save}>
+            {saving ? "Saving…" : err ? "Try again" : "Save and continue"}
           </Button>
         </div>
       )}

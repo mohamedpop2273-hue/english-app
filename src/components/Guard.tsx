@@ -1,16 +1,17 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useApp } from "./AppProvider";
-import { Card, Spinner } from "./ui";
+import { Button, Card, Spinner } from "./ui";
 
 type Need = "auth" | "name" | "placement";
 
 /** Sends the user to the right screen: login → welcome → placement test → app. */
 export function Guard({ need, children }: { need: Need; children: React.ReactNode }) {
-  const { ready, userId, data, error } = useApp();
+  const { ready, userId, data, error, reload, signOut } = useApp();
   const router = useRouter();
+  const [retrying, setRetrying] = useState(false);
 
   let target: string | null = null;
   if (ready && !error) {
@@ -26,9 +27,24 @@ export function Guard({ need, children }: { need: Need; children: React.ReactNod
   if (error)
     return (
       <div className="py-10">
-        <Card>
+        <Card className="flex flex-col gap-3">
           <p className="font-bold text-bad">Something went wrong loading your data.</p>
-          <p className="mt-2 text-sm text-muted break-words">{error}</p>
+          <p className="text-sm text-muted break-words">{error}</p>
+          <Button
+            disabled={retrying}
+            onClick={async () => {
+              setRetrying(true);
+              await reload();
+              setRetrying(false);
+            }}
+          >
+            {retrying ? "Trying…" : "Try again"}
+          </Button>
+          {userId && (
+            <Button variant="ghost" onClick={() => signOut().catch(() => {})}>
+              Sign out
+            </Button>
+          )}
         </Card>
       </div>
     );

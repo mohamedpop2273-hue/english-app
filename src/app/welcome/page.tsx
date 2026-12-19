@@ -14,11 +14,19 @@ function Welcome() {
   const [name, setN] = useState(data?.profile.name ?? "");
   const [goal, setGoal] = useState(data?.profile.daily_goal_min ?? 10);
   const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
 
   async function next() {
+    if (busy) return;
     setBusy(true);
-    await setName(name.trim(), goal);
-    router.replace(data?.placement ? "/home" : "/placement");
+    setErr(null);
+    try {
+      await setName(name.trim(), goal);
+      router.replace(data?.placement ? "/home" : "/placement");
+    } catch (e) {
+      setErr(e instanceof Error ? e.message : "Could not save. Please try again.");
+      setBusy(false);
+    }
   }
 
   return (
@@ -67,8 +75,13 @@ function Welcome() {
         </Ar>
       </Card>
 
-      <Button disabled={!name.trim() || busy} onClick={next} className="mt-auto">
-        Continue
+      {err && (
+        <p role="alert" className="rounded-xl bg-bad-soft p-3 text-sm text-bad">
+          Couldn&apos;t save your details. {err}
+        </p>
+      )}
+      <Button disabled={!name.trim() || busy} onClick={next} className={err ? "" : "mt-auto"}>
+        {busy ? "Saving…" : err ? "Try again" : "Continue"}
       </Button>
     </div>
   );

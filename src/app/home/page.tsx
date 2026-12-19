@@ -1,13 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { computeStreak, useApp } from "@/components/AppProvider";
 import { Guard } from "@/components/Guard";
-import { Ar, ButtonLink, Card, ProgressBar } from "@/components/ui";
+import { Ar, Button, ButtonLink, Card, ProgressBar } from "@/components/ui";
 import { lessonStatus, nextStep, reviewStatus, unitStatus, UNITS, wordsLearned, reviewId } from "@/lib/content";
 import { LEVEL_INFO } from "@/lib/levels";
-import { today } from "@/lib/store";
+import { isLocalMode, today } from "@/lib/store";
 
 function Stat({ icon, value, label }: { icon: string; value: string | number; label: string }) {
   return (
@@ -30,8 +30,19 @@ function Dot({ status, n }: { status: "locked" | "open" | "done"; n: number | st
 }
 
 function Home() {
-  const { data, signOut } = useApp();
+  const { data, signOut, pending, retryPending, flash, clearFlash } = useApp();
   const [menu, setMenu] = useState(false);
+  const [retrying, setRetrying] = useState(false);
+  const [retryErr, setRetryErr] = useState<string | null>(null);
+  const [signOutErr, setSignOutErr] = useState<string | null>(null);
+
+  // The "Saved ✓" message disappears by itself after a few seconds.
+  useEffect(() => {
+    if (!flash) return;
+    const t = setTimeout(clearFlash, 4000);
+    return () => clearTimeout(t);
+  }, [flash, clearFlash]);
+
   if (!data) return null;
   const { profile, progress, placement, activity } = data;
   const level = profile.level;
@@ -59,13 +70,49 @@ function Home() {
             <div className="absolute right-0 top-11 z-20 w-48 rounded-xl border border-line bg-card p-1 shadow-lg">
               <Link href="/placement" className="block rounded-lg px-3 py-2.5 text-sm hover:bg-brand-soft">Retake placement test</Link>
               <Link href="/welcome" className="block rounded-lg px-3 py-2.5 text-sm hover:bg-brand-soft">Edit name & goal</Link>
-              <button onClick={signOut} className="block w-full rounded-lg px-3 py-2.5 text-left text-sm text-bad hover:bg-bad-soft">
+              {profile.role === "owner" && !isLocalMode && (
+                <Link href="/owner" className="block rounded-lg px-3 py-2.5 text-sm hover:bg-brand-soft">Owner dashboard</Link>
+              )}
+              <button
+                onClick={() => signOut().catch((e) => setSignOutErr(e instanceof Error ? e.message : "Could not sign out."))}
+                className="block w-full rounded-lg px-3 py-2.5 text-left text-sm text-bad hover:bg-bad-soft"
+              >
                 Sign out
               </button>
             </div>
           )}
         </div>
       </header>
+
+      {flash && (
+        <p role="status" className="rounded-xl bg-ok-soft px-4 py-3 text-sm font-semibold text-ok">{flash}</p>
+      )}
+      {signOutErr && <p role="alert" className="rounded-xl bg-bad-soft px-4 py-3 text-sm text-bad">{signOutErr}</p>}
+
+      {pending > 0 && (
+        <Card className="flex flex-col gap-2 border-bad!">
+          <p className="font-semibold">
+            {pending === 1 ? "1 finished lesson isn't saved yet." : `${pending} finished lessons aren't saved yet.`}
+          </p>
+          <p className="text-sm text-muted">It&apos;s kept on this device. Connect to the internet and try again.</p>
+          {retryErr && <p role="alert" className="text-sm text-bad">{retryErr}</p>}
+          <Button
+            disabled={retrying}
+            onClick={async () => {
+              setRetrying(true);
+              setRetryErr(null);
+              try {
+                await retryPending();
+              } catch (e) {
+                setRetryErr(e instanceof Error ? e.message : "Still couldn't save.");
+              }
+              setRetrying(false);
+            }}
+          >
+            {retrying ? "Saving…" : "Save now"}
+          </Button>
+        </Card>
+      )}
 
       <div className="grid grid-cols-3 gap-2">
         <Stat icon="🔥" value={streak} label="day streak" />

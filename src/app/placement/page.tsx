@@ -19,6 +19,7 @@ function Placement() {
   const [answers, setAnswers] = useState<number[]>([]);
   const [result, setResult] = useState<PlacementResult | null>(null);
   const [saving, setSaving] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
 
   if (stage === "intro")
     return (
@@ -106,16 +107,28 @@ function Placement() {
           Strongest: <b className="text-ink">{SKILL_LABEL[best[0]]}</b> · Needs work: <b className="text-ink">{SKILL_LABEL[worst[0]]}</b>
         </p>
       </Card>
+      {err && (
+        <p role="alert" className="rounded-xl bg-bad-soft p-3 text-sm text-bad">
+          Your result isn&apos;t saved yet. {err}
+        </p>
+      )}
       <Button
         disabled={saving}
-        className="mt-auto"
+        className={err ? "" : "mt-auto"}
         onClick={async () => {
+          if (saving) return;
           setSaving(true);
-          await finishPlacement(r);
-          router.replace("/home");
+          setErr(null);
+          try {
+            await finishPlacement(r);
+            router.replace("/home");
+          } catch (e) {
+            setErr(e instanceof Error ? e.message : "Could not save. Please try again.");
+            setSaving(false);
+          }
         }}
       >
-        {saving ? "Saving…" : `Start learning at ${r.level}`}
+        {saving ? "Saving…" : err ? "Try again" : `Start learning at ${r.level}`}
       </Button>
     </div>
   );

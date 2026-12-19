@@ -89,17 +89,35 @@ npm run dev
 ## تجهيز Supabase (مرة واحدة)
 
 1. اعمل مشروع جديد على supabase.com.
-2. ادخل على **SQL Editor** ← **New query**، وانسخ كل اللي في ملف `supabase/schema.sql` والزقه هناك، وبعدين دوس **Run**.
+2. ادخل على **SQL Editor** ← **New query**، وشغّل الملفات دي **بالترتيب**، كل ملف لوحده: تنسخ كل اللي فيه، تلزقه، وتدوس **Run**:
+   1. `supabase/schema.sql`
+   2. `supabase/fix-01-grants.sql`
+   3. `supabase/fix-02-phase2.sql`: ده بيضيف حفظ الدروس الآمن، وسجل الإجابات، وصفحة الـ Owner.
 3. من **Authentication ← URL Configuration**:
    - **Site URL**: حط لينك التطبيق (مثلاً `https://your-app.vercel.app`).
-   - **Redirect URLs**: ضيف `http://localhost:3000` ولينك Vercel.
+   - **Redirect URLs**: ضيف `http://localhost:3000/**` و`https://your-app.vercel.app/**`.
 4. من **Authentication ← Sign In / Providers**: اقفل **Allow new users to sign up**، عشان محدش يدخل غير اللي أنت عزمته.
+5. **إيميلات الدخول (مهم)**: الإيميل المجاني بتاع Supabase **مش بيبعت غير لأعضاء المشروع**، ومرات قليلة في الساعة. عشان المتعلّمين يوصلهم الإيميل، اربط Gmail:
+   - في جوجل: فعّل **التحقق بخطوتين**، وبعدين اعمل **App Password** من `https://myaccount.google.com/apppasswords`.
+   - في Supabase: **Authentication ← Emails ← SMTP Settings** ← فعّل **Enable custom SMTP** وحط:
+
+     | الخانة | القيمة |
+     |---|---|
+     | Sender email | إيميل Gmail بتاعك |
+     | Sender name | `English App` |
+     | Host | `smtp.gmail.com` |
+     | Port | `465` |
+     | Username | إيميل Gmail بتاعك |
+     | Password | الـ App Password (ماتبعتهوش لحد ولا تحطه في الكود) |
+
+   - وبعدين من **Authentication ← Rate Limits** ارفع حد الإيميلات (مثلاً 30 في الساعة).
 
 ### إزاي تضيف متعلّم جديد
 من **Authentication ← Users ← Add user ← Send invitation**، اكتب إيميله وابعت. هيوصله إيميل، وبعدها يقدر يدخل من التطبيق بإيميله.
 
 ### إزاي تخلّي نفسك Owner
-بعد ما تدخل أول مرة، روح على **SQL Editor** وشغّل الأمر ده، وحط إيميلك مكان الإيميل اللي فيه:
+بعد ما تدخل أول مرة، شغّل ملف `supabase/fix-03-make-owner.sql` في **SQL Editor** (بعد ما تتأكد إن الإيميل اللي فيه هو إيميلك). أو شغّل الأمر ده وحط إيميلك مكان الإيميل اللي فيه.
+بعدها هتلاقي **Owner dashboard** في قايمة **⋯** في الصفحة الرئيسية، وفيها كل المتعلّمين: المستوى، وآخر يوم ذاكروا فيه، والـ streak، والدروس اللي خلّصوها، ودرجاتهم. الصفحة دي محمية من قاعدة البيانات نفسها، يعني أي متعلّم يحاول يفتحها هيترفض.
 
 <div dir="ltr">
 

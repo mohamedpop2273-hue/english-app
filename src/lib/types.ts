@@ -45,12 +45,58 @@ export interface Listening {
   dictation: string[];
 }
 
-export interface SpeakingAttempt {
-  lesson_id: string;
-  target_text: string;
+/** One "Repeat after me" try. */
+export interface SpeakingTry {
+  target: string;
   transcript: string;
   score: number;
-  created_at: string;
+}
+
+export type Activity = "reading" | "listening" | "dictation" | "grammar" | "quiz" | "review" | "speaking";
+
+/** One answer inside a lesson or review. Speaking items have a score instead of correct/incorrect. */
+export interface AttemptResult {
+  activity: Activity;
+  item: number;
+  correct?: boolean;
+  score?: number;
+  duration?: number; // active seconds spent on this item
+}
+
+/** Everything needed to save a finished lesson or review (sent once, retried safely). */
+export interface CompletionInput {
+  id: string; // unique per completion, so retries never count twice
+  lessonId: string;
+  date: string; // learner's local date YYYY-MM-DD
+  activeSeconds: number;
+  results: AttemptResult[];
+  speaking: SpeakingTry[];
+}
+
+export interface CompletionResult {
+  score: number;
+  xpGained: number;
+  duplicate: boolean;
+  progress: LessonProgress;
+  day: ActivityDay;
+  xp: number;
+  streak: number;
+}
+
+export interface OwnerLearner {
+  id: string;
+  email: string;
+  name: string;
+  role: "owner" | "learner";
+  level: Level | null;
+  xp: number;
+  streak: number;
+  last_active: string | null;
+  lessons_done: number;
+  avg_best_score: number | null;
+  minutes_7d: number;
+  last_sign_in: string | null;
+  invited_at: string;
 }
 
 export interface Unit {
