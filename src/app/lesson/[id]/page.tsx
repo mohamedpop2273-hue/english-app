@@ -11,6 +11,7 @@ import { Dictation, ListeningPlayer, RepeatAfterMe } from "@/components/Voice";
 import { ArabicHelp, ReadingText } from "@/components/Reading";
 import { findLesson, findListening, speakingSentences } from "@/lib/content";
 import { helpMode, HelpMode } from "@/lib/levels";
+import { mistakeKey, type MistakeKind } from "@/lib/mistakes";
 import { newId, scoreOf, today, xpFor } from "@/lib/progress";
 import { useActiveTime } from "@/lib/useActiveTime";
 import type { Activity, AttemptResult, ChoiceQuestion as CQ, GrammarExercise, Lesson, Listening, SpeakingTry, Word } from "@/lib/types";
@@ -139,9 +140,18 @@ const ACTIVITY: Partial<Record<Screen["kind"], Activity>> = {
   speak: "speaking",
 };
 
+/** Wrong answers on these screens go into "My mistakes". */
+const MISTAKE_KIND: Partial<Record<Screen["kind"], MistakeKind>> = {
+  readQ: "read",
+  listenQ: "listen",
+  dictation: "dict",
+  ex: "ex",
+  quiz: "quiz",
+};
+
 function LessonPlayer({ id }: { id: string }) {
   const found = findLesson(id);
-  const { completeLesson } = useApp();
+  const { completeLesson, recordMistake } = useApp();
   const router = useRouter();
   const listening = findListening(id);
   // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -182,6 +192,8 @@ function LessonPlayer({ id }: { id: string }) {
   const back = () => setIdx((i) => Math.max(0, i - 1));
   const answered = (ok: boolean) => {
     setResults((r) => ({ ...r, [idx]: { ok, secs: activeSeconds() - shownAt.current } }));
+    const kind = MISTAKE_KIND[s.kind];
+    if (!ok && kind && "i" in s) recordMistake(mistakeKey(lesson.id, kind, s.i));
     next();
   };
 

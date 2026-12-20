@@ -6,6 +6,7 @@
  */
 import { createClient, SupabaseClient } from "@supabase/supabase-js";
 import type { WordState } from "./srs";
+import type { MistakeState } from "./mistakes";
 import type {
   Activity,
   ActivityDay,
@@ -146,7 +147,7 @@ export function startLocal(): UserData {
 
 export async function signOut() {
   if (isLocalMode) {
-    for (const k of [LS_KEY, LS_SPEAK, LS_DONE, LS_WORDS, LS_WRITING, LS_SPEAKING]) localStorage.removeItem(k);
+    for (const k of [LS_KEY, LS_SPEAK, LS_DONE, LS_WORDS, LS_WRITING, LS_SPEAKING, LS_MISTAKES]) localStorage.removeItem(k);
     return;
   }
   const { error } = await supabase().auth.signOut();
@@ -312,6 +313,45 @@ export async function saveWord(userId: string, w: WordState) {
   }
   const { word, ...rest } = w;
   const { error } = await supabase().from("user_words").update(rest).eq("user_id", userId).eq("word", word);
+  if (error) fail(error);
+}
+
+// ---------------- My mistakes ----------------
+const LS_MISTAKES = "english-app-local-mistakes-v1";
+const MISTAKE_COLS = "key,lesson_id,due_date,interval_days,streak,lapses,mastered,last_reviewed";
+
+export async function loadMistakes(userId: string): Promise<MistakeState[]> {
+  if (isLocalMode) return Object.values(readJSON<Record<string, MistakeState>>(LS_MISTAKES, {}));
+  const { data, error } = await supabase().from("user_mistakes").select(MISTAKE_COLS).eq("user_id", userId);
+  if (error) fail(error);
+  return (data ?? []) as MistakeState[];
+}
+
+/** Saves mistakes; a question answered wrong again starts over (due today, not fixed). */
+export async function saveMistakes(userId: string, list: MistakeState[]) {
+  if (!list.length) return;
+  if (isLocalMode) {
+    const all = readJSON<Record<string, MistakeState>>(LS_MISTAKES, {});
+    for (const m of list) all[m.key] = m;
+    writeJSON(LS_MISTAKES, all);
+    return;
+  }
+  const { error } = await supabase()
+    .from("user_mistakes")
+    .upsert(list.map((m) => ({ ...m, user_id: userId })), { onConflict: "user_id,key" });
+  if (error) fail(error);
+}
+
+// ---------------- Daily reminder (push) ----------------
+export async function savePushSubscription(userId: string, sub: { endpoint: string; p256dh: string; auth: string }) {
+  if (isLocalMode) throw new Error("Reminders need the online app (they don't work in local test mode).");
+  const { error } = await supabase().from("push_subscriptions").upsert({ ...sub, user_id: userId }, { onConflict: "endpoint" });
+  if (error) fail(error);
+}
+
+export async function deletePushSubscription(endpoint: string) {
+  if (isLocalMode) return;
+  const { error } = await supabase().from("push_subscriptions").delete().eq("endpoint", endpoint);
   if (error) fail(error);
 }
 

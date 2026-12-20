@@ -69,7 +69,7 @@ export interface Task {
 }
 
 /** Today's plan, sized to the learner's daily goal. */
-export function todaysPlan(data: UserData, words: WordState[] | null, weakest: SkillStat | null): Task[] {
+export function todaysPlan(data: UserData, words: WordState[] | null, weakest: SkillStat | null, mistakesDue = 0): Task[] {
   const t = today();
   const goal = data.profile.daily_goal_min;
   const step = nextStep(data.profile.level, data.progress);
@@ -100,6 +100,15 @@ export function todaysPlan(data: UserData, words: WordState[] | null, weakest: S
       href: "/words/review",
       minutes: Math.min(10, Math.max(3, Math.ceil(due / 3))),
       done: due === 0,
+    });
+  if (mistakesDue > 0)
+    tasks.push({
+      id: "mistakes",
+      title: `Fix ${mistakesDue} ${mistakesDue === 1 ? "mistake" : "mistakes"}`,
+      detail: "Questions you got wrong before",
+      href: "/mistakes",
+      minutes: Math.min(8, Math.max(2, mistakesDue)),
+      done: false,
     });
   if (goal >= 20 && weakest) {
     const target = practiceFor(weakest.activity, data.profile.level ?? "A1");

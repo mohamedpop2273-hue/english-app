@@ -5,6 +5,7 @@ import { useApp } from "@/components/AppProvider";
 import { Guard } from "@/components/Guard";
 import { BottomNav } from "@/components/Nav";
 import { ArabicHelp } from "@/components/Reading";
+import { ReminderCard } from "@/components/ReminderCard";
 import { ButtonLink, Card, ProgressBar } from "@/components/ui";
 import { PASS_SCORE } from "@/lib/content";
 import { learningPlan } from "@/lib/learningPlan";
@@ -126,6 +127,8 @@ function Plan() {
           ))}
         </Card>
       )}
+
+      <ReminderCard />
 
       <ButtonLink href="/home">Go to today&apos;s lessons</ButtonLink>
       <p className="text-center text-xs text-muted">

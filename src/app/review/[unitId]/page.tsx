@@ -12,6 +12,8 @@ import { newId, scoreOf, today } from "@/lib/progress";
 import { useActiveTime } from "@/lib/useActiveTime";
 import type { AttemptResult, ChoiceQuestion as CQ } from "@/lib/types";
 
+import { keyForQuestion } from "@/lib/mistakes";
+
 const COUNT = 10;
 
 function shuffle<T>(a: T[]) {
@@ -25,7 +27,7 @@ function shuffle<T>(a: T[]) {
 
 function Review({ unitId }: { unitId: string }) {
   const unit = findUnit(unitId);
-  const { data, completeLesson } = useApp();
+  const { data, completeLesson, recordMistake } = useApp();
   const router = useRouter();
   // Mixed quiz: 2 questions from each lesson (quiz + reading), shuffled.
   const questions = useMemo<CQ[]>(() => {
@@ -104,6 +106,8 @@ function Review({ unitId }: { unitId: string }) {
             answer={questions[idx].answer}
             onDone={(ok) => {
               setAnswers((a) => [...a, { activity: "review", item: idx, correct: ok, duration: activeSeconds() - shownAt.current }]);
+              const key = ok ? null : keyForQuestion(unit, questions[idx]);
+              if (key) recordMistake(key);
               setIdx((i) => i + 1);
             }}
           />

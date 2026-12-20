@@ -10,6 +10,7 @@ import { LEVEL_INFO } from "@/lib/levels";
 import { isLocalMode, today } from "@/lib/store";
 import { todaysPlan } from "@/lib/plan";
 import { BottomNav } from "@/components/Nav";
+import { ReminderCard } from "@/components/ReminderCard";
 
 function Stat({ icon, value, label }: { icon: string; value: string | number; label: string }) {
   return (
@@ -32,7 +33,7 @@ function Dot({ status, n }: { status: "locked" | "open" | "done"; n: number | st
 }
 
 function Home() {
-  const { data, signOut, pending, retryPending, flash, clearFlash, words, loadWords } = useApp();
+  const { data, signOut, pending, retryPending, flash, clearFlash, words, loadWords, mistakes, loadMistakes } = useApp();
   const [menu, setMenu] = useState(false);
   const [retrying, setRetrying] = useState(false);
   const [retryErr, setRetryErr] = useState<string | null>(null);
@@ -48,9 +49,13 @@ function Home() {
   useEffect(() => {
     if (words === null && data) loadWords();
   }, [words, data, loadWords]);
+  useEffect(() => {
+    if (mistakes === null && data) loadMistakes();
+  }, [mistakes, data, loadMistakes]);
 
   if (!data) return null;
-  const plan = todaysPlan(data, words, null);
+  const mistakesDue = mistakes?.filter((m) => !m.mastered && m.due_date <= today()).length ?? 0;
+  const plan = todaysPlan(data, words, null, mistakesDue);
   const { profile, progress, placement, activity } = data;
   const level = profile.level;
   const step = nextStep(level, progress);
@@ -156,6 +161,8 @@ function Home() {
           <Link href="/plan" className="text-sm font-semibold text-brand underline">See my full plan →</Link>
         </Card>
       )}
+
+      <ReminderCard onlyWhenOff />
 
       {step ? (
         <Card className="bg-brand! text-white border-0!">

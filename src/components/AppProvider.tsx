@@ -5,6 +5,7 @@ import * as store from "@/lib/store";
 import { friendlyError, today } from "@/lib/progress";
 import { lessonWords, WORDS } from "@/lib/content";
 import { newWordState, type WordState } from "@/lib/srs";
+import { newMistake, type MistakeState } from "@/lib/mistakes";
 import type { CompletionInput, CompletionResult, Level, PlacementResult, UserData } from "@/lib/types";
 
 export { computeStreak } from "@/lib/progress";
@@ -33,6 +34,13 @@ interface Ctx {
   saveWord: (w: WordState) => Promise<void>;
   /** Adds practice minutes (no XP) to today. */
   logStudy: (seconds: number) => Promise<void>;
+  /** Questions answered wrong (null until loaded). */
+  mistakes: MistakeState[] | null;
+  mistakesError: string | null;
+  loadMistakes: () => Promise<void>;
+  /** Notes a wrong answer. Never throws: if saving fails, the lesson goes on. */
+  recordMistake: (key: string) => void;
+  saveMistake: (m: MistakeState) => Promise<void>;
 }
 
 const AppCtx = createContext<Ctx | null>(null);
@@ -138,6 +146,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     setUserId(null);
     setData(null);
     setWords(null);
+    setMistakes(null);
   };
 
   const setName = async (name: string, goal: number) => {
@@ -213,6 +222,34 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     setWords((list) => list && list.map((x) => (x.word === w.word ? w : x)));
   };
 
+  const [mistakes, setMistakes] = useState<MistakeState[] | null>(null);
+  const [mistakesError, setMistakesError] = useState<string | null>(null);
+
+  const loadMistakes = useCallback(async () => {
+    if (!userId) return;
+    setMistakesError(null);
+    try {
+      setMistakes(await store.loadMistakes(userId));
+    } catch (e) {
+      setMistakesError(friendlyError(e));
+    }
+  }, [userId]);
+
+  const recordMistake = (key: string) => {
+    if (!userId) return;
+    const m = newMistake(key, today());
+    store.saveMistakes(userId, [m]).then(
+      () => setMistakes((list) => (list ? [...list.filter((x) => x.key !== key), m] : list)),
+      (e) => console.warn("Couldn't save a mistake:", e),
+    );
+  };
+
+  const saveMistake = async (m: MistakeState) => {
+    if (!userId) return;
+    await store.saveMistakes(userId, [m]);
+    setMistakes((list) => list && list.map((x) => (x.key === m.key ? m : x)));
+  };
+
   const logStudy = async (seconds: number) => {
     const r = await store.logStudy(seconds);
     if (r.day)
@@ -232,6 +269,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         clearFlash: () => setFlash(null),
         reload, retryPending, startLocal, signOut, setName, finishPlacement, completeLesson,
         words, wordsError, loadWords, saveWord, logStudy,
+        mistakes, mistakesError, loadMistakes, recordMistake, saveMistake,
       }}
     >
       {children}
