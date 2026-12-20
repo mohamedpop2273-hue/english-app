@@ -63,6 +63,9 @@ Legend: ✅ done and tested · 🟡 done, waiting for a manual step or a real-da
 - ✅ Record and compare `/practice/shadow`: hear a sentence (lesson speaking sentences + roleplay examples by level), record yourself (MediaRecorder, max 15 s, never uploaded), play both, self-rate. Real-phone microphone test pending
 - 🟡 Daily reminder: web push. Card on home (only when off) and My plan; service worker shows the notification; `/api/remind` runs daily at 16:00 UTC (Vercel Cron, `vercel.json`) and notifies only people who haven't studied today (Cairo date). Needs `fix-05` plus 4 Vercel settings (`NEXT_PUBLIC_VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `CRON_SECRET`, `SUPABASE_SERVICE_ROLE_KEY`); keys generated into the git-ignored `reminder-keys.private.txt`. iPhone: only when added to Home Screen (iOS 16.4+)
 
+## Database note (20 Dec 2026)
+fix-02, fix-04 and fix-05 had shown "Success" in the SQL Editor but were not actually in the database. They were applied together with `supabase/fix-06-all-in-one.sql` (ends with an 11-item checklist) and verified with a read-only check. For future SQL: always clear the editor (Ctrl+A) before pasting, and end each script with a checklist query.
+
 ## Manual steps waiting for the owner
 1. ✅ `supabase/fix-04-learning-tools.sql` run and deployed (20 Dec 2026).
 2. ✅ `supabase/fix-03-make-owner.sql` run: owner role confirmed (20 Dec 2026). Daily reminder settings added in Vercel (4 env vars).

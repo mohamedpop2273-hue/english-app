@@ -38,7 +38,9 @@ Date: 19 Dec 2026. No automated test suite exists yet; tests were run by driving
 |---|---|
 | `fix-02` migration | ✅ "Success" in SQL Editor |
 | Deployment of Phase 2 | ✅ live, `/owner` responds |
-| `fix-04` migration | ✅ "Success" in SQL Editor (20 Dec 2026) |
+| `fix-04` migration | ⚠️ showed "Success" but was NOT applied (found 20 Dec 2026 when writing history failed on a phone) |
+| Read-only structure check of the live database (every table, column and function the app uses, with the public key) | ❌ before: fix-02, fix-04 and fix-05 objects all missing · ✅ after `fix-06-all-in-one.sql`: all present; anonymous calls to every function are refused (42501) |
+| `fix-06-all-in-one.sql` checklist (11 items) | ✅ all true (20 Dec 2026) |
 | Deployment of free roadmap | ✅ live; `/words`, `/practice`, `/library`, `/progress` respond 200 |
 | Lesson save through `complete_lesson()` | ⏳ needs a signed-in session |
 | Direct XP/streak update refused | ⏳ needs a signed-in session |
