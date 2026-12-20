@@ -1,0 +1,99 @@
+{
+  "id": "c1-bookshop",
+  "title": "The Last Bookshop on Nabi Daniel Street",
+  "level": "C1",
+  "emoji": "📚",
+  "blurb": "An old bookseller in Alexandria faces a choice between tradition and survival.",
+  "chapters": [
+    {
+      "title": "Dust and paper",
+      "paragraphs": [
+        { "en": "Mr Adel had sold books on Nabi Daniel Street for forty-one years, and in all that time the shop had barely changed. The shelves still reached the ceiling, the single fan still turned with a reluctant creak, and the air still carried that particular smell of old paper, which customers either adored or could not tolerate." },
+        { "en": "Once, the street had been lined with booksellers. Students from the nearby university would spend whole afternoons browsing, arguing over philosophy and bargaining fiercely over the price of second-hand novels. Now, one by one, the shops had closed, replaced by mobile phone stores and a café that served coffee in paper cups with English names." },
+        { "en": "Mr Adel did not consider himself bitter. He understood, at least in principle, that the world moves on. But he could not quite accept that a generation raised on screens would ever share his conviction that a book is not merely information, but a companion." }
+      ]
+    },
+    {
+      "title": "An unwelcome proposal",
+      "paragraphs": [
+        { "en": "The proposal arrived in the form of his granddaughter, Mariam, who had recently graduated in business and was, in his view, alarmingly full of ideas. She sat on the stool behind the counter and laid out her plan with the confidence of someone who had never had to pay rent." },
+        { "en": "The shop, she argued, was not failing because people no longer read. It was failing because nobody knew it existed. She wanted to photograph the rarest books and sell them online, open a small reading corner with tea, and host a monthly evening where local writers could read from their work." },
+        { "en": "Mr Adel listened with growing unease. To him, the internet was a vast, impersonal marketplace, and the idea of packing his treasured first editions into cardboard boxes for strangers felt almost like a betrayal. \"A bookshop is a place,\" he said finally. \"You cannot put a place in an envelope.\"" },
+        { "en": "Mariam did not argue. Instead, she asked him a question that he found impossible to answer: \"If the shop closes next year, where will the books go then?\"" }
+      ]
+    },
+    {
+      "title": "A compromise",
+      "paragraphs": [
+        { "en": "In the end, they reached an arrangement that satisfied neither of them entirely, which Mariam assured him was the definition of a good compromise. Only duplicates would be sold online; the rare editions would stay on the shelves. The reading evenings, however, could go ahead." },
+        { "en": "The first one attracted eleven people, four of whom were relatives. The third attracted forty, and the narrow shop became so crowded that people sat on the stairs. Mr Adel, somewhat to his own astonishment, found himself recommending poets to teenagers and enjoying it enormously." },
+        { "en": "The shop is still there today. The fan still creaks, and the smell has not changed. But on the first Thursday of every month, the lights stay on long after the café next door has closed, and the old man behind the counter has finally conceded that a place, it turns out, can travel further than he ever imagined." }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "What had replaced most of the bookshops on the street?", "options": ["Libraries and schools", "Phone stores and a café", "Banks and offices"], "answer": 1 },
+    { "q": "What, according to Mariam, was the real reason the shop was failing?", "options": ["People had stopped reading", "The books were too expensive", "Nobody knew it existed"], "answer": 2 },
+    { "q": "What did they agree to sell online?", "options": ["Only duplicate copies", "The rare first editions", "Everything in the shop"], "answer": 0 },
+    { "q": "How did Mr Adel feel about the reading evenings in the end?", "options": ["He tolerated them reluctantly", "He enjoyed them a great deal", "He stopped attending them"], "answer": 1 }
+  ],
+  "glossary": {
+    "barely": ["بالكاد", "almost not at all"],
+    "shelves": ["رفوف", "flat boards on a wall for holding books"],
+    "reluctant": ["متردد، مش عايز", "not willing to do something"],
+    "creak": ["زيّق، صوت تزييق", "a long high sound, like an old door"],
+    "particular": ["معيّن، مميّز", "special, specific"],
+    "adored": ["عشق، حب جدًا", "loved very much"],
+    "tolerate": ["يستحمل", "to accept something unpleasant"],
+    "lined with": ["على طول جانبيه", "having a row of things along its sides"],
+    "browsing": ["بيتفرّج ويقلّب", "looking at things in a relaxed way"],
+    "philosophy": ["فلسفة", "the study of ideas about life and knowledge"],
+    "bargaining": ["بيفاصل في السعر", "arguing to agree a price"],
+    "fiercely": ["بشراسة، بحماس شديد", "with great energy or strong feeling"],
+    "second-hand": ["مستعمل", "owned before by someone else"],
+    "bitter": ["مرير، ناقم", "angry and unhappy because of something unfair"],
+    "in principle": ["من حيث المبدأ", "in theory, as a general idea"],
+    "moves on": ["بيكمّل، بيتغيّر", "continues and changes"],
+    "generation": ["جيل", "all the people born around the same time"],
+    "conviction": ["قناعة راسخة", "a strong belief"],
+    "merely": ["مجرّد", "only, just"],
+    "companion": ["رفيق، صاحب", "someone or something you spend time with"],
+    "proposal": ["اقتراح، عرض", "a plan or idea suggested to others"],
+    "unwelcome": ["مش مرحّب بيه", "not wanted"],
+    "graduated": ["اتخرّج", "finished a university degree"],
+    "alarmingly": ["بشكل مقلق", "in a way that makes you worried"],
+    "stool": ["كرسي من غير ضهر", "a seat with no back or arms"],
+    "counter": ["الكاونتر", "the long table in a shop where you pay"],
+    "rent": ["إيجار", "money paid to use a building"],
+    "rarest": ["أندر", "most unusual and hard to find"],
+    "host": ["يستضيف، ينظّم", "to organise an event for guests"],
+    "unease": ["عدم ارتياح، قلق", "a feeling of worry"],
+    "vast": ["ضخم، شاسع", "extremely large"],
+    "impersonal": ["جاف، من غير روح", "without human warmth"],
+    "marketplace": ["سوق", "a place where things are bought and sold"],
+    "treasured": ["غالي على قلبه", "kept carefully because it is loved"],
+    "first editions": ["الطبعات الأولى", "the first printed copies of a book"],
+    "cardboard": ["كرتون", "thick stiff paper"],
+    "betrayal": ["خيانة", "hurting someone who trusted you"],
+    "envelope": ["ظرف", "a paper cover for a letter"],
+    "arrangement": ["اتفاق، ترتيب", "a plan agreed between people"],
+    "satisfied": ["أرضى", "made someone happy enough"],
+    "entirely": ["تمامًا", "completely"],
+    "assured": ["أكّد له، طمّنه", "told someone firmly so they would not worry"],
+    "definition": ["تعريف", "the exact meaning of something"],
+    "compromise": ["حل وسط", "an agreement where each side gives up something"],
+    "duplicates": ["نسخ مكرّرة", "extra copies that are the same"],
+    "go ahead": ["تتعمل، تمشي", "happen as planned"],
+    "attracted": ["جذب", "made people come"],
+    "narrow": ["ضيّق", "not wide"],
+    "crowded": ["زحمة", "full of people"],
+    "somewhat": ["لحد ما، شوية", "a little, to some degree"],
+    "astonishment": ["دهشة شديدة", "great surprise"],
+    "found himself": ["لقى نفسه", "realised he was doing something without planning it"],
+    "recommending": ["بيرشّح، بينصح بـ", "saying something is good and worth trying"],
+    "poets": ["شعرا", "people who write poems"],
+    "enormously": ["جدًا، بشكل كبير", "very much"],
+    "conceded": ["اعترف (على مضض)", "admitted that something is true, often unwillingly"],
+    "it turns out": ["طلع إن", "it is now known that"]
+  }
+}

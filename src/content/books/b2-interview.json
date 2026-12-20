@@ -1,0 +1,84 @@
+{
+  "id": "b2-interview",
+  "title": "The Interview",
+  "level": "B2",
+  "emoji": "💼",
+  "blurb": "Laila has prepared for everything except the one question that really matters.",
+  "chapters": [
+    {
+      "title": "Preparation",
+      "paragraphs": [
+        { "en": "For two weeks, Laila had thought about nothing else. The job was a position as a junior designer at a well-known agency in Alexandria, and out of more than three hundred applicants, she was one of eight who had been invited for an interview." },
+        { "en": "She had researched the company thoroughly. She knew who had founded it, which clients it worked with and which campaigns had won awards. She had rehearsed her answers in front of the mirror so many times that her younger brother had started repeating them back to her at dinner, word for word." },
+        { "en": "Her portfolio was ready, her best shirt was ironed, and she had even travelled to the office the day before to check how long the journey would take. As far as she could see, nothing had been left to chance." }
+      ]
+    },
+    {
+      "title": "The question",
+      "paragraphs": [
+        { "en": "The interview began well. The two managers were polite and relaxed, and Laila answered their questions about her experience and her favourite projects without hesitation. She could feel her confidence growing with every answer." },
+        { "en": "Then the older manager, a quiet man named Mr Sherif, leaned forward. \"Tell me about a project that went badly,\" he said. \"Not one that you rescued at the last minute. One that genuinely failed.\"" },
+        { "en": "Laila's mind went blank. She had prepared a polished story about a difficult client and a brilliant solution, but that was not what he had asked. For a moment she considered telling it anyway. Then, almost without deciding to, she told the truth." },
+        { "en": "She described a poster campaign for a local charity during her final year at college. She had been so determined to make it beautiful that she had ignored the charity's request to keep the message simple. The posters had looked impressive, but hardly anyone understood them, and the event they were advertising was nearly empty." }
+      ]
+    },
+    {
+      "title": "What he was looking for",
+      "paragraphs": [
+        { "en": "When she finished, there was a short silence. Laila was convinced she had ruined her chances. Then Mr Sherif asked, \"And what would you do differently now?\" She explained that she had learned to listen first and design second, and that she now tested her ideas on real people before presenting them." },
+        { "en": "A week later, the agency called. She had got the job. On her first day, she gathered enough courage to ask Mr Sherif why he had chosen her. He smiled. \"Everyone prepares a success story,\" he said. \"Very few people can talk honestly about a mistake. That tells me you will learn from the next one.\"" },
+        { "en": "Laila still keeps one of those failed posters on the wall above her desk. Whenever she is tempted to impress rather than communicate, she looks at it and remembers." }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "How many people were invited for an interview?", "options": ["Three hundred", "Eight", "Two"], "answer": 1 },
+    { "q": "What did Mr Sherif ask about?", "options": ["Her salary", "A project that failed", "Her favourite designer"], "answer": 1 },
+    { "q": "Why did the poster campaign fail?", "options": ["The posters were too simple", "The posters were printed late", "People couldn't understand the message"], "answer": 2 },
+    { "q": "Why was Laila chosen?", "options": ["She was honest about a mistake", "She had the best portfolio", "She knew the company's history"], "answer": 0 }
+  ],
+  "glossary": {
+    "position": ["وظيفة، منصب", "a job in a company"],
+    "junior": ["مبتدئ (في الشغل)", "at a low level, with little experience"],
+    "agency": ["وكالة، شركة (دعاية مثلًا)", "a company that provides a service to other companies"],
+    "applicant": ["متقدّم (لوظيفة)", "a person who asks for a job"],
+    "thoroughly": ["بدقة، بالتفصيل", "completely and carefully"],
+    "founded": ["أسّس", "started a company or organisation"],
+    "client": ["عميل", "a person or company that pays for a service"],
+    "campaign": ["حملة (إعلانية)", "a planned series of activities, like adverts"],
+    "award": ["جايزة", "a prize for doing something well"],
+    "rehearsed": ["اتمرّن على، عمل بروفة", "practised before a real event"],
+    "word for word": ["بالحرف", "exactly the same words"],
+    "portfolio": ["ملف أعمال", "a collection of your best work"],
+    "ironed": ["مكوي", "made smooth with a hot iron"],
+    "left to chance": ["متساب للظروف", "not planned or controlled"],
+    "polite": ["مؤدب", "behaving with good manners"],
+    "relaxed": ["هادي، مرتاح", "calm and not worried"],
+    "hesitation": ["تردد", "a pause because you are not sure"],
+    "confidence": ["ثقة بالنفس", "feeling sure about your abilities"],
+    "leaned forward": ["مال لقدّام", "moved the top of his body towards her"],
+    "rescued": ["أنقذ", "saved from danger or failure"],
+    "genuinely": ["بجد، فعلًا", "really, truly"],
+    "went blank": ["عقلها وقف، اتمسح من دماغها", "suddenly could not think or remember"],
+    "polished": ["متظبط ومتلمّع", "carefully prepared and smooth"],
+    "brilliant": ["رائع، عبقري", "extremely clever or good"],
+    "considered": ["فكّر في، درس", "thought about doing"],
+    "charity": ["جمعية خيرية", "an organisation that helps people in need"],
+    "determined": ["مصمّم", "having decided firmly to do something"],
+    "ignored": ["تجاهل", "paid no attention to"],
+    "request": ["طلب", "the act of asking for something"],
+    "impressive": ["مبهر", "making people admire it"],
+    "hardly anyone": ["تقريبًا ولا حد", "almost nobody"],
+    "advertising": ["بيعمل إعلان عن", "telling people about something to make them come or buy"],
+    "convinced": ["متأكد، مقتنع", "completely sure"],
+    "ruined": ["بوّظ، دمّر", "completely spoiled"],
+    "chances": ["فرص", "possibilities of success"],
+    "presenting": ["بيعرض، بيقدّم", "showing to other people formally"],
+    "gathered": ["جمّع", "brought together"],
+    "courage": ["شجاعة", "the ability to do something that frightens you"],
+    "honestly": ["بصراحة، بأمانة", "in a truthful way"],
+    "tempted": ["عنده رغبة (مغرية)", "wanting to do something, often something you should not"],
+    "impress": ["يبهر", "make people admire you"],
+    "communicate": ["يوصّل الفكرة، يتواصل", "share ideas so people understand"]
+  }
+}

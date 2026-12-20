@@ -1,0 +1,62 @@
+{
+  "id": "b1-train",
+  "title": "The Night Train to Aswan",
+  "level": "B1",
+  "emoji": "🚆",
+  "blurb": "Karim takes his first trip alone. A conversation with a stranger changes his plans.",
+  "chapters": [
+    {
+      "title": "Leaving Cairo",
+      "paragraphs": [
+        { "en": "Karim had never travelled alone before. He was nineteen, and he had just finished his first year at university. His parents were nervous, but in the end they agreed: he could spend a week in Aswan, visiting his uncle." },
+        { "en": "The train left Ramses Station at eight in the evening. Karim found his seat, put his bag above his head and took out his phone. He planned to watch films all night. Next to him sat an old woman with a large plastic bag full of oranges." },
+        { "en": "\"Are you going to Aswan too?\" she asked, and offered him an orange. Karim was a little shy, but he took it and said thank you. Her name was Umm Hassan, and she had made this journey more than fifty times." }
+      ]
+    },
+    {
+      "title": "Stories in the dark",
+      "paragraphs": [
+        { "en": "Soon the city lights disappeared and the window became dark. Karim's phone battery was low, so he put it away. Umm Hassan started talking, and to his surprise, he enjoyed listening." },
+        { "en": "She told him about the village where she grew up, near Kom Ombo. When she was a girl, there was no electricity. In the evenings, families sat outside under the stars and told stories. \"We didn't have television,\" she laughed, \"but we were never bored.\"" },
+        { "en": "Karim asked her many questions. She explained how her father grew sugar cane and how she learned to read when she was already thirty. \"It is never too late to learn something,\" she said. Karim thought about his own studies. Sometimes he felt that university was too difficult. Now he felt a little ashamed of complaining." }
+      ]
+    },
+    {
+      "title": "A different station",
+      "paragraphs": [
+        { "en": "Karim fell asleep at about three in the morning. When he opened his eyes, the sun was shining and the train was standing at a small station. Umm Hassan was getting ready to leave. \"This is Kom Ombo,\" she said. \"My stop.\"" },
+        { "en": "Then she had an idea. \"Why don't you come and have breakfast with my family? Aswan is only forty minutes away. You can take the next train at noon.\" Karim hesitated. His uncle was expecting him. But he called him, explained the situation, and his uncle just laughed and said, \"Go. You will remember this.\"" },
+        { "en": "Breakfast lasted three hours. There was fresh bread, cheese, honey and tea with mint, and at least twelve relatives asked Karim about Cairo. When he finally arrived in Aswan that afternoon, he was tired but happy. He had planned to watch films on the train. Instead, he came home with a story of his own." }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "Why was Karim going to Aswan?", "options": ["To study", "To visit his uncle", "To work"], "answer": 1 },
+    { "q": "Why did Karim stop using his phone?", "options": ["The battery was low", "It was broken", "Umm Hassan asked him to"], "answer": 0 },
+    { "q": "What lesson did Umm Hassan share?", "options": ["Travel is dangerous", "Never trust strangers", "It is never too late to learn"], "answer": 2 },
+    { "q": "What did Karim decide at Kom Ombo?", "options": ["To go back to Cairo", "To have breakfast with her family", "To stay there for a week"], "answer": 1 }
+  ],
+  "glossary": {
+    "nervous": ["متوتر، قلقان", "worried and a little afraid"],
+    "agreed": ["وافق", "said yes to an idea"],
+    "shy": ["خجول، مكسوف", "not comfortable talking to new people"],
+    "journey": ["رحلة", "travelling from one place to another"],
+    "disappeared": ["اختفى", "could not be seen any more"],
+    "battery": ["بطارية", "the part that gives a phone its power"],
+    "surprise": ["مفاجأة", "something you did not expect"],
+    "village": ["قرية", "a very small town in the countryside"],
+    "electricity": ["كهرباء", "the power that makes lights and machines work"],
+    "bored": ["زهقان، ملول", "tired because nothing is interesting"],
+    "sugar cane": ["قصب", "a tall plant that sugar comes from"],
+    "ashamed": ["مكسوف من نفسه، خجلان", "feeling bad about something you did"],
+    "complaining": ["بيشتكي، بيتذمر", "saying you are not happy about something"],
+    "fell asleep": ["نام، راح في النوم", "started sleeping"],
+    "hesitated": ["اتردد", "stopped for a moment because he was not sure"],
+    "expecting": ["مستني، متوقع", "waiting for someone to arrive"],
+    "situation": ["الموقف، الوضع", "what is happening at a time"],
+    "honey": ["عسل", "the sweet food that bees make"],
+    "mint": ["نعناع", "a plant with a fresh taste"],
+    "relatives": ["قرايب", "people in your family"],
+    "instead": ["بدلًا من كده", "in place of something else"]
+  }
+}

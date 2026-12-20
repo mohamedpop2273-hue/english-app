@@ -47,7 +47,8 @@ Legend: ✅ done and tested · 🟡 done, waiting for a manual step or a real-da
 
 ## Phase 8 — Library
 - ✅ All 30 readings and 30 dialogues browsable by level and type, with questions, tap-to-translate words, speed control, transcripts
-- ⏳ Extra stories and articles beyond lesson content
+- ✅ Short books (20 Dec 2026): 6 original graded stories (A1–C2, 3 chapters each, comprehension questions). Every word and glossary phrase can be tapped for its Arabic meaning, pronunciation and the sentence it appears in, and saved to My words. Arabic paragraph translations for A1–A2. Chapter bookmark per device. Content: `src/content/books/*.json`, general dictionary `src/content/dictionary.json`, logic `src/lib/books.ts`
+- ⏳ More books per level
 - 🔒 Licensed books, podcasts, audiobooks
 
 ## Phase 9 — Analytics & adaptation

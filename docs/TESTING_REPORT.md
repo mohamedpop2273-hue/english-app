@@ -22,6 +22,9 @@ Date: 19 Dec 2026. No automated test suite exists yet; tests were run by driving
 | Conversation (typed answers) | ✅ phrase coverage, examples, grammar check, saved with score |
 | Library listening item + questions | ✅ |
 | Progress page, recommendations, week chart | ✅ |
+| Short books: every word in all 6 books has a meaning (checked by script, 0 missing) | ✅ |
+| Tap a word ("wakes" → from: wake, يصحى) and a phrase ("lined with"); add both to My words; both appear on the Words page | ✅ |
+| A2 book "Show Arabic" per paragraph at 375 px | ✅ |
 | Owner page in local mode | ✅ explains it needs the online database |
 | Mobile width 375 px (words page) | ✅ no horizontal scroll, bottom navigation visible |
 | Browser console | ✅ no runtime errors (one compile error appeared mid-edit and was fixed) |

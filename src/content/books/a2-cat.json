@@ -1,0 +1,54 @@
+{
+  "id": "a2-cat",
+  "title": "Where Is Mishmish?",
+  "level": "A2",
+  "emoji": "🐈",
+  "blurb": "Salma's cat disappears one morning. Can the neighbours help her find him?",
+  "chapters": [
+    {
+      "title": "An empty basket",
+      "paragraphs": [
+        { "en": "Salma has a small orange cat called Mishmish. He is three years old and very lazy. Every morning he sleeps in his basket next to the kitchen door.", "ar": "سلمى عندها قطة صغيرة برتقاني اسمها مشمش. عنده تلات سنين وكسلان جدًا. كل يوم الصبح بينام في سلته جنب باب المطبخ." },
+        { "en": "But on Friday morning, the basket was empty. Salma looked under the bed, behind the sofa and inside the cupboards. She called his name again and again. There was no answer.", "ar": "بس يوم الجمعة الصبح، السلة كانت فاضية. سلمى دوّرت تحت السرير، وورا الكنبة، وجوه الدواليب. نادت اسمه تاني وتالت. ماكانش فيه رد." },
+        { "en": "Then she saw it: the balcony window was open. \"Oh no,\" she said. \"He went outside!\" Salma lives on the second floor, and Mishmish never goes out.", "ar": "وبعدين شافت: شباك البلكونة كان مفتوح. قالت: «يا خبر! خرج برة!». سلمى ساكنة في الدور التاني، ومشمش عمره ما بيخرج." }
+      ]
+    },
+    {
+      "title": "Asking for help",
+      "paragraphs": [
+        { "en": "Salma was worried, but she didn't cry. She took a photo of Mishmish from her phone and printed twenty copies. Under the photo she wrote: \"Lost cat. Orange. Very friendly. Please call me.\"", "ar": "سلمى كانت قلقانة، بس ماعيطتش. أخدت صورة لمشمش من موبايلها وطبعت منها عشرين نسخة. وتحت الصورة كتبت: «قطة تايهة. برتقاني. ودود جدًا. من فضلك كلمني»." },
+        { "en": "She put the papers on walls and doors all along the street. She also asked the man at the bakery and the boy at the supermarket. Nobody saw the cat.", "ar": "لزقت الورق على الحيطان والأبواب على طول الشارع. وسألت كمان الراجل اللي في الفرن والولد اللي في السوبرماركت. محدش شاف القطة." },
+        { "en": "In the afternoon, her neighbour Mrs Fatma knocked on the door. \"I heard a cat last night,\" she said. \"The sound came from the old garden behind our building.\"", "ar": "بعد الضهر، جارتها مدام فاطمة خبطت على الباب. قالت: «سمعت صوت قطة إمبارح بالليل. الصوت كان جاي من الجنينة القديمة اللي ورا عمارتنا»." }
+      ]
+    },
+    {
+      "title": "In the garden",
+      "paragraphs": [
+        { "en": "Salma and Mrs Fatma went down to the garden together. It was quiet and full of tall grass. Salma opened a can of fish and waited.", "ar": "سلمى ومدام فاطمة نزلوا الجنينة مع بعض. كانت هادية ومليانة حشيش طويل. سلمى فتحت علبة سمك واستنت." },
+        { "en": "After five minutes, she heard a small sound. Two green eyes looked at her from under a broken chair. It was Mishmish! He was dirty and hungry, but he was fine.", "ar": "بعد خمس دقايق، سمعت صوت صغير. عينين خضر بصولها من تحت كرسي مكسور. ده مشمش! كان متبهدل وجعان، بس كان كويس." },
+        { "en": "That evening, Salma closed the balcony window and made tea for Mrs Fatma. Mishmish ate two plates of fish and slept for fourteen hours. He was lazy again, and Salma was very happy.", "ar": "بالليل، سلمى قفلت شباك البلكونة وعملت شاي لمدام فاطمة. مشمش أكل طبقين سمك ونام أربعتاشر ساعة. رجع كسلان تاني، وسلمى كانت مبسوطة جدًا." }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "How did Mishmish go outside?", "options": ["Through the front door", "Through the balcony window", "Through the kitchen"], "answer": 1 },
+    { "q": "What did Salma put on the walls?", "options": ["Papers with a photo", "Pictures of fish", "Her phone number only"], "answer": 0 },
+    { "q": "Who helped Salma find the cat?", "options": ["The boy at the supermarket", "The man at the bakery", "Mrs Fatma"], "answer": 2 }
+  ],
+  "glossary": {
+    "basket": ["سلة", "a container made of thin pieces of wood or plastic"],
+    "lazy": ["كسلان", "not wanting to work or move"],
+    "cupboard": ["دولاب", "a piece of furniture with doors where you keep things"],
+    "balcony": ["بلكونة", "a small area outside an upstairs window or door"],
+    "worried": ["قلقان", "thinking that something bad may happen"],
+    "printed": ["طبع (على ورق)", "made copies on paper with a machine"],
+    "copy": ["نسخة", "one of many things that are the same"],
+    "bakery": ["فرن، مخبز", "a shop that makes and sells bread"],
+    "neighbour": ["جار / جارة", "a person who lives near you"],
+    "knock": ["يخبط (على الباب)", "to hit a door so people inside hear you"],
+    "grass": ["حشيش، نجيلة", "the green plant that covers gardens"],
+    "can": ["علبة (صفيح)", "a metal container for food or drink"],
+    "broken": ["مكسور", "damaged, in pieces"],
+    "dirty": ["متوسخ", "not clean"]
+  }
+}

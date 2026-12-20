@@ -1,0 +1,45 @@
+{
+  "id": "a1-omar",
+  "title": "A Day with Omar",
+  "level": "A1",
+  "emoji": "☀️",
+  "blurb": "Omar lives in Cairo. Follow him from breakfast to bedtime.",
+  "chapters": [
+    {
+      "title": "Morning",
+      "paragraphs": [
+        { "en": "This is Omar. He is twenty-five years old. He lives in Cairo with his mother, his father and his little sister, Hana.", "ar": "ده عمر. عنده خمسة وعشرين سنة. ساكن في القاهرة مع مامته وباباه وأخته الصغيرة هنا." },
+        { "en": "Omar wakes up at seven o'clock every day. He washes his face and drinks a cup of tea. His mother makes breakfast: bread, beans and eggs.", "ar": "عمر بيصحى الساعة سبعة كل يوم. بيغسل وشه ويشرب كوباية شاي. مامته بتعمل الفطار: عيش وفول وبيض." },
+        { "en": "Hana is ten. She goes to school near the house. Omar walks with her to the school gate. Then he says goodbye.", "ar": "هنا عندها عشر سنين. بتروح مدرسة قريبة من البيت. عمر بيتمشى معاها لحد باب المدرسة. وبعدين بيقولها مع السلامة." }
+      ]
+    },
+    {
+      "title": "Work",
+      "paragraphs": [
+        { "en": "Omar takes the bus to work. The bus is full and slow, but Omar likes it. He listens to music and looks out of the window.", "ar": "عمر بيركب الأتوبيس للشغل. الأتوبيس زحمة وبطيء، بس عمر بيحبه. بيسمع مزيكا ويبص من الشباك." },
+        { "en": "He works in a small shop. The shop sells phones. Omar talks to people and helps them. He is friendly and kind.", "ar": "بيشتغل في محل صغير. المحل بيبيع موبايلات. عمر بيكلم الناس وبيساعدهم. هو ودود وطيب." },
+        { "en": "At one o'clock, Omar is hungry. He eats a sandwich with his friend Ali. They talk about football. Ali loves Al Ahly. Omar loves Zamalek!", "ar": "الساعة واحدة، عمر بيجوع. بياكل ساندوتش مع صاحبه علي. بيتكلموا عن الكورة. علي بيحب الأهلي. وعمر بيحب الزمالك!" }
+      ]
+    },
+    {
+      "title": "Evening",
+      "paragraphs": [
+        { "en": "Omar finishes work at six. He goes home and has dinner with his family. Tonight they have rice, chicken and salad.", "ar": "عمر بيخلص شغل الساعة ستة. بيروح البيت ويتعشى مع عيلته. النهارده عندهم رز وفراخ وسلطة." },
+        { "en": "After dinner, Hana does her homework. Omar helps her with English. \"What is this word?\" she asks. \"It is 'window',\" he says.", "ar": "بعد العشا، هنا بتعمل الواجب. عمر بيساعدها في الإنجليزي. بتسأله: «إيه الكلمة دي؟». بيقولها: «دي 'شباك'»." },
+        { "en": "At eleven, Omar is tired. He reads a book for ten minutes. Then he sleeps. Tomorrow is a new day.", "ar": "الساعة حداشر، عمر بيبقى تعبان. بيقرا كتاب عشر دقايق. وبعدين بينام. بكرة يوم جديد." }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "Where does Omar live?", "options": ["In Alexandria", "In Cairo", "In Aswan"], "answer": 1 },
+    { "q": "What does Omar's shop sell?", "options": ["Phones", "Books", "Food"], "answer": 0 },
+    { "q": "Who helps Hana with her homework?", "options": ["Her mother", "Ali", "Omar"], "answer": 2 }
+  ],
+  "glossary": {
+    "beans": ["فول", "small brown seeds that people cook and eat"],
+    "gate": ["بوابة، باب", "a door in a wall or fence"],
+    "friendly": ["ودود، لطيف", "nice and easy to talk to"],
+    "homework": ["الواجب", "school work you do at home"],
+    "full": ["مليان، زحمة", "with no more space"]
+  }
+}

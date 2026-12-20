@@ -6,6 +6,7 @@ import { Suspense, useEffect, useMemo, useState } from "react";
 import { useApp } from "@/components/AppProvider";
 import { Guard } from "@/components/Guard";
 import { Ar, Button, Card, SpeakButton, StepHeader } from "@/components/ui";
+import { bookWord } from "@/lib/books";
 import { findWord, WORDS } from "@/lib/content";
 import { today } from "@/lib/progress";
 import { previewInterval, review, type Grade, type WordState } from "@/lib/srs";
@@ -64,7 +65,7 @@ function Review() {
     () => (queue && queue.length ? words?.find((w) => w.word === queue[0]) : undefined),
     [queue, words],
   );
-  const info = current ? findWord(current.word) : null;
+  const info = current ? (findWord(current.word) ?? bookWord(current.word, current.lesson_id)) : null;
 
   // Quiz options: the right meaning + 3 others from the same level
   const options = useMemo(() => {
@@ -189,7 +190,7 @@ function Review() {
                   }}
                   className={`rounded-xl border-2 px-4 py-3 text-left ${style}`}
                 >
-                  {o.def}
+                  {info.def ? o.def : <Ar inline>{o.ar}</Ar>}
                 </button>
               );
             })}
@@ -199,11 +200,13 @@ function Review() {
         {shown && info && (
           <div className="flex flex-col gap-2 border-t border-line pt-3">
             <Ar className="text-xl font-bold text-brand">{info.ar}</Ar>
-            <p>{info.def}</p>
-            <div className="flex items-center gap-2 rounded-xl bg-brand-soft p-3">
-              <p className="flex-1 italic">&ldquo;{info.example}&rdquo;</p>
-              <SpeakButton text={info.example} />
-            </div>
+            {info.def && <p>{info.def}</p>}
+            {info.example && (
+              <div className="flex items-center gap-2 rounded-xl bg-brand-soft p-3">
+                <p className="flex-1 italic">&ldquo;{info.example}&rdquo;</p>
+                <SpeakButton text={info.example} />
+              </div>
+            )}
           </div>
         )}
       </Card>

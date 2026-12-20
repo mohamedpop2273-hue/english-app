@@ -17,6 +17,16 @@ function Library() {
   return (
     <div className="flex flex-col gap-4 py-5">
       <h1 className="text-2xl font-extrabold">Library</h1>
+      <Link href="/books">
+        <Card className="flex items-center gap-3 border-brand bg-brand-soft">
+          <span className="text-3xl" aria-hidden>📖</span>
+          <span className="min-w-0 flex-1">
+            <span className="block font-bold">Short books</span>
+            <span className="block text-sm text-muted">Stories for every level. Tap any word to see its meaning.</span>
+          </span>
+          <span className="text-brand" aria-hidden>→</span>
+        </Card>
+      </Link>
       <p className="text-sm text-muted">Every reading text and listening dialogue in the course. Read or listen any time, as often as you like.</p>
       <div className="flex gap-2 overflow-x-auto" role="tablist" aria-label="Level">
         {LEVELS.map((l) => (

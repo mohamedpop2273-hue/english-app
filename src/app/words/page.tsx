@@ -6,7 +6,8 @@ import { useApp } from "@/components/AppProvider";
 import { Guard } from "@/components/Guard";
 import { BottomNav } from "@/components/Nav";
 import { Ar, Button, ButtonLink, Card, SpeakButton } from "@/components/ui";
-import { WORDS, type CatalogWord } from "@/lib/content";
+import { bookWord } from "@/lib/books";
+import { findWord, WORDS, type CatalogWord } from "@/lib/content";
 import { LEVELS } from "@/lib/types";
 import { today } from "@/lib/progress";
 import { addWords } from "@/lib/store";
@@ -60,10 +61,12 @@ function WordRow({ w, s, onAdd, onFav }: { w: CatalogWord; s?: WordState; onAdd:
             <Ar className="text-lg font-bold text-brand">{w.ar}</Ar>
             <SpeakButton text={w.en} />
           </div>
-          <div className="flex items-center gap-2 rounded-xl bg-brand-soft p-2.5">
-            <p className="flex-1 text-sm italic">&ldquo;{w.example}&rdquo;</p>
-            <SpeakButton text={w.example} />
-          </div>
+          {w.example && (
+            <div className="flex items-center gap-2 rounded-xl bg-brand-soft p-2.5">
+              <p className="flex-1 text-sm italic">&ldquo;{w.example}&rdquo;</p>
+              <SpeakButton text={w.example} />
+            </div>
+          )}
           <p className="text-xs text-muted">
             {w.level} · {w.topic}
             {s && s.last_reviewed && ` · next review ${s.due_date <= today() ? "today" : s.due_date}`}
@@ -117,7 +120,12 @@ function Words() {
   if (!words) return <p className="py-10 text-center text-muted">Loading your words…</p>;
 
   const query = q.trim().toLowerCase();
-  const shown = WORDS.filter((w) => {
+  // Words saved from books are not course words: rebuild them from the books.
+  const fromBooks = words
+    .filter((s) => !findWord(s.word))
+    .map((s) => bookWord(s.word, s.lesson_id))
+    .filter((w): w is CatalogWord => !!w);
+  const shown = [...WORDS, ...fromBooks].filter((w) => {
     const s = byKey.get(w.key);
     if (query && !(`${w.en} ${w.def} ${w.ar} ${w.topic}`.toLowerCase().includes(query))) return false;
     if (filter === "mine") return !!s;
