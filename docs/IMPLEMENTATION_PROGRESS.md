@@ -43,6 +43,7 @@ Legend: ✅ done and tested · 🟡 done, waiting for a manual step or a real-da
 ## Phase 7 — Personalised roadmap
 - ✅ Today's plan sized to daily goal (lesson, due words, weakest-skill practice, conversation)
 - ✅ Weekly goals, milestones, level "can-do" statement
+- ✅ My plan page `/plan` (20 Dec 2026), shown right after the placement test and linked from home: level goal, where to start, strongest/weakest skill with focus tips (Arabic help by level), weekly routine sized to the daily goal, unit path with progress and time estimate, books for the level. Logic in `src/lib/learningPlan.ts`
 - ⏳ Placement does not test listening, speaking or writing yet
 
 ## Phase 8 — Library

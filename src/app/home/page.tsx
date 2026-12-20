@@ -153,6 +153,7 @@ function Home() {
               </li>
             ))}
           </ul>
+          <Link href="/plan" className="text-sm font-semibold text-brand underline">See my full plan →</Link>
         </Card>
       )}
 

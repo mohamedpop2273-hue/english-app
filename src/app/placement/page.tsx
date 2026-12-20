@@ -121,14 +121,14 @@ function Placement() {
           setErr(null);
           try {
             await finishPlacement(r);
-            router.replace("/home");
+            router.replace("/plan");
           } catch (e) {
             setErr(e instanceof Error ? e.message : "Could not save. Please try again.");
             setSaving(false);
           }
         }}
       >
-        {saving ? "Saving…" : err ? "Try again" : `Start learning at ${r.level}`}
+        {saving ? "Saving…" : err ? "Try again" : "See my personal plan →"}
       </Button>
     </div>
   );
