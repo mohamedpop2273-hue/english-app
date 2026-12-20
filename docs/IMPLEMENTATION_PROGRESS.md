@@ -65,6 +65,6 @@ Legend: ✅ done and tested · 🟡 done, waiting for a manual step or a real-da
 
 ## Manual steps waiting for the owner
 1. ✅ `supabase/fix-04-learning-tools.sql` run and deployed (20 Dec 2026).
-2. Run `supabase/fix-03-make-owner.sql`.
+2. ✅ `supabase/fix-03-make-owner.sql` run: owner role confirmed (20 Dec 2026). Daily reminder settings added in Vercel (4 env vars).
 3. Gmail App Password → Supabase SMTP settings; raise email rate limit.
 4. Sign in once in the testing browser so real-database tests can run, then deploy.
