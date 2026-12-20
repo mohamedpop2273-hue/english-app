@@ -1,0 +1,52 @@
+{
+  "id": "a1-birthday",
+  "title": "Nour's Birthday",
+  "level": "A1",
+  "emoji": "🎂",
+  "blurb": "Today is Nour's birthday, but nobody says anything. What is happening?",
+  "chapters": [
+    {
+      "title": "A quiet morning",
+      "paragraphs": [
+        { "en": "Today is Nour's birthday. She is eight years old. She wakes up early and runs to the kitchen.", "ar": "النهارده عيد ميلاد نور. عندها تمن سنين. صحيت بدري وجريت على المطبخ." },
+        { "en": "Her mother is there. \"Good morning, Nour,\" she says. \"Eat your breakfast. You are late for school.\" That is all. There is no cake and no present.", "ar": "مامتها هناك. قالت: «صباح الخير يا نور. كُلي فطارك. إنتي متأخرة على المدرسة». بس كده. مفيش تورتة ولا هدية." },
+        { "en": "Nour is sad. \"Mum forgot,\" she thinks. She puts on her shoes and goes to school.", "ar": "نور زعلت. قالت في نفسها: «ماما نسيت». لبست جزمتها وراحت المدرسة." }
+      ]
+    },
+    {
+      "title": "At school",
+      "paragraphs": [
+        { "en": "At school, her best friend Mona is busy. She talks to the other girls and laughs. She does not say \"Happy birthday\".", "ar": "في المدرسة، صاحبتها الأنتيم منى مشغولة. بتكلم البنات التانيين وبتضحك. ماقالتش «عيد ميلاد سعيد»." },
+        { "en": "The teacher is busy too. The day is long and boring. Nour looks at the clock again and again.", "ar": "المدرّسة مشغولة هي كمان. اليوم طويل وممل. نور بتبص على الساعة تاني وتالت." },
+        { "en": "After school, her father is at the gate. \"Let's go home,\" he says with a big smile. Nour does not smile.", "ar": "بعد المدرسة، باباها مستنيها على الباب. قالها بابتسامة كبيرة: «يلا نروّح». نور ماابتسمتش." }
+      ]
+    },
+    {
+      "title": "Surprise!",
+      "paragraphs": [
+        { "en": "Nour opens the door of the flat. The room is dark. Then the lights come on.", "ar": "نور فتحت باب الشقة. الأوضة ضلمة. وبعدين النور اتفتح." },
+        { "en": "\"Surprise!\" Everyone is there: her mother, her grandmother, Mona, the girls from school and even the teacher! There are balloons on the walls and a big chocolate cake on the table.", "ar": "«مفاجأة!». الكل هناك: مامتها، وجدتها، ومنى، والبنات اللي من المدرسة، وحتى المدرّسة! فيه بلالين على الحيطان وتورتة شوكولاتة كبيرة على الترابيزة." },
+        { "en": "Nour laughs and cries at the same time. \"You didn't forget!\" she says. Her mother hugs her. \"We never forget, my love.\"", "ar": "نور ضحكت وعيّطت في نفس الوقت. قالت: «إنتو مانسيتوش!». مامتها حضنتها. «إحنا عمرنا ما ننسى يا حبيبتي»." }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "How old is Nour today?", "options": ["Seven", "Eight", "Ten"], "answer": 1 },
+    { "q": "Why is Nour sad in the morning?", "options": ["She thinks her mother forgot her birthday", "She is ill", "She has a test"], "answer": 0 },
+    { "q": "What is on the table?", "options": ["Balloons", "A present", "A chocolate cake"], "answer": 2 }
+  ],
+  "glossary": {
+    "birthday": ["عيد ميلاد", "the day you were born, every year"],
+    "early": ["بدري", "before the usual time"],
+    "cake": ["تورتة، كيكة", "a sweet food for parties"],
+    "present": ["هدية", "something you give to someone"],
+    "forgot": ["نسي", "did not remember"],
+    "forget": ["ينسى", "not remember"],
+    "busy": ["مشغول", "with a lot to do"],
+    "boring": ["ممل", "not interesting"],
+    "clock": ["ساعة (حيطة)", "a thing that shows the time"],
+    "balloons": ["بلالين", "colourful rubber things filled with air"],
+    "hugs": ["بيحضن", "puts arms around someone with love"],
+    "at the same time": ["في نفس الوقت", "together, in the same moment"]
+  }
+}

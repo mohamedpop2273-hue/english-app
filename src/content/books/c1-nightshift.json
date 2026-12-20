@@ -1,0 +1,112 @@
+{
+  "id": "c1-nightshift",
+  "title": "The Night Shift",
+  "level": "C1",
+  "emoji": "🩺",
+  "blurb": "A young doctor's first night alone in an emergency room teaches her what the textbooks left out.",
+  "chapters": [
+    {
+      "title": "Eleven p.m.",
+      "paragraphs": [
+        { "en": "Dr Rana Fawzy had spent six years memorising textbooks, and in all that time no one had warned her about the noise. The emergency department of the university hospital in Mansoura never fell silent: monitors beeped, trolleys rattled, relatives argued with security guards, and somewhere a radio played old songs at a volume that no one seemed able to control." },
+        { "en": "It was her first night shift without a senior doctor beside her. Dr Magdy, the consultant on call, was technically available by phone, but he had made it abundantly clear that he expected to be woken only for genuine emergencies. Rana had spent the first hour trying to work out what, precisely, he would consider genuine." }
+      ]
+    },
+    {
+      "title": "Two a.m.",
+      "paragraphs": [
+        { "en": "The man was brought in shortly after two, complaining of indigestion. He was in his fifties, overweight and slightly embarrassed to be causing a fuss. His blood pressure was normal, his first heart tracing unremarkable, and his son, who was clearly anxious to get home, kept insisting it was something he had eaten at a wedding." },
+        { "en": "Everything Rana had been taught suggested he could safely be sent home with antacids and advice. Yet something about him bothered her. Perhaps it was the faint sheen of sweat on his forehead, or the way he kept rubbing his left arm without seeming to notice. It was nothing she could have defended in an exam." },
+        { "en": "She decided to keep him for another hour and repeat the tests. The son was openly irritated, and a nurse raised her eyebrows in a way that Rana chose to ignore. She was painfully aware that if she was wrong, she had simply wasted everyone's night. If she was right, the alternative did not bear thinking about." }
+      ]
+    },
+    {
+      "title": "Six a.m.",
+      "paragraphs": [
+        { "en": "The second tracing, forty minutes later, showed the unmistakable pattern of a heart attack in progress. After that, events moved quickly. Rana phoned Dr Magdy, who, to his credit, was awake and alert within seconds. By half past three the patient was in the catheter laboratory, and by dawn he was sitting up, pale but stable, asking whether he would be allowed tea." },
+        { "en": "At the end of her shift, Dr Magdy found her in the staff room, staring at a cup of coffee that had long since gone cold. She braced herself for criticism; she had, after all, delayed calling him. Instead he asked her a single question: what had made her wait?" },
+        { "en": "She tried to explain, and found she could not do so convincingly. He nodded as if that were the correct answer. \"The textbooks tell you what is likely,\" he said. \"Experience teaches you to notice when something is not quite right. Write down what you saw tonight. In ten years, you will call it intuition, and you will have forgotten that it was simply paying attention.\"" }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "What surprised Rana most about the emergency department?", "options": ["The noise", "The number of doctors", "The food"], "answer": 0 },
+    { "q": "What did the patient's son believe?", "options": ["His father had a heart attack", "His father had eaten something bad", "His father was lying"], "answer": 1 },
+    { "q": "Why did Rana keep the patient longer?", "options": ["The first test clearly showed a problem", "Dr Magdy told her to", "Small signs worried her, although the tests seemed normal"], "answer": 2 },
+    { "q": "According to Dr Magdy, what is 'intuition' really?", "options": ["A natural gift", "Careful attention built up through experience", "Luck"], "answer": 1 }
+  ],
+  "glossary": {
+    "night shift": ["نبطشية الليل", "a period of work during the night"],
+    "memorising": ["بيحفظ", "learning so you can remember exactly"],
+    "warned": ["حذّر", "told someone about a possible danger"],
+    "emergency department": ["قسم الطوارئ", "the part of a hospital for urgent cases"],
+    "hospital": ["مستشفى", "a place where sick people are treated"],
+    "fell silent": ["سكت، هدي", "became quiet"],
+    "monitors": ["أجهزة مراقبة (شاشات)", "machines that show a patient's condition"],
+    "beeped": ["صفّر، عمل بيب", "made short high sounds"],
+    "trolleys": ["تروليات، سراير بعجل", "beds or tables on wheels"],
+    "rattled": ["خشخش، طقطق", "made short knocking sounds"],
+    "security guards": ["أفراد الأمن", "people whose job is to protect a building"],
+    "volume": ["مستوى الصوت", "how loud a sound is"],
+    "senior": ["أقدم، كبير (في الخبرة)", "higher in rank or experience"],
+    "consultant": ["استشاري", "a senior hospital doctor"],
+    "on call": ["في النوبتجية (تحت الطلب)", "available to be called to work"],
+    "technically": ["من الناحية الرسمية", "according to the exact rules"],
+    "abundantly clear": ["واضح جدًا جدًا", "completely obvious"],
+    "work out": ["يفهم، يستنتج", "understand after thinking"],
+    "shortly after": ["بعد شوية من", "a little time after"],
+    "indigestion": ["عسر هضم", "pain in the stomach after eating"],
+    "overweight": ["وزنه زيادة", "heavier than is healthy"],
+    "slightly": ["شوية، بسيط", "a little"],
+    "embarrassed": ["مكسوف، محرج", "feeling uncomfortable in front of others"],
+    "causing a fuss": ["بيعمل دوشة، بيقلق الناس", "making people worry about something small"],
+    "blood pressure": ["ضغط الدم", "the force of blood moving in your body"],
+    "heart tracing": ["رسم القلب", "a test that records the heart's activity"],
+    "unremarkable": ["عادي، مفيهوش حاجة", "ordinary, with nothing unusual"],
+    "anxious": ["قلقان؛ مستعجل", "worried; eager to do something"],
+    "wedding": ["فرح", "a marriage party"],
+    "antacids": ["دوا للحموضة", "medicine for stomach acid"],
+    "bothered": ["ضايق، قلق", "made someone worried or uncomfortable"],
+    "faint": ["خفيف، باهت", "very slight, hard to see"],
+    "sheen": ["لمعة", "a soft shine on a surface"],
+    "sweat": ["عرق", "water that comes from your skin when hot or ill"],
+    "forehead": ["الجبهة", "the part of the face above the eyes"],
+    "rubbing": ["بيدعك", "moving the hand backwards and forwards on something"],
+    "defended": ["دافع عن، برّر", "gave reasons to support"],
+    "exam": ["امتحان", "a test at school or university"],
+    "openly": ["على المكشوف، بوضوح", "without hiding it"],
+    "irritated": ["متضايق", "slightly angry"],
+    "nurse": ["ممرضة", "a person who looks after patients"],
+    "eyebrows": ["الحواجب", "the lines of hair above the eyes"],
+    "painfully aware": ["مدرك تمامًا (وده مؤلم)", "knowing something very clearly and uncomfortably"],
+    "wasted": ["ضيّع", "used badly, for no reason"],
+    "alternative": ["الاحتمال التاني، البديل", "the other possibility"],
+    "did not bear thinking about": ["مش عايز يفكّر فيه من بشاعته", "too terrible to imagine"],
+    "unmistakable": ["واضح ومايتغلطش فيه", "impossible to confuse with anything else"],
+    "pattern": ["نمط، شكل متكرّر", "a regular way that something appears"],
+    "heart attack": ["أزمة قلبية", "a sudden serious problem with the heart"],
+    "in progress": ["شغّالة دلوقتي", "happening now"],
+    "to his credit": ["والحق يتقال", "in a way that deserves praise"],
+    "alert": ["منتبه، صاحي", "awake and quick to notice"],
+    "seconds": ["ثواني", "very short units of time"],
+    "patient": ["مريض", "a person who is receiving medical care"],
+    "catheter laboratory": ["معمل القسطرة", "the hospital room where heart arteries are opened"],
+    "dawn": ["الفجر", "the time when the sun comes up"],
+    "pale": ["شاحب، وشه أصفر", "with less colour in the face than usual"],
+    "stable": ["مستقر", "not getting worse"],
+    "allowed": ["مسموح له", "given permission"],
+    "staff room": ["أوضة الموظفين", "a room for workers to rest"],
+    "staring": ["بيبحلق", "looking for a long time"],
+    "long since": ["من زمان", "a long time ago"],
+    "braced herself": ["جهّزت نفسها (لحاجة صعبة)", "prepared for something unpleasant"],
+    "criticism": ["نقد، لوم", "saying what is wrong with something"],
+    "after all": ["في الآخر، ما هو", "because you must remember that"],
+    "delayed": ["أخّر", "made something happen later"],
+    "convincingly": ["بشكل مقنع", "in a way that makes people believe"],
+    "nodded": ["هزّ راسه (أيوه)", "moved the head up and down to say yes"],
+    "correct": ["صح", "right"],
+    "likely": ["محتمل", "probably going to happen"],
+    "experience": ["خبرة", "knowledge you get by doing things"],
+    "intuition": ["حدس، إحساس داخلي", "knowing something without clear reasons"]
+  }
+}

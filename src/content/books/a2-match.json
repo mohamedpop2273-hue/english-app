@@ -1,0 +1,65 @@
+{
+  "id": "a2-match",
+  "title": "The Big Match",
+  "level": "A2",
+  "emoji": "⚽",
+  "blurb": "Youssef's school team plays the final. But their best player is ill.",
+  "chapters": [
+    {
+      "title": "Bad news",
+      "paragraphs": [
+        { "en": "Youssef is fourteen, and he plays football for his school team. He is not the best player. Usually, he sits on the bench and watches.", "ar": "يوسف عنده أربعتاشر سنة، وبيلعب كورة في فريق مدرسته. هو مش أحسن لعيب. عادةً بيقعد على الدكة ويتفرج." },
+        { "en": "This year the team did very well. On Saturday, they will play in the final against a big school from Giza. Everyone in the school is excited.", "ar": "السنة دي الفريق عمل كويس جدًا. يوم السبت، هيلعبوا في النهائي قدام مدرسة كبيرة من الجيزة. كل المدرسة متحمسة." },
+        { "en": "But on Thursday, Coach Samir had bad news. \"Ahmed is ill,\" he said. \"He can't play on Saturday.\" Ahmed was their best player. Then the coach looked at Youssef. \"You will play instead.\"", "ar": "بس يوم الخميس، الكابتن سمير كان عنده خبر وحش. قال: «أحمد عيان. مش هيقدر يلعب يوم السبت». أحمد كان أحسن لعيب عندهم. وبعدين الكابتن بص ليوسف. «إنت اللي هتلعب مكانه»." }
+      ]
+    },
+    {
+      "title": "Practice",
+      "paragraphs": [
+        { "en": "Youssef couldn't sleep that night. He was afraid. \"What if I make a mistake? What if we lose because of me?\"", "ar": "يوسف مانامش الليلة دي. كان خايف. «طب لو غلطت؟ طب لو خسرنا بسببي؟»." },
+        { "en": "On Friday morning, his older brother Tarek took him to the park. They practised for three hours. Tarek showed him how to pass the ball quickly and how to stay calm.", "ar": "يوم الجمعة الصبح، أخوه الكبير طارق خده للجنينة. اتمرّنوا تلات ساعات. طارق وراه إزاي يباصي الكورة بسرعة وإزاي يفضل هادي." },
+        { "en": "\"You don't need to be a hero,\" Tarek said. \"Just play for the team. Help the others.\" Youssef listened carefully.", "ar": "طارق قاله: «مش لازم تبقى بطل. العب للفريق وبس. ساعد التانيين». يوسف سمع كويس." }
+      ]
+    },
+    {
+      "title": "The final",
+      "paragraphs": [
+        { "en": "On Saturday, the stadium was full of students and parents. The other team was fast and strong. After twenty minutes, they scored. One–nil.", "ar": "يوم السبت، الاستاد كان مليان طلبة وأهالي. الفريق التاني كان سريع وقوي. بعد عشرين دقيقة، جابوا جون. واحد صفر." },
+        { "en": "Youssef remembered his brother's words. He didn't try to do everything alone. He passed the ball to his friends and ran into empty spaces. Slowly, his team started to play better.", "ar": "يوسف افتكر كلام أخوه. ماحاولش يعمل كل حاجة لوحده. باصى الكورة لأصحابه وجرى في المساحات الفاضية. وبالراحة، فريقه بدأ يلعب أحسن." },
+        { "en": "In the last minute, Youssef got the ball near the goal. He saw his friend Karim alone on the left. He passed, and Karim scored! At the end, it was two–one. Nobody remembered that Youssef usually sat on the bench.", "ar": "في آخر دقيقة، الكورة جت ليوسف جنب الجون. شاف صاحبه كريم لوحده على الشمال. باصاله، وكريم جاب جون! وفي الآخر، النتيجة بقت اتنين واحد. محدش افتكر إن يوسف عادةً بيقعد على الدكة." }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "Why did Youssef play in the final?", "options": ["He was the best player", "The best player was ill", "His brother asked the coach"], "answer": 1 },
+    { "q": "What advice did Tarek give him?", "options": ["Play for the team", "Score many goals", "Run very fast"], "answer": 0 },
+    { "q": "What did Youssef do in the last minute?", "options": ["He scored a goal", "He fell down", "He passed to Karim"], "answer": 2 }
+  ],
+  "glossary": {
+    "team": ["فريق", "a group of people who play together"],
+    "player": ["لعيب", "a person who plays a game"],
+    "usually": ["عادةً", "most of the time"],
+    "bench": ["دكة (البدلاء)", "a long seat for players who are not playing"],
+    "final": ["النهائي (الماتش الأخير)", "the last and most important game"],
+    "against": ["ضد، قدّام", "playing on the other side"],
+    "excited": ["متحمس", "very happy about something that will happen"],
+    "coach": ["مدرّب، كابتن", "a person who trains a team"],
+    "ill": ["عيان", "not healthy"],
+    "afraid": ["خايف", "feeling fear"],
+    "lose": ["يخسر", "not win"],
+    "because of": ["بسبب", "for the reason of"],
+    "practised": ["اتمرّن", "did something many times to get better"],
+    "pass": ["يباصي (الكورة)", "kick the ball to a person on your team"],
+    "quickly": ["بسرعة", "fast"],
+    "calm": ["هادي", "not nervous or angry"],
+    "hero": ["بطل", "a brave person that people admire"],
+    "carefully": ["بانتباه، بحرص", "giving attention to every detail"],
+    "stadium": ["استاد، ملعب", "a big place for sports with seats around it"],
+    "strong": ["قوي", "having a lot of power"],
+    "scored": ["جاب جون، سجّل", "got a goal"],
+    "nil": ["صفر", "zero, in football results"],
+    "spaces": ["مساحات", "empty areas"],
+    "slowly": ["بالراحة، ببطء", "not fast"],
+    "goal": ["جون، مرمى", "the net where you kick the ball to score"]
+  }
+}

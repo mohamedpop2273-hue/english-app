@@ -7,6 +7,12 @@ import b1 from "@/content/books/b1-train.json";
 import b2 from "@/content/books/b2-interview.json";
 import c1 from "@/content/books/c1-bookshop.json";
 import c2 from "@/content/books/c2-translator.json";
+import a1b from "@/content/books/a1-birthday.json";
+import a2b from "@/content/books/a2-match.json";
+import b1b from "@/content/books/b1-phone.json";
+import b2b from "@/content/books/b2-rooftop.json";
+import c1b from "@/content/books/c1-nightshift.json";
+import c2b from "@/content/books/c2-inventory.json";
 
 export interface Paragraph {
   en: string;
@@ -24,7 +30,7 @@ export interface Book {
   glossary: Record<string, [string, string]>;
 }
 
-export const BOOKS: Book[] = [a1, a2, b1, b2, c1, c2] as unknown as Book[];
+export const BOOKS: Book[] = [a1, a1b, a2, a2b, b1, b1b, b2, b2b, c1, c1b, c2, c2b] as unknown as Book[];
 
 export function findBook(id: string) {
   return BOOKS.find((b) => b.id === id) ?? null;

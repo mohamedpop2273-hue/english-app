@@ -1,0 +1,79 @@
+{
+  "id": "b1-phone",
+  "title": "The Phone in the Microbus",
+  "level": "B1",
+  "emoji": "📱",
+  "blurb": "Dina finds an expensive phone on her way home. Returning it turns out to be harder than she thought.",
+  "chapters": [
+    {
+      "title": "Under the seat",
+      "paragraphs": [
+        { "en": "Dina was tired. She had worked at the pharmacy for ten hours, and the microbus home to Shubra was hot and crowded. When the man next to her got off, she noticed something shiny under his seat. It was a phone, a new and very expensive one." },
+        { "en": "She jumped up and shouted to the driver to stop, but it was too late. The man had already disappeared into the crowd. Dina looked at the phone in her hand. It was locked, and the battery was almost empty." },
+        { "en": "Some passengers had advice. \"Keep it,\" said a young man, half joking. \"Sell it,\" said another. An old woman shook her head. \"Somebody is very worried right now,\" she said. Dina put the phone in her bag. She already knew what she would do." }
+      ]
+    },
+    {
+      "title": "Waiting for a call",
+      "paragraphs": [
+        { "en": "At home, she charged the phone and waited. For an hour, nothing happened. Her mother suggested taking it to the police station, but Dina was afraid that it would get lost there forever." },
+        { "en": "At ten o'clock, the phone finally rang. The screen said \"Mama\". Dina answered, and a woman's voice asked nervously who she was. Dina explained everything. The woman started to cry with relief." },
+        { "en": "The phone belonged to her son, Mostafa, a university student. \"It isn't the phone,\" his mother explained. \"His graduation project is on it. He hasn't saved a copy anywhere else, and he has to present it tomorrow morning.\"" }
+      ]
+    },
+    {
+      "title": "A reward",
+      "paragraphs": [
+        { "en": "Early the next morning, Mostafa and his mother were waiting outside the pharmacy. Mostafa looked as if he hadn't slept at all. When Dina handed him the phone, he checked it quickly, then closed his eyes and smiled." },
+        { "en": "His mother tried to give Dina some money, but she refused politely. \"I only did what anyone should do,\" she said. Mostafa insisted on doing something, so Dina joked, \"Then pass your project. That will be my reward.\"" },
+        { "en": "Two weeks later, a box of sweets arrived at the pharmacy with a short note: \"Excellent. Thank you for my future.\" Dina shared the sweets with everyone at work and kept the note in her drawer." }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "Where did Dina find the phone?", "options": ["At the pharmacy", "Under a seat in the microbus", "In the street"], "answer": 1 },
+    { "q": "Why didn't Dina take it to the police?", "options": ["She was afraid it would get lost", "The station was closed", "Her mother said no"], "answer": 0 },
+    { "q": "Why was the phone so important to Mostafa?", "options": ["It was very expensive", "It was a present from his mother", "His graduation project was on it"], "answer": 2 },
+    { "q": "What did Dina accept as a reward?", "options": ["Money", "Nothing at first, then sweets and a note", "A new phone"], "answer": 1 }
+  ],
+  "glossary": {
+    "microbus": ["ميكروباص", "a small bus used as a taxi for many people"],
+    "pharmacy": ["صيدلية", "a shop that sells medicine"],
+    "crowded": ["زحمة", "full of people"],
+    "got off": ["نزل (من المواصلة)", "left a bus or train"],
+    "shiny": ["بيلمع", "bright, reflecting light"],
+    "expensive": ["غالي", "costing a lot of money"],
+    "shouted": ["زعّق، نادى بصوت عالي", "said something very loudly"],
+    "driver": ["سوّاق", "a person who drives a car or bus"],
+    "crowd": ["زحمة، ناس كتير", "a large group of people"],
+    "locked": ["مقفول (بباسورد)", "closed so others cannot open it"],
+    "passengers": ["ركّاب", "people travelling in a vehicle"],
+    "advice": ["نصيحة", "an opinion about what someone should do"],
+    "half joking": ["بنص هزار", "not completely serious"],
+    "shook her head": ["هزّت راسها (لأ)", "moved her head from side to side to say no"],
+    "charged": ["شحن", "filled a battery with power"],
+    "suggested": ["اقترح", "gave an idea"],
+    "police": ["الشرطة، البوليس", "the people whose job is to protect and keep the law"],
+    "forever": ["للأبد", "for all time"],
+    "rang": ["رنّ", "made a ringing sound"],
+    "voice": ["صوت", "the sound of someone speaking"],
+    "nervously": ["بتوتر", "in a worried way"],
+    "relief": ["راحة (بعد قلق)", "a happy feeling when a worry ends"],
+    "belonged to": ["كان بتاع", "was owned by"],
+    "graduation project": ["مشروع التخرج", "the big final project at university"],
+    "anywhere": ["في أي حتة", "in any place"],
+    "present": ["يعرض، يقدّم", "show your work to people formally"],
+    "as if": ["كأن", "in a way that suggests"],
+    "handed": ["سلّم، ادّى بإيده", "gave with the hand"],
+    "reward": ["مكافأة", "something given for doing something good"],
+    "refused": ["رفض", "said no"],
+    "politely": ["بأدب", "with good manners"],
+    "insisted": ["أصرّ", "said firmly that something must happen"],
+    "joked": ["هزّر", "said something funny"],
+    "sweets": ["حلويات", "sugary food"],
+    "note": ["ورقة صغيرة، رسالة قصيرة", "a short written message"],
+    "excellent": ["ممتاز", "extremely good"],
+    "future": ["المستقبل", "the time that will come"],
+    "drawer": ["درج", "a box in a desk that slides in and out"]
+  }
+}

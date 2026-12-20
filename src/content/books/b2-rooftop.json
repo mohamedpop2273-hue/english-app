@@ -1,0 +1,111 @@
+{
+  "id": "b2-rooftop",
+  "title": "The Rooftop Garden",
+  "level": "B2",
+  "emoji": "🌱",
+  "blurb": "A retired engineer decides to grow vegetables on the roof of his building. Not all his neighbours are pleased.",
+  "chapters": [
+    {
+      "title": "Too much free time",
+      "paragraphs": [
+        { "en": "When Hamdy retired after thirty-five years as a civil engineer, his family expected him to relax. Instead, he became restless. He reorganised the kitchen cupboards twice, repaired every door in the flat and began offering unwanted advice to the doorman about the building's water pump." },
+        { "en": "It was his wife, Samia, who finally suggested he find a project. \"Something outside,\" she added firmly. \"Preferably something that doesn't involve me.\"" },
+        { "en": "One evening, while hanging laundry on the roof, Hamdy looked around at the empty concrete, the broken satellite dishes and the piles of old furniture that nobody had claimed for years. Then he looked at the sun setting over Giza and had an idea." }
+      ]
+    },
+    {
+      "title": "Objections",
+      "paragraphs": [
+        { "en": "He approached the project like any engineering job. He measured the roof, calculated how much weight it could safely carry and designed raised beds made from recycled wooden boxes. He watched online videos about soil, compost and watering systems late into the night." },
+        { "en": "Not everyone was enthusiastic. Mr Gamal on the fifth floor was convinced that water would leak into his ceiling. Another neighbour complained that the roof belonged to everyone and that Hamdy had no right to take it over. At the residents' meeting, the discussion became quite heated." },
+        { "en": "Hamdy did not argue. He listened, took notes and returned a week later with a written plan. The beds would sit on a waterproof sheet, he would pay for any damage himself, and every family in the building would get its own small plot. Even Mr Gamal found it difficult to object to free tomatoes." }
+      ]
+    },
+    {
+      "title": "Harvest",
+      "paragraphs": [
+        { "en": "The first season was far from perfect. Insects destroyed most of the cabbages, and the mint spread so aggressively that it threatened to take over the entire roof. But the tomatoes, peppers and herbs thrived, and by early summer there were more than the residents could eat." },
+        { "en": "Something else grew as well, something Hamdy had not planned. Neighbours who had shared a staircase for twenty years without exchanging more than a greeting now met on the roof every evening. Children learned the names of plants. Mr Gamal, of all people, turned out to have a remarkable talent for growing aubergines." },
+        { "en": "Samia, who had initially been sceptical, now spends more time on the roof than her husband does. When friends ask her how retirement is treating Hamdy, she laughs. \"He was looking for a project,\" she says. \"He found a community instead.\"" }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "Why did Samia want Hamdy to find a project?", "options": ["He was bored and restless at home", "They needed money", "The roof was dangerous"], "answer": 0 },
+    { "q": "What was Mr Gamal worried about?", "options": ["The noise", "Water leaking into his ceiling", "The cost"], "answer": 1 },
+    { "q": "How did Hamdy deal with the objections?", "options": ["He ignored them", "He gave up the project", "He came back with a written plan"], "answer": 2 },
+    { "q": "What unexpected result did the garden have?", "options": ["It made Hamdy rich", "It brought the neighbours together", "It damaged the building"], "answer": 1 }
+  ],
+  "glossary": {
+    "rooftop": ["سطح العمارة", "the top surface of a building"],
+    "retired": ["طلع على المعاش", "stopped working because of age"],
+    "civil engineer": ["مهندس مدني", "an engineer who designs roads, bridges and buildings"],
+    "restless": ["مش قادر يقعد ساكت، قلقان", "unable to relax or stay still"],
+    "reorganised": ["رتّب من جديد", "arranged again in a different way"],
+    "repaired": ["صلّح", "fixed something broken"],
+    "unwanted": ["مش مطلوب", "not wanted"],
+    "doorman": ["البوّاب", "a man who looks after the entrance of a building"],
+    "pump": ["موتور (مياه)", "a machine that pushes water"],
+    "firmly": ["بحزم", "in a strong, sure way"],
+    "preferably": ["ويستحسن", "if possible; it would be better"],
+    "involve": ["يتطلّب، يدخّل فيه", "include as a necessary part"],
+    "laundry": ["الغسيل", "clothes that need washing or have been washed"],
+    "concrete": ["خرسانة", "a hard grey building material"],
+    "satellite dishes": ["أطباق الدش", "round metal things on roofs for TV signals"],
+    "piles": ["أكوام", "things put one on top of another"],
+    "furniture": ["عفش، أثاث", "chairs, tables, beds and so on"],
+    "claimed": ["طالب بـ، اعترف إنه بتاعه", "said that something belongs to you"],
+    "setting": ["بتغرب", "going down in the evening (the sun)"],
+    "objections": ["اعتراضات", "reasons for disagreeing"],
+    "approached": ["تعامل مع، بدأ في", "started dealing with something in a certain way"],
+    "engineering": ["هندسة", "the work of designing and building things"],
+    "measured": ["قاس", "found the size of something"],
+    "calculated": ["حسب", "found an amount using numbers"],
+    "weight": ["وزن", "how heavy something is"],
+    "safely": ["بأمان", "without danger"],
+    "raised beds": ["أحواض زراعة مرفوعة", "boxes of soil above the ground for growing plants"],
+    "recycled": ["معاد تدويره", "used again after being used once"],
+    "wooden": ["خشب", "made of wood"],
+    "soil": ["تربة، طين", "the earth that plants grow in"],
+    "compost": ["سماد عضوي", "old plants and food used to make soil better"],
+    "watering": ["ري، سقي", "giving water to plants"],
+    "enthusiastic": ["متحمس", "showing great interest and excitement"],
+    "leak": ["يخرّ، يسرّب", "come out through a hole by mistake"],
+    "no right": ["مالوش حق", "not allowed"],
+    "take over": ["يستولى على، ياخد", "take control of"],
+    "residents": ["السكان", "people who live in a place"],
+    "discussion": ["نقاش", "a conversation about a topic"],
+    "heated": ["سخن، حاد", "full of angry feeling"],
+    "waterproof": ["ضد المية", "not letting water through"],
+    "sheet": ["فرخ، مشمع", "a large flat piece of material"],
+    "damage": ["ضرر، تلف", "harm done to something"],
+    "plot": ["حتة أرض صغيرة", "a small piece of land for growing things"],
+    "object": ["يعترض", "say you do not agree"],
+    "tomatoes": ["طماطم", "red fruit used as a vegetable"],
+    "harvest": ["الحصاد، المحصول", "the time when crops are collected"],
+    "season": ["موسم", "a period of the year"],
+    "far from": ["بعيد عن، خالص مش", "not at all"],
+    "insects": ["حشرات", "small creatures with six legs"],
+    "destroyed": ["دمّر", "damaged completely"],
+    "cabbages": ["كرنب", "a large round green vegetable"],
+    "spread": ["انتشر", "grew over a larger area"],
+    "aggressively": ["بشراسة", "in a forceful, attacking way"],
+    "threatened": ["هدّد", "seemed likely to do something bad"],
+    "peppers": ["فلفل رومي", "red, green or yellow vegetables"],
+    "herbs": ["أعشاب (للأكل)", "plants used to add taste to food"],
+    "thrived": ["نجح ونما كويس", "grew very well"],
+    "summer": ["الصيف", "the hottest season"],
+    "staircase": ["السلّم", "a set of stairs in a building"],
+    "exchanging": ["بيتبادلوا", "giving and receiving"],
+    "greeting": ["تحية، سلام", "words like hello"],
+    "plants": ["نباتات، زرع", "living things that grow in soil"],
+    "of all people": ["من بين كل الناس (وده الغريب)", "surprisingly, this particular person"],
+    "remarkable": ["ملفت، مدهش", "unusual and worth noticing"],
+    "talent": ["موهبة", "a natural ability"],
+    "aubergines": ["بتنجان", "purple vegetables"],
+    "initially": ["في الأول", "at the beginning"],
+    "sceptical": ["متشكك", "doubting that something is true or good"],
+    "retirement": ["المعاش، التقاعد", "the time after you stop working"],
+    "community": ["مجتمع صغير، جماعة", "a group of people who live together and help each other"]
+  }
+}
