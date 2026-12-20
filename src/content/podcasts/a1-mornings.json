@@ -1,0 +1,78 @@
+{
+  "id": "a1-mornings",
+  "title": "My Morning",
+  "level": "A1",
+  "emoji": "☕",
+  "hosts": ["Mona", "Adam"],
+  "blurb": "Mona and Adam talk about their mornings: waking up, breakfast and going to work.",
+  "summary_ar": "منى وآدم بيتكلموا عن الصبح عندهم: بيصحوا إمتى، بيفطروا إيه، وبيروحوا الشغل إزاي.",
+  "segments": [
+    {
+      "title": "Waking up",
+      "lines": [
+        { "who": "Mona", "text": "Hello and welcome to Easy English Talk. I'm Mona." },
+        { "who": "Adam", "text": "And I'm Adam. Hello, everyone!" },
+        { "who": "Mona", "text": "Today we talk about mornings. Adam, what time do you wake up?" },
+        { "who": "Adam", "text": "I wake up at six thirty. It is very early, I know." },
+        { "who": "Mona", "text": "Six thirty! That is early. I wake up at eight." },
+        { "who": "Adam", "text": "Eight? Lucky you! Do you use an alarm?" },
+        { "who": "Mona", "text": "Yes, I use my phone. But I don't like the sound." },
+        { "who": "Adam", "text": "Me too. I have a cat. My cat is my alarm!" },
+        { "who": "Mona", "text": "Your cat? How?" },
+        { "who": "Adam", "text": "She is hungry every morning. She jumps on my bed and says \"meow, meow\"." },
+        { "who": "Mona", "text": "Ha ha! That is a good alarm." }
+      ]
+    },
+    {
+      "title": "Breakfast",
+      "lines": [
+        { "who": "Mona", "text": "So, what do you eat for breakfast, Adam?" },
+        { "who": "Adam", "text": "I usually eat beans and bread. Sometimes eggs." },
+        { "who": "Mona", "text": "A real Egyptian breakfast!" },
+        { "who": "Adam", "text": "Yes. And I drink tea with milk. What about you?" },
+        { "who": "Mona", "text": "I don't eat much in the morning. I drink coffee and eat a banana." },
+        { "who": "Adam", "text": "Only a banana? Are you not hungry at work?" },
+        { "who": "Mona", "text": "Yes, I am! At eleven o'clock I am very hungry. Then I eat a sandwich." },
+        { "who": "Adam", "text": "Listeners, what do you eat for breakfast? Think about it. Say it in English!" }
+      ]
+    },
+    {
+      "title": "Going to work",
+      "lines": [
+        { "who": "Mona", "text": "How do you go to work, Adam?" },
+        { "who": "Adam", "text": "I take the metro. It is fast and cheap." },
+        { "who": "Mona", "text": "Is it crowded?" },
+        { "who": "Adam", "text": "Yes, very crowded in the morning. But I listen to podcasts on the metro." },
+        { "who": "Mona", "text": "Good idea! I walk to work. My office is near my house." },
+        { "who": "Adam", "text": "That is nice. How long is the walk?" },
+        { "who": "Mona", "text": "Fifteen minutes. I like it. I see the street, the shops and the people." },
+        { "who": "Adam", "text": "OK, that's our show for today. Remember: wake up, have breakfast, and learn some English!" },
+        { "who": "Mona", "text": "Thank you for listening. Goodbye!" },
+        { "who": "Adam", "text": "Bye bye!" }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "What time does Adam wake up?", "options": ["At six thirty", "At eight", "At eleven"], "answer": 0 },
+    { "q": "What is Adam's 'alarm'?", "options": ["His phone", "His cat", "His mother"], "answer": 1 },
+    { "q": "What does Mona eat for breakfast?", "options": ["Beans and bread", "Eggs", "A banana"], "answer": 2 },
+    { "q": "How does Mona go to work?", "options": ["She walks", "She takes the metro", "She drives"], "answer": 0 }
+  ],
+  "glossary": {
+    "welcome": ["أهلًا بيكم", "a word to say hello to guests"],
+    "early": ["بدري", "before the usual time"],
+    "lucky you": ["يا بختك", "you are lucky"],
+    "alarm": ["منبّه", "a sound that wakes you up"],
+    "hungry": ["جعان", "wanting food"],
+    "jumps": ["بتنط", "moves up quickly from the floor"],
+    "usually": ["عادةً", "most of the time"],
+    "milk": ["لبن", "white drink from cows"],
+    "banana": ["موزة", "a long yellow fruit"],
+    "listeners": ["المستمعين", "people who listen"],
+    "metro": ["المترو", "a train under the city"],
+    "cheap": ["رخيص", "not expensive"],
+    "crowded": ["زحمة", "full of people"],
+    "podcasts": ["بودكاست", "audio shows you listen to on your phone"],
+    "show": ["برنامج", "a programme on radio, TV or the internet"]
+  }
+}

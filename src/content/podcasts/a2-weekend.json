@@ -1,0 +1,99 @@
+{
+  "id": "a2-weekend",
+  "title": "What Did You Do at the Weekend?",
+  "level": "A2",
+  "emoji": "🌴",
+  "hosts": ["Mona", "Adam"],
+  "blurb": "Mona went to Alexandria and Adam stayed at home. Practise talking about the past.",
+  "summary_ar": "منى سافرت إسكندرية وآدم قعد في البيت. حلقة بتتمرّن فيها إزاي تحكي عن حاجات حصلت.",
+  "segments": [
+    {
+      "title": "A trip to Alexandria",
+      "lines": [
+        { "who": "Adam", "text": "Welcome back to Easy English Talk. I'm Adam, and Mona is here with me as always." },
+        { "who": "Mona", "text": "Hi, everyone! Today we're talking about the weekend. We're using the past simple, so listen for verbs like went, saw and ate." },
+        { "who": "Adam", "text": "So, Mona, what did you do last weekend?" },
+        { "who": "Mona", "text": "I went to Alexandria with my sister. We took the train on Friday morning." },
+        { "who": "Adam", "text": "Nice! How long was the journey?" },
+        { "who": "Mona", "text": "About two and a half hours. The train was comfortable, and I read a book on the way." },
+        { "who": "Adam", "text": "And what did you do when you arrived?" },
+        { "who": "Mona", "text": "First, we walked along the Corniche. The weather was perfect: sunny but not too hot. Then we visited the library, the Bibliotheca Alexandrina." },
+        { "who": "Adam", "text": "I visited it years ago. It's a beautiful building." },
+        { "who": "Mona", "text": "It really is. We stayed there for two hours. My sister loved the old maps." }
+      ]
+    },
+    {
+      "title": "Fish and a problem",
+      "lines": [
+        { "who": "Adam", "text": "Did you eat fish? You can't go to Alexandria and not eat fish!" },
+        { "who": "Mona", "text": "Of course! We went to a small restaurant near the sea. We ate grilled fish, rice and salad. It was delicious." },
+        { "who": "Adam", "text": "Now I'm hungry. Did anything go wrong?" },
+        { "who": "Mona", "text": "Actually, yes. On Saturday evening I lost my phone." },
+        { "who": "Adam", "text": "Oh no! What happened?" },
+        { "who": "Mona", "text": "I left it in a taxi. I didn't notice until we got to the hotel." },
+        { "who": "Adam", "text": "Did you find it?" },
+        { "who": "Mona", "text": "Yes, luckily. My sister called my number, and the driver answered. He was very kind. He came back to the hotel twenty minutes later." },
+        { "who": "Adam", "text": "That's a happy ending. Did you give him something?" },
+        { "who": "Mona", "text": "I wanted to, but he said no. He just smiled and said, \"Welcome to Alexandria.\"" }
+      ]
+    },
+    {
+      "title": "A quiet weekend",
+      "lines": [
+        { "who": "Mona", "text": "OK, your turn, Adam. What did you do?" },
+        { "who": "Adam", "text": "Nothing exciting, I'm afraid. I stayed at home." },
+        { "who": "Mona", "text": "That's fine. Sometimes we need a quiet weekend. What did you do at home?" },
+        { "who": "Adam", "text": "On Friday I cleaned my flat. It was very dirty! Then I cooked lunch for my parents. I made pasta." },
+        { "who": "Mona", "text": "Did they like it?" },
+        { "who": "Adam", "text": "My father liked it. My mother said it needed more salt." },
+        { "who": "Mona", "text": "Ha! Mothers are always honest." },
+        { "who": "Adam", "text": "On Saturday I watched a football match with my friends, and in the evening I started a new series." },
+        { "who": "Mona", "text": "Which series?" },
+        { "who": "Adam", "text": "A detective series. I watched four episodes. I went to bed at two in the morning!" },
+        { "who": "Mona", "text": "So it wasn't so quiet after all." },
+        { "who": "Adam", "text": "Not really. Listeners, now it's your turn. What did you do last weekend? Try to say three sentences in the past." },
+        { "who": "Mona", "text": "See you next time!" }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "How did Mona travel to Alexandria?", "options": ["By car", "By train", "By bus"], "answer": 1 },
+    { "q": "Where did Mona leave her phone?", "options": ["In a taxi", "In the library", "In the restaurant"], "answer": 0 },
+    { "q": "What did Adam's mother say about the pasta?", "options": ["It was perfect", "It needed more salt", "It was too hot"], "answer": 1 },
+    { "q": "Why did Adam go to bed late on Saturday?", "options": ["He was cleaning", "He was cooking", "He watched four episodes of a series"], "answer": 2 }
+  ],
+  "glossary": {
+    "as always": ["زي كل مرة", "like every time"],
+    "past simple": ["الماضي البسيط", "the verb form for finished actions, like went or ate"],
+    "comfortable": ["مريح", "pleasant to sit in"],
+    "on the way": ["في السكة", "during the journey"],
+    "arrived": ["وصل", "got to a place"],
+    "corniche": ["الكورنيش", "the road along the sea"],
+    "weather": ["الجو", "sun, rain, heat and so on"],
+    "sunny": ["مشمس", "with a lot of sun"],
+    "visited": ["زار", "went to see a place"],
+    "maps": ["خرايط", "pictures that show places and roads"],
+    "restaurant": ["مطعم", "a place where you buy and eat meals"],
+    "grilled": ["مشوي", "cooked over fire"],
+    "delicious": ["لذيذ جدًا", "very good to eat"],
+    "go wrong": ["يحصل مشكلة", "have a problem"],
+    "taxi": ["تاكسي", "a car you pay to take you somewhere"],
+    "hotel": ["فندق", "a building where you pay to sleep"],
+    "luckily": ["لحسن الحظ", "fortunately"],
+    "happy ending": ["نهاية سعيدة", "a good end to a story"],
+    "your turn": ["دورك", "now it is you"],
+    "exciting": ["مثير، ممتع", "making you feel happy and interested"],
+    "i'm afraid": ["للأسف", "I'm sorry to say"],
+    "quiet": ["هادي", "with little noise or activity"],
+    "cleaned": ["نضّف", "made clean"],
+    "cooked": ["طبخ", "made food"],
+    "pasta": ["مكرونة", "Italian food made from flour and water"],
+    "salt": ["ملح", "white powder that makes food taste better"],
+    "honest": ["صريح", "saying the truth"],
+    "match": ["ماتش", "a game between two teams"],
+    "series": ["مسلسل", "a TV show with many episodes"],
+    "detective": ["مباحث، محقّق", "a person who finds out who did a crime"],
+    "episodes": ["حلقات", "parts of a series"],
+    "after all": ["في الآخر", "in the end, despite what was said"]
+  }
+}

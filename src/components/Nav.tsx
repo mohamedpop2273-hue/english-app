@@ -25,7 +25,7 @@ export function BottomNav() {
         <ul className="mx-auto flex max-w-md justify-between px-2">
           {ITEMS.map((it) => {
             const active =
-              path === it.href || (it.href !== "/home" && path.startsWith(it.href)) || (it.href === "/library" && path.startsWith("/books"));
+              path === it.href || (it.href !== "/home" && path.startsWith(it.href)) || (it.href === "/library" && (path.startsWith("/books") || path.startsWith("/podcasts")));
             return (
               <li key={it.href} className="flex-1">
                 <Link

@@ -1,0 +1,91 @@
+{
+  "id": "b1-adult-learning",
+  "title": "Is It Too Late to Learn a Language?",
+  "level": "B1",
+  "emoji": "🧠",
+  "hosts": ["Mona", "Adam"],
+  "blurb": "Many adults believe children learn languages better. Mona and Adam look at what is true, and share practical tips.",
+  "summary_ar": "ناس كتير فاكرة إن الأطفال بيتعلموا اللغات أحسن من الكبار. منى وآدم بيشوفوا إيه الصح من ده، وبيدّوا نصايح عملية.",
+  "segments": [
+    {
+      "title": "The big myth",
+      "lines": [
+        { "who": "Mona", "text": "Welcome to Easy English Talk. Today's question is one we hear all the time: is it too late to learn a language as an adult?" },
+        { "who": "Adam", "text": "My uncle asked me this last week. He's fifty-two, and he wants to learn English because his company works with clients abroad. He said, \"My brain is too old for this.\"" },
+        { "who": "Mona", "text": "I think a lot of people feel the same way. There's a popular idea that children are like sponges and adults are slow." },
+        { "who": "Adam", "text": "Is it true, though?" },
+        { "who": "Mona", "text": "Partly. Children who grow up with a language usually get a more natural accent. That's the part that is harder for adults. But in many other ways, adults actually have advantages." },
+        { "who": "Adam", "text": "Such as?" },
+        { "who": "Mona", "text": "Well, adults already know how language works. They understand grammar, they can use a dictionary, and they can plan their learning. Studies show that in the first months, adults often learn faster than children." },
+        { "who": "Adam", "text": "So the problem isn't the brain." },
+        { "who": "Mona", "text": "Usually not. The problem is time, and confidence. Children aren't afraid of making mistakes. Adults are." }
+      ]
+    },
+    {
+      "title": "Fear of mistakes",
+      "lines": [
+        { "who": "Adam", "text": "That's so true. When I started learning French, I understood a lot, but I never wanted to speak. I was afraid people would laugh at me." },
+        { "who": "Mona", "text": "Did anyone laugh?" },
+        { "who": "Adam", "text": "Once, in a café in Paris. I asked for \"a coffee with a horse\" instead of \"a coffee with milk\". The waiter laughed, but in a friendly way. And then he taught me the right word." },
+        { "who": "Mona", "text": "And I bet you never forgot it." },
+        { "who": "Adam", "text": "Never. That's the thing. My worst mistakes became my best lessons." },
+        { "who": "Mona", "text": "Exactly. A mistake shows you exactly what you need to learn next. If you only say things you're sure about, you don't improve." },
+        { "who": "Adam", "text": "So my advice to my uncle is: make lots of mistakes!" },
+        { "who": "Mona", "text": "Make lots of mistakes, and then notice them. That second part is important." }
+      ]
+    },
+    {
+      "title": "Practical tips",
+      "lines": [
+        { "who": "Mona", "text": "Let's give some practical tips for busy adults. Adam, you first." },
+        { "who": "Adam", "text": "Tip number one: little and often. Fifteen minutes every day is much better than two hours once a week. Your brain needs to see things again and again." },
+        { "who": "Mona", "text": "I agree. Tip number two: connect English to your real life. If you work in sales, learn the words for your job first. If you love cooking, watch cooking videos in English." },
+        { "who": "Adam", "text": "Tip three: listen more than you think you need to. Podcasts like this one, for example, on the way to work or while you're cleaning." },
+        { "who": "Mona", "text": "And tip four: speak out loud, even alone. Read a sentence, record yourself, listen back. It feels strange at first, but it really helps your pronunciation." },
+        { "who": "Adam", "text": "Last one from me: don't compare yourself to others. Compare yourself to the person you were three months ago." },
+        { "who": "Mona", "text": "That's a lovely way to end. So, to answer today's question: no, it's not too late. It's never too late." },
+        { "who": "Adam", "text": "I'm sending this episode to my uncle right now. Thanks for listening, everyone." },
+        { "who": "Mona", "text": "Bye for now!" }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "Why does Adam's uncle want to learn English?", "options": ["For travel", "His company works with clients abroad", "To help his children"], "answer": 1 },
+    { "q": "What is usually harder for adults than for children?", "options": ["Grammar", "Using a dictionary", "Getting a natural accent"], "answer": 2 },
+    { "q": "What did Adam learn from his mistake in Paris?", "options": ["That mistakes can become the best lessons", "That waiters are unfriendly", "That French is too difficult"], "answer": 0 },
+    { "q": "What does 'little and often' mean?", "options": ["Study two hours once a week", "Study a short time every day", "Study only on holidays"], "answer": 1 }
+  ],
+  "glossary": {
+    "as an adult": ["وإنت كبير", "when you are grown up"],
+    "abroad": ["برّه البلد", "in another country"],
+    "brain": ["مخ", "the organ in your head that you think with"],
+    "the same way": ["بنفس الطريقة", "in a similar manner"],
+    "popular": ["منتشر، شائع", "liked or believed by many people"],
+    "sponges": ["إسفنج", "soft things that take in water quickly"],
+    "though": ["بس، مع ذلك", "however"],
+    "partly": ["جزئيًا", "not completely"],
+    "accent": ["لكنة", "the way people from a place pronounce words"],
+    "advantages": ["مزايا", "things that help you"],
+    "such as": ["زي إيه؟، مثل", "for example"],
+    "studies": ["دراسات", "pieces of scientific research"],
+    "afraid of": ["خايف من", "feeling fear about"],
+    "laugh at": ["يضحك على", "laugh to make fun of someone"],
+    "horse": ["حصان", "a large animal people ride"],
+    "waiter": ["جرسون", "a person who serves food in a restaurant"],
+    "i bet": ["أكيد، أراهن إن", "I am sure that"],
+    "that's the thing": ["هي دي النقطة", "this is the important point"],
+    "worst": ["أسوأ", "the most bad"],
+    "improve": ["يتحسّن", "get better"],
+    "practical": ["عملي", "useful in real life"],
+    "busy": ["مشغول", "with a lot to do"],
+    "little and often": ["شوية كل يوم", "a short time, many times"],
+    "connect": ["يربط", "join one thing to another"],
+    "sales": ["مبيعات", "the work of selling things"],
+    "cooking": ["الطبخ", "making food"],
+    "out loud": ["بصوت عالي", "so others can hear"],
+    "strange": ["غريب", "unusual"],
+    "pronunciation": ["النطق", "how you say words"],
+    "compare": ["يقارن", "look at how things are similar or different"],
+    "lovely": ["جميل", "very nice"]
+  }
+}

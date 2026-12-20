@@ -1,0 +1,50 @@
+{
+  "id": "a1-neighbour",
+  "title": "The New Neighbour",
+  "level": "A1",
+  "emoji": "🏢",
+  "blurb": "A new man lives next door to Laila. He is very quiet. Who is he?",
+  "chapters": [
+    {
+      "title": "A quiet man",
+      "paragraphs": [
+        { "en": "Laila lives in a big building in Giza. She has a small flat on the third floor. She lives with her two children, Ziad and Farida.", "ar": "ليلى ساكنة في عمارة كبيرة في الجيزة. عندها شقة صغيرة في الدور التالت. ساكنة مع ولادها الاتنين، زياد وفريدة." },
+        { "en": "Last week, a new man came to the flat next door. He is old and tall. He wears a brown hat. He says \"Good morning\" every day, but he does not talk much.", "ar": "الأسبوع اللي فات، راجل جديد جه الشقة اللي جنبهم. هو كبير في السن وطويل. بيلبس برنيطة بني. بيقول «صباح الخير» كل يوم، بس مابيتكلمش كتير." },
+        { "en": "\"Who is he?\" asks Ziad. \"I don't know,\" says Laila. \"Maybe he is shy.\"", "ar": "زياد بيسأل: «مين ده؟». ليلى بتقول: «معرفش. يمكن خجول»." }
+      ]
+    },
+    {
+      "title": "Music at night",
+      "paragraphs": [
+        { "en": "Every night at nine o'clock, the children hear music from the man's flat. It is beautiful music. Someone is playing the violin.", "ar": "كل ليلة الساعة تسعة، العيال بيسمعوا مزيكا من شقة الراجل. مزيكا جميلة. فيه حد بيعزف كمان." },
+        { "en": "Farida loves it. She sits near the wall and listens. \"I want to play the violin too,\" she says. But a violin is expensive, and lessons are expensive too.", "ar": "فريدة بتحبها جدًا. بتقعد جنب الحيطة وتسمع. بتقول: «أنا كمان عايزة أعزف كمان». بس الكمان غالي، والدروس غالية كمان." }
+      ]
+    },
+    {
+      "title": "A kind answer",
+      "paragraphs": [
+        { "en": "One day, Farida sees the man on the stairs. She is nervous, but she says, \"Excuse me. Do you play the violin?\"", "ar": "في يوم، فريدة شافت الراجل على السلّم. كانت متوترة، بس قالت: «لو سمحت. حضرتك بتعزف كمان؟»." },
+        { "en": "The man smiles. \"Yes, I do. I was a music teacher for forty years. Do you like music?\" \"Very much!\" says Farida.", "ar": "الراجل ابتسم. «أيوه. كنت مدرّس مزيكا أربعين سنة. إنتي بتحبي المزيكا؟». فريدة قالت: «جدًا!»." },
+        { "en": "Now, every Friday, Farida goes next door with her mother. Mr Nabil teaches her the violin. He does not want money. \"Your smile is my money,\" he says. He is not shy any more. He is their friend.", "ar": "دلوقتي، كل جمعة، فريدة بتروح الشقة اللي جنبهم مع مامتها. أستاذ نبيل بيعلّمها الكمان. مش عايز فلوس. بيقول: «ابتسامتك هي فلوسي». مابقاش خجول. بقى صاحبهم." }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "Where does Laila live?", "options": ["In Giza", "In Aswan", "In Alexandria"], "answer": 0 },
+    { "q": "What do the children hear every night?", "options": ["A dog", "Violin music", "A television"], "answer": 1 },
+    { "q": "What was Mr Nabil's job?", "options": ["A doctor", "A driver", "A music teacher"], "answer": 2 }
+  ],
+  "glossary": {
+    "neighbour": ["جار", "a person who lives near you"],
+    "next door": ["جنبنا، الشقة اللي جنبنا", "in the next house or flat"],
+    "wears": ["بيلبس", "has clothes on"],
+    "brown": ["بني", "the colour of chocolate"],
+    "hat": ["برنيطة", "a thing you wear on your head"],
+    "shy": ["خجول", "not comfortable talking to new people"],
+    "violin": ["كمان (آلة موسيقية)", "a musical instrument you play with a bow"],
+    "lessons": ["دروس", "times when someone teaches you"],
+    "nervous": ["متوتر", "a little afraid"],
+    "excuse me": ["لو سمحت", "a polite way to start talking to someone"],
+    "any more": ["تاني (مابقاش)", "no longer"]
+  }
+}

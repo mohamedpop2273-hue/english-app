@@ -13,6 +13,18 @@ import b1b from "@/content/books/b1-phone.json";
 import b2b from "@/content/books/b2-rooftop.json";
 import c1b from "@/content/books/c1-nightshift.json";
 import c2b from "@/content/books/c2-inventory.json";
+import a1c from "@/content/books/a1-neighbour.json";
+import a2c from "@/content/books/a2-ferry.json";
+import b1c from "@/content/books/b1-recipe.json";
+import b2c from "@/content/books/b2-restart.json";
+import c1c from "@/content/books/c1-viral.json";
+import c2c from "@/content/books/c2-lecture.json";
+import pa1 from "@/content/podcasts/a1-mornings.json";
+import pa2 from "@/content/podcasts/a2-weekend.json";
+import pb1 from "@/content/podcasts/b1-adult-learning.json";
+import pb2 from "@/content/podcasts/b2-remote-work.json";
+import pc1 from "@/content/podcasts/c1-procrastination.json";
+import pc2 from "@/content/podcasts/c2-language-identity.json";
 
 export interface Paragraph {
   en: string;
@@ -30,7 +42,7 @@ export interface Book {
   glossary: Record<string, [string, string]>;
 }
 
-export const BOOKS: Book[] = [a1, a1b, a2, a2b, b1, b1b, b2, b2b, c1, c1b, c2, c2b] as unknown as Book[];
+export const BOOKS: Book[] = [a1, a1b, a1c, a2, a2b, a2c, b1, b1b, b1c, b2, b2b, b2c, c1, c1b, c1c, c2, c2b, c2c] as unknown as Book[];
 
 export function findBook(id: string) {
   return BOOKS.find((b) => b.id === id) ?? null;
@@ -38,6 +50,49 @@ export function findBook(id: string) {
 
 export function wordCount(b: Book) {
   return b.chapters.reduce((n, c) => n + c.paragraphs.reduce((m, p) => m + p.en.split(/\s+/).length, 0), 0);
+}
+
+// ---------------- Podcasts ----------------
+export interface PodcastLine {
+  who: string;
+  text: string;
+}
+export interface Podcast {
+  id: string;
+  title: string;
+  level: Level;
+  emoji: string;
+  hosts: string[];
+  blurb: string;
+  summary_ar: string;
+  segments: { title: string; lines: PodcastLine[] }[];
+  questions: Book["questions"];
+  glossary: Book["glossary"];
+}
+
+export const PODCASTS: Podcast[] = [pa1, pa2, pb1, pb2, pc1, pc2] as unknown as Podcast[];
+
+export function findPodcast(id: string) {
+  return PODCASTS.find((p) => p.id === id) ?? null;
+}
+
+/** A podcast seen as a book (segments = chapters, lines = paragraphs), so word lookup and saving work the same way. */
+export function podcastAsBook(p: Podcast): Book {
+  return {
+    id: p.id,
+    title: p.title,
+    level: p.level,
+    emoji: p.emoji,
+    blurb: p.blurb,
+    chapters: p.segments.map((s) => ({ title: s.title, paragraphs: s.lines.map((l) => ({ en: l.text })) })),
+    questions: p.questions,
+    glossary: p.glossary,
+  };
+}
+
+/** About how long the episode lasts with the phone's voice at normal speed (~140 words a minute). */
+export function podcastMinutes(p: Podcast) {
+  return Math.max(1, Math.round(wordCount(podcastAsBook(p)) / 140));
 }
 
 const DICT = (dict as { words: Record<string, string>; forms: Record<string, string> }).words;
@@ -120,8 +175,9 @@ export function sentenceAround(text: string, phrase: string) {
 
 /** Any word a learner saved from a book: rebuilt from the books so the review screens can show it. */
 export function bookWord(key: string, lessonId?: string | null) {
-  const first = BOOKS.find((b) => `book-${b.id}` === lessonId);
-  for (const b of first ? [first, ...BOOKS] : BOOKS) {
+  const all = [...BOOKS, ...PODCASTS.map(podcastAsBook)];
+  const first = all.find((b) => `book-${b.id}` === lessonId);
+  for (const b of first ? [first, ...all] : all) {
     const m = lookup(key, b);
     if (!m || m.head !== key) continue;
     const para = b.chapters.flatMap((c) => c.paragraphs).find((p) => p.en.toLowerCase().includes(key));

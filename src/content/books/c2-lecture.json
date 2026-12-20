@@ -1,0 +1,104 @@
+{
+  "id": "c2-lecture",
+  "title": "The Last Lecture",
+  "level": "C2",
+  "emoji": "🎓",
+  "blurb": "A professor known for never giving straight answers prepares her final lecture, and finally gives one.",
+  "chapters": [
+    {
+      "title": "A reputation",
+      "paragraphs": [
+        { "en": "For thirty-four years, Professor Hoda Mansour had taught philosophy at Cairo University with a reputation that was, depending on whom one asked, either legendary or infuriating. She was renowned for answering every question with another question, a habit that delighted her most able students and drove the rest to distraction." },
+        { "en": "Her examinations were notorious. Rather than asking students to summarise what Aristotle had argued, she would ask them whether Aristotle would have owned a smartphone, and why. Generations of undergraduates had emerged from her classes uncertain whether they had learned a great deal or nothing whatsoever; many came to realise, years later, that the uncertainty had been the point." }
+      ]
+    },
+    {
+      "title": "The invitation",
+      "paragraphs": [
+        { "en": "When the faculty invited her to deliver a farewell lecture before her retirement, she accepted with uncharacteristic reluctance. For weeks, she drafted and discarded outlines. Every attempt seemed either too grand, a summation of a lifetime's thought, or too modest, a polite thank-you dressed up as scholarship." },
+        { "en": "The difficulty, she eventually conceded to her husband over breakfast, was that she had spent her entire career teaching people not to trust conclusions, and a final lecture was, by its very nature, a conclusion. \"You've painted yourself into a corner,\" he observed, buttering his toast with exasperating calm. \"Then I shall have to paint my way out,\" she replied." }
+      ]
+    },
+    {
+      "title": "A straight answer",
+      "paragraphs": [
+        { "en": "The hall was full on the day, packed with current students, former students who had become ministers, novelists and schoolteachers, and a scattering of colleagues who had spent decades disagreeing with her. She walked to the lectern without notes, which surprised no one, and stood in silence long enough for the murmuring to subside." },
+        { "en": "\"For thirty-four years,\" she began, \"you have asked me questions, and I have refused to answer them. Today, for the first and last time, I am going to give you a straight answer.\" A ripple of laughter ran through the hall. \"Several of you have asked me, over the years, what the purpose of philosophy actually is. Here is my answer. It is to make you slightly less certain and considerably more curious, and to teach you that those two things are not a loss but a gift.\"" },
+        { "en": "She paused. \"That is all. I recognise it is rather a short lecture.\" Then, after a moment, the faintest smile appeared. \"Of course, you are entirely free to disagree. In fact, I would be profoundly disappointed if none of you did.\" The applause, when it came, lasted considerably longer than the lecture itself." }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "What was Professor Mansour known for?", "options": ["Giving very long lectures", "Answering questions with other questions", "Strict grading"], "answer": 1 },
+    { "q": "Why was writing the final lecture difficult for her?", "options": ["She had forgotten her old notes", "A final lecture is a conclusion, and she taught people to distrust conclusions", "The faculty gave her very little time"], "answer": 1 },
+    { "q": "According to her, what is the purpose of philosophy?", "options": ["To make people less certain and more curious", "To find final answers", "To win arguments"], "answer": 0 },
+    { "q": "What does her last remark suggest?", "options": ["She wants everyone to agree", "She still values disagreement and independent thinking", "She regrets her career"], "answer": 1 }
+  ],
+  "glossary": {
+    "lecture": ["محاضرة", "a formal talk to students"],
+    "reputation": ["سُمعة", "what people think of someone"],
+    "depending on whom one asked": ["على حسب إنت بتسأل مين", "different people would say different things"],
+    "legendary": ["أسطوري", "very famous"],
+    "infuriating": ["مستفزّ جدًا", "making people very angry"],
+    "renowned": ["مشهور", "well known"],
+    "habit": ["عادة", "something you do often"],
+    "most able": ["الأشطر", "the most talented"],
+    "drove the rest to distraction": ["جنّنت الباقيين", "made the others very annoyed"],
+    "examinations": ["امتحانات", "exams"],
+    "notorious": ["سيئ السمعة، مشهور بالصعوبة", "famous for something bad"],
+    "summarise": ["يلخّص", "give the main points"],
+    "aristotle": ["أرسطو", "an ancient Greek philosopher"],
+    "smartphone": ["موبايل سمارت", "a mobile phone that works like a computer"],
+    "generations": ["أجيال", "groups of people born around the same time"],
+    "undergraduates": ["طلبة الجامعة", "university students before their first degree"],
+    "uncertain": ["مش متأكد", "not sure"],
+    "a great deal": ["كتير جدًا", "a lot"],
+    "whatsoever": ["خالص", "at all"],
+    "the point": ["المقصود، الهدف", "the purpose"],
+    "faculty": ["الكلية، هيئة التدريس", "the teachers of a university department"],
+    "deliver": ["يلقي (محاضرة)", "give a talk"],
+    "farewell": ["وداع", "saying goodbye"],
+    "uncharacteristic": ["مش من عادتها", "not typical of her"],
+    "reluctance": ["تردد، عدم رغبة", "not wanting to do something"],
+    "drafted": ["كتبت مسودّة", "wrote a first version"],
+    "outlines": ["مخطّطات", "short plans of main points"],
+    "attempt": ["محاولة", "a try"],
+    "grand": ["فخم، ضخم", "very big and important"],
+    "summation": ["خلاصة", "a summary of everything"],
+    "modest": ["متواضع", "small, not proud"],
+    "dressed up as": ["متنكّر في شكل", "made to look like"],
+    "scholarship": ["بحث علمي، علم", "serious academic study"],
+    "conclusions": ["استنتاجات", "final opinions or decisions"],
+    "conclusion": ["خاتمة، استنتاج", "an ending; a final opinion"],
+    "by its very nature": ["بطبيعته", "because of what it is"],
+    "painted yourself into a corner": ["حطّيتي نفسك في موقف صعب", "put yourself in a situation with no way out"],
+    "observed": ["علّق، لاحظ", "said"],
+    "buttering": ["بيدهن زبدة على", "putting butter on"],
+    "toast": ["عيش محمّص", "bread made brown with heat"],
+    "exasperating": ["مستفزّ", "very annoying"],
+    "shall": ["هـ (رسمي)", "will (formal)"],
+    "paint my way out": ["ألاقي طريقة أخرج بيها", "find a way out"],
+    "hall": ["قاعة", "a big room for events"],
+    "packed": ["مليانة على الآخر", "very full"],
+    "current": ["الحاليين", "of now"],
+    "ministers": ["وزرا", "leaders of government departments"],
+    "novelists": ["روائيين", "people who write novels"],
+    "schoolteachers": ["مدرّسين مدارس", "teachers in schools"],
+    "a scattering of": ["عدد قليل متفرّق من", "a few, here and there"],
+    "lectern": ["منصّة الكلام", "a stand for notes when giving a talk"],
+    "notes": ["ورق ملاحظات", "short written points"],
+    "murmuring": ["همهمة", "low, quiet talking"],
+    "subside": ["تهدى", "become less"],
+    "straight answer": ["إجابة واضحة ومباشرة", "a direct answer"],
+    "ripple of laughter": ["موجة ضحك", "laughter spreading through a crowd"],
+    "purpose": ["الهدف، الغرض", "the reason for something"],
+    "considerably": ["بدرجة كبيرة", "much"],
+    "curious": ["فضولي", "wanting to know"],
+    "a loss": ["خسارة", "something taken away"],
+    "a gift": ["هدية", "something given"],
+    "paused": ["وقفت شوية", "stopped for a moment"],
+    "faintest": ["أخف، أبسط", "very slight"],
+    "profoundly": ["بعمق، جدًا", "very deeply"],
+    "applause": ["تصفيق", "clapping hands to show approval"]
+  }
+}

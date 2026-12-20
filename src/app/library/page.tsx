@@ -27,6 +27,16 @@ function Library() {
           <span className="text-brand" aria-hidden>→</span>
         </Card>
       </Link>
+      <Link href="/podcasts">
+        <Card className="flex items-center gap-3 border-brand bg-brand-soft">
+          <span className="text-3xl" aria-hidden>🎧</span>
+          <span className="min-w-0 flex-1">
+            <span className="block font-bold">Podcasts</span>
+            <span className="block text-sm text-muted">Long conversations on real topics, with a transcript you can tap.</span>
+          </span>
+          <span className="text-brand" aria-hidden>→</span>
+        </Card>
+      </Link>
       <p className="text-sm text-muted">Every reading text and listening dialogue in the course. Read or listen any time, as often as you like.</p>
       <div className="flex gap-2 overflow-x-auto" role="tablist" aria-label="Level">
         {LEVELS.map((l) => (

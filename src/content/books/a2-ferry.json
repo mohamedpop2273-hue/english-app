@@ -1,0 +1,64 @@
+{
+  "id": "a2-ferry",
+  "title": "The Last Boat",
+  "level": "A2",
+  "emoji": "⛵",
+  "blurb": "Two tourists miss the last boat from an island on the Nile. A local family helps them.",
+  "chapters": [
+    {
+      "title": "A perfect day",
+      "paragraphs": [
+        { "en": "Emma and Lucas came from Germany to visit Egypt. After a week in Cairo, they took the train to Aswan. They loved the slow, quiet river and the warm winter sun.", "ar": "إيما ولوكاس جم من ألمانيا يزوروا مصر. بعد أسبوع في القاهرة، ركبوا القطر لأسوان. حبّوا النيل الهادي والشمس الدافية في الشتا." },
+        { "en": "On their third day, they took a small boat to a Nubian village on an island. The houses were blue, yellow and pink. Children played near the water, and old men drank tea in the shade.", "ar": "في تالت يوم، ركبوا مركب صغير لقرية نوبية على جزيرة. البيوت كانت زرقا وصفرا وبمبي. العيال كانوا بيلعبوا جنب المية، والرجالة الكبار بيشربوا شاي في الضل." },
+        { "en": "They walked, took photos and bought a beautiful scarf. They didn't look at the time once.", "ar": "اتمشّوا، وصوّروا، واشتروا كوفية حلوة. ولا مرة بصّوا على الساعة." }
+      ]
+    },
+    {
+      "title": "No more boats",
+      "paragraphs": [
+        { "en": "When they went back to the river, the sun was going down. There was nobody at the small port. A boy told them, \"The last boat left at five o'clock.\" It was six thirty.", "ar": "لما رجعوا للنيل، الشمس كانت بتغرب. مكانش فيه حد في المرسى الصغير. ولد قالهم: «آخر مركب مشي الساعة خمسة». الساعة كانت ستة ونص." },
+        { "en": "Lucas was worried. Their hotel was on the other side of the river, and Emma's phone battery was dead. \"What can we do?\" Emma asked.", "ar": "لوكاس كان قلقان. الفندق بتاعهم كان على الناحية التانية من النيل، وبطارية موبايل إيما خلصت. إيما سألت: «نعمل إيه؟»." }
+      ]
+    },
+    {
+      "title": "A Nubian dinner",
+      "paragraphs": [
+        { "en": "The boy ran to his house and came back with his father, Mr Idris. He smiled and said in simple English, \"Don't worry. Tomorrow morning, I take you. Tonight, you are our guests.\"", "ar": "الولد جري على بيته ورجع مع باباه، عم إدريس. ابتسم وقال بإنجليزي بسيط: «ماتقلقوش. بكرة الصبح، أنا أوديكم. الليلة، إنتو ضيوفنا»." },
+        { "en": "That evening, they had dinner with the whole family on the roof: bread, fish, vegetables and sweet tea. Mr Idris played the drum, and his daughters sang Nubian songs. Emma and Lucas tried to sing too, and everyone laughed.", "ar": "بالليل، اتعشّوا مع العيلة كلها على السطح: عيش، وسمك، وخضار، وشاي بسكر. عم إدريس طبّل، وبناته غنّوا أغاني نوبية. إيما ولوكاس حاولوا يغنّوا هما كمان، والكل ضحك." },
+        { "en": "The next morning, Mr Idris took them across the river in his boat. \"How much do we pay?\" Lucas asked. Mr Idris shook his head. \"Nothing. Just come back one day.\" Two years later, they did.", "ar": "تاني يوم الصبح، عم إدريس عدّاهم النيل بمركبه. لوكاس سأل: «ندفع كام؟». عم إدريس هزّ راسه. «ولا حاجة. بس ارجعوا في يوم». وبعد سنتين، رجعوا فعلًا." }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "Where did Emma and Lucas come from?", "options": ["Germany", "Italy", "England"], "answer": 0 },
+    { "q": "Why couldn't they go back to their hotel?", "options": ["It was raining", "They missed the last boat", "They lost their money"], "answer": 1 },
+    { "q": "What did Mr Idris ask for?", "options": ["Money", "A photo", "That they come back one day"], "answer": 2 }
+  ],
+  "glossary": {
+    "tourists": ["سيّاح", "people who travel to visit places"],
+    "boat": ["مركب", "a small ship"],
+    "island": ["جزيرة", "land with water all around it"],
+    "germany": ["ألمانيا", "a country in Europe"],
+    "river": ["نهر (النيل)", "a long line of water that flows"],
+    "warm": ["دافي", "a little hot"],
+    "winter": ["الشتا", "the cold season"],
+    "nubian": ["نوبي", "from Nubia, south of Egypt"],
+    "blue": ["أزرق", "the colour of the sky"],
+    "yellow": ["أصفر", "the colour of a banana"],
+    "pink": ["بمبي", "light red"],
+    "shade": ["ضل", "a dark, cool place out of the sun"],
+    "bought": ["اشترى", "paid money for"],
+    "going down": ["بتنزل، بتغرب", "setting"],
+    "port": ["مرسى، ميناء", "a place where boats stop"],
+    "side": ["ناحية", "one part of something"],
+    "dead": ["فاضية، خلصت (بطارية)", "with no power"],
+    "guests": ["ضيوف", "people you invite to your home"],
+    "vegetables": ["خضار", "plants you eat, like carrots"],
+    "sweet": ["مسكّر، حلو", "with sugar"],
+    "drum": ["طبلة", "a musical instrument you hit"],
+    "daughters": ["بنات (عياله)", "female children"],
+    "sang": ["غنّوا", "made music with the voice"],
+    "across": ["للناحية التانية", "from one side to the other"],
+    "shook his head": ["هزّ راسه", "moved his head from side to side"]
+  }
+}

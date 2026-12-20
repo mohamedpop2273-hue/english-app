@@ -1,0 +1,106 @@
+{
+  "id": "c1-viral",
+  "title": "The Video Everyone Shared",
+  "level": "C1",
+  "emoji": "📲",
+  "blurb": "A shocking video spreads across the country in a few hours. A young fact-checker has one night to find out whether it's real.",
+  "chapters": [
+    {
+      "title": "Eight million views",
+      "paragraphs": [
+        { "en": "By the time Salma reached the office, the video had been viewed more than eight million times. It appeared to show a well-known doctor at a private hospital refusing to treat an elderly patient who couldn't pay. The clip was blurry and only forty seconds long, but that hardly mattered. It confirmed what many people already suspected, and that made it irresistible." },
+        { "en": "Salma worked as a fact-checker for a small independent news website. Her editor, Karim, was already pacing between the desks. \"Every channel is running it,\" he said. \"We either publish something tonight or we look irrelevant. But I'm not publishing a word until we know it's genuine.\"" },
+        { "en": "Salma understood the pressure. In the race to be first, accuracy was often the first casualty, and a single false story could undo years of careful work. She made a coffee, opened the clip frame by frame and began, as she always did, by assuming nothing." }
+      ]
+    },
+    {
+      "title": "Small details",
+      "paragraphs": [
+        { "en": "The first clue was the light. Through a window behind the doctor, Salma could see a palm tree casting a long shadow, which suggested late afternoon. Yet according to the account that had originally posted the video, it had been filmed \"this morning\"." },
+        { "en": "The second clue was the sound. When she isolated the audio, she noticed that the doctor's lips and words drifted slightly out of sync at one point, as if two recordings had been stitched together. It wasn't proof of anything, but it was enough to make her uneasy." },
+        { "en": "The decisive clue came from a reverse image search. A single frame matched a photograph published three years earlier, during a strike at a completely different hospital in another city. The doctor in the old photograph was the same man; the patient was not. Someone, it seemed, had combined an old scene with new audio and a misleading caption." }
+      ]
+    },
+    {
+      "title": "Too late, or just in time",
+      "paragraphs": [
+        { "en": "By two in the morning, Salma had contacted the hospital, a colleague of the doctor and two journalists who had covered the original strike. The picture that emerged was clear: the video was a manipulated combination of genuine material, edited to tell a story that had never happened." },
+        { "en": "Their article went online at six. It was shared a few thousand times, a tiny fraction of the original video's reach. Many people never saw it; some saw it and dismissed it as a cover-up. Salma found that harder to accept than the long night itself." },
+        { "en": "Karim, however, was quietly pleased. \"We'll never be as fast as a lie,\" he told her. \"That isn't our job. Our job is to be the place people come back to when they want to know what's true.\" A week later, the doctor publicly thanked the website for clearing his name. It was a small victory, but in Salma's line of work, small victories were the only kind there were." }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "What did the video appear to show?", "options": ["A doctor refusing to treat a poor patient", "A hospital fire", "A strike at a hospital"], "answer": 0 },
+    { "q": "Why did the light in the video make Salma suspicious?", "options": ["It was too dark to see", "The shadows suggested afternoon, not morning", "The window was broken"], "answer": 1 },
+    { "q": "What did the reverse image search reveal?", "options": ["The video was completely real", "A frame came from a photo taken three years earlier", "The doctor was an actor"], "answer": 1 },
+    { "q": "What does Karim believe their job is?", "options": ["To publish first", "To get the most views", "To be a trusted source of truth"], "answer": 2 }
+  ],
+  "glossary": {
+    "viral": ["منتشر جدًا (على النت)", "shared very widely online"],
+    "views": ["مشاهدات", "the number of times something is watched"],
+    "viewed": ["اتشاف، اتفرّج عليه", "watched"],
+    "appeared to": ["كان باين إنه", "seemed to"],
+    "private hospital": ["مستشفى خاص", "a hospital you pay to use"],
+    "treat": ["يعالج", "give medical care"],
+    "elderly": ["كبير في السن", "old"],
+    "clip": ["مقطع فيديو", "a short part of a video"],
+    "blurry": ["مش واضح، مهزوز", "not clear"],
+    "hardly mattered": ["ماكانش فارق تقريبًا", "was almost not important"],
+    "irresistible": ["مايتقاومش", "too attractive to refuse"],
+    "fact-checker": ["مدقّق حقائق", "a person who checks if information is true"],
+    "independent": ["مستقل", "not controlled by others"],
+    "editor": ["رئيس التحرير، المحرر", "the person in charge of what a publication prints"],
+    "pacing": ["بيروح ويجي (من التوتر)", "walking up and down nervously"],
+    "channel": ["قناة", "a TV station"],
+    "running it": ["بيعرضه", "showing or publishing it"],
+    "publish": ["ينشر", "make public"],
+    "irrelevant": ["ملوش لازمة، برّه الصورة", "not important or connected"],
+    "pressure": ["ضغط", "a feeling that you must do something"],
+    "race": ["سباق", "a competition to be fastest"],
+    "accuracy": ["الدقة", "being correct"],
+    "casualty": ["ضحية", "a victim; something lost"],
+    "undo": ["يبوّظ، يمحي", "destroy the effect of"],
+    "frame by frame": ["لقطة بلقطة", "one picture at a time"],
+    "assuming nothing": ["من غير ما تفترض أي حاجة", "not believing anything without checking"],
+    "clue": ["دليل، خيط", "a sign that helps find the truth"],
+    "palm tree": ["نخلة", "a tall tree with big leaves at the top"],
+    "casting": ["بتعمل (ضل)", "making a shadow"],
+    "shadow": ["ضل", "a dark shape made by blocking light"],
+    "account": ["حساب (على السوشيال ميديا)", "a profile on social media"],
+    "originally": ["في الأصل", "at first"],
+    "posted": ["نزّل، نشر", "put online"],
+    "filmed": ["اتصوّر (فيديو)", "recorded with a camera"],
+    "isolated": ["فصلت، عزلت", "separated from the rest"],
+    "audio": ["الصوت", "the sound part"],
+    "lips": ["شفايف", "the edges of the mouth"],
+    "drifted": ["انحرفوا شوية", "moved slowly away"],
+    "out of sync": ["مش متزامنين", "not happening at the same time"],
+    "stitched together": ["متلزّقين في بعض", "joined together"],
+    "proof": ["إثبات", "evidence that something is true"],
+    "uneasy": ["مش مرتاحة", "worried"],
+    "decisive": ["حاسم", "settling the question"],
+    "reverse image search": ["البحث العكسي بالصور", "searching the internet using a picture"],
+    "matched": ["طابق", "was the same as"],
+    "strike": ["إضراب", "when workers stop working to protest"],
+    "combined": ["دمج", "joined together"],
+    "scene": ["مشهد", "a view or event"],
+    "misleading": ["مضلّل", "giving a wrong idea"],
+    "caption": ["تعليق (مكتوب على الصورة)", "words that explain a picture"],
+    "contacted": ["تواصلت مع", "got in touch with"],
+    "covered": ["غطّوا (صحفيًا)", "reported on"],
+    "emerged": ["ظهرت", "became clear"],
+    "manipulated": ["متلاعب بيه", "changed dishonestly"],
+    "material": ["مادة (صور وفيديو)", "information or recordings"],
+    "edited": ["متعدّل، متمنتج", "changed and cut"],
+    "fraction": ["جزء صغير", "a small part"],
+    "reach": ["الانتشار", "how many people something gets to"],
+    "dismissed": ["رفضوه، استخفّوا بيه", "decided it wasn't true or important"],
+    "cover-up": ["تستّر، تغطية", "an attempt to hide the truth"],
+    "quietly pleased": ["مبسوط من جوّاه", "happy without showing it much"],
+    "publicly": ["قدّام الناس", "in front of everyone"],
+    "clearing his name": ["برّأ اسمه", "showing he did nothing wrong"],
+    "victory": ["انتصار", "a win"],
+    "line of work": ["مجال الشغل", "type of job"]
+  }
+}

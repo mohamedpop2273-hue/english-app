@@ -1,0 +1,93 @@
+{
+  "id": "b2-restart",
+  "title": "Starting Over at Forty",
+  "level": "B2",
+  "emoji": "💻",
+  "blurb": "After twenty years in a bank, Hany decides to become a programmer. Everyone thinks he's making a mistake.",
+  "chapters": [
+    {
+      "title": "The decision",
+      "paragraphs": [
+        { "en": "On paper, Hany had nothing to complain about. He was forty, had a secure position as a branch manager at a large bank, and earned enough to send both his children to good schools. Yet every morning, as he knotted his tie in the mirror, he felt as if he were dressing for someone else's life." },
+        { "en": "The idea had started almost by accident. During the long evenings of lockdown, his teenage daughter had been learning to code, and he had sat beside her out of curiosity. Within a month he was staying up later than she was, solving puzzles on his laptop and feeling something he hadn't felt in years: genuine excitement." },
+        { "en": "When he finally announced that he intended to resign and retrain as a software developer, the reaction was almost unanimous. His colleagues assumed he was having a crisis. His brother called it \"financial suicide\". Only his wife, after a long silence, asked the question he had been dreading: \"Have you thought about what happens if it doesn't work?\"" }
+      ]
+    },
+    {
+      "title": "The hard part",
+      "paragraphs": [
+        { "en": "He had thought about it constantly. Together, they worked out a plan. They would live on their savings for one year while he completed an intensive course. If, after eighteen months, he hadn't found a job, he would return to banking, humbled but not ruined." },
+        { "en": "The course was far harder than he had imagined. Most of his classmates were in their early twenties, and they seemed to absorb new concepts effortlessly while he struggled to keep up. More than once, he stared at an error message at two in the morning and wondered whether his brother had been right." },
+        { "en": "What kept him going was something he hadn't expected: his experience. When the class worked on group projects, Hany was the one who could explain the problem to a client, organise the tasks and calm everyone down when deadlines approached. His younger classmates wrote faster code, but they kept asking him for advice." }
+      ]
+    },
+    {
+      "title": "Fourteen months later",
+      "paragraphs": [
+        { "en": "Fourteen months after leaving the bank, Hany accepted a job at a company that builds software for banks. The interviewer told him frankly that there were technically stronger candidates. \"But none of them,\" she said, \"understands how a bank branch actually works. You do.\"" },
+        { "en": "His salary is lower than it was, at least for now, and he still feels slow compared with colleagues half his age. But he no longer feels that he is dressing for someone else's life. On his first day, he noticed that he had forgotten to wear a tie, and he laughed out loud on the metro." },
+        { "en": "When people ask whether he regrets it, he tells them the truth: the change was frightening, expensive and exhausting, and he would do it again tomorrow. \"I didn't throw away twenty years,\" he says. \"I brought them with me.\"" }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "How did Hany become interested in programming?", "options": ["At the bank", "By watching his daughter learn to code", "From a friend"], "answer": 1 },
+    { "q": "What was the couple's safety plan?", "options": ["He would return to banking if he had no job after 18 months", "His wife would get a second job", "They would sell their flat"], "answer": 0 },
+    { "q": "What helped Hany most during the course?", "options": ["Typing faster", "His experience with people and organisation", "Studying alone"], "answer": 1 },
+    { "q": "Why did the company hire him?", "options": ["He was the strongest programmer", "He understood how banks work", "He accepted a low salary"], "answer": 1 }
+  ],
+  "glossary": {
+    "starting over": ["البداية من جديد", "beginning again"],
+    "programmer": ["مبرمج", "a person who writes computer programs"],
+    "on paper": ["على الورق", "officially, in theory"],
+    "secure": ["مضمون، آمن", "safe, not likely to be lost"],
+    "branch manager": ["مدير فرع", "the manager of one office of a bank"],
+    "earned": ["كان بيكسب", "got money for work"],
+    "knotted his tie": ["ربط الكرافتة", "tied his necktie"],
+    "by accident": ["بالصدفة", "without planning"],
+    "lockdown": ["الإغلاق (أيام كورونا)", "a time when people had to stay at home"],
+    "teenage": ["مراهقة", "between 13 and 19 years old"],
+    "code": ["يبرمج", "write computer programs"],
+    "curiosity": ["فضول", "wanting to know about something"],
+    "staying up": ["بيسهر", "not going to bed"],
+    "solving": ["بيحل", "finding the answer to"],
+    "puzzles": ["ألغاز، مسائل", "problems to solve"],
+    "excitement": ["حماس", "a strong happy feeling"],
+    "announced": ["أعلن", "told people officially"],
+    "intended": ["كان ناوي", "planned"],
+    "resign": ["يستقيل", "leave your job"],
+    "retrain": ["يتعلّم مهنة جديدة", "learn new job skills"],
+    "software developer": ["مطوّر برمجيات", "a person who makes software"],
+    "reaction": ["رد فعل", "what people do or say in response"],
+    "unanimous": ["بالإجماع", "agreed by everyone"],
+    "crisis": ["أزمة", "a very difficult time"],
+    "financial": ["مالي", "about money"],
+    "suicide": ["انتحار", "killing yourself (here: destroying yourself)"],
+    "dreading": ["خايف من", "very worried about"],
+    "constantly": ["على طول، باستمرار", "all the time"],
+    "worked out": ["رتّبوا، حطّوا", "planned"],
+    "savings": ["فلوس متحوّشة", "money you have kept"],
+    "completed": ["خلّص", "finished"],
+    "intensive": ["مكثّف", "with a lot of work in a short time"],
+    "humbled": ["متواضع (بعد تجربة)", "feeling less proud"],
+    "classmates": ["زمايل الكورس", "people in the same class"],
+    "absorb": ["يستوعب", "take in and understand"],
+    "concepts": ["مفاهيم", "ideas"],
+    "effortlessly": ["من غير مجهود", "very easily"],
+    "struggled": ["عانى", "found it very difficult"],
+    "keep up": ["يلحق بيهم", "stay at the same level"],
+    "error message": ["رسالة خطأ", "a message that says something is wrong"],
+    "kept him going": ["خلّاه يكمّل", "helped him continue"],
+    "approached": ["قربت", "came closer"],
+    "frankly": ["بصراحة", "honestly"],
+    "candidates": ["مرشّحين", "people trying to get a job"],
+    "salary": ["مرتّب", "money paid for a job each month"],
+    "compared with": ["مقارنة بـ", "when you look at both"],
+    "half his age": ["نص سنه", "with half as many years"],
+    "out loud": ["بصوت عالي", "so others can hear"],
+    "regrets": ["ندمان على", "feels sorry about"],
+    "frightening": ["مخيف", "making you afraid"],
+    "exhausting": ["مرهق جدًا", "very tiring"],
+    "throw away": ["يرمي، يضيّع", "get rid of"]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "b1-recipe",
+  "title": "Grandma's Koshari",
+  "level": "B1",
+  "emoji": "🍲",
+  "blurb": "Youssef enters a cooking competition with his grandmother's famous recipe. There's just one problem: she never wrote it down.",
+  "chapters": [
+    {
+      "title": "The competition",
+      "paragraphs": [
+        { "en": "Youssef was twenty-three and worked as a junior accountant, but his real passion was cooking. So when he saw an advert for a television cooking competition called \"Egypt's Home Chef\", he applied immediately, without telling anyone." },
+        { "en": "To his surprise, he was accepted. In the first round, every contestant had to cook a traditional dish from their own family. Youssef knew at once what he would make: his grandmother's koshari, the best in the whole of Tanta, according to everyone who had ever tasted it." },
+        { "en": "There was just one problem. His grandmother, Nana Zeinab, had never written the recipe down. She cooked from memory, and when people asked for her secret, she only laughed and said, \"Love, and patience.\"" }
+      ]
+    },
+    {
+      "title": "Learning by watching",
+      "paragraphs": [
+        { "en": "Youssef took the train to Tanta that weekend. When he explained the situation, Nana Zeinab was delighted, but she still refused to give him exact amounts. \"I don't measure,\" she said. \"Watch me, and use your eyes.\"" },
+        { "en": "So he watched. He took notes on his phone while she fried the onions slowly, much more slowly than he expected, until they were dark brown and crispy. He noticed that she added a little vinegar and garlic to the tomato sauce at the very end, and that she cooked the lentils and rice together in the oil from the onions." },
+        { "en": "\"That's the secret,\" he said excitedly. \"The onion oil!\" His grandmother shrugged. \"That's one secret,\" she said. \"The other one you'll understand later.\"" }
+      ]
+    },
+    {
+      "title": "In front of the cameras",
+      "paragraphs": [
+        { "en": "On the day of the competition, Youssef was so nervous that his hands were shaking. Everything went wrong at first: the gas was too strong, and his first onions burned. He wanted to rush, but then he remembered his grandmother's words: patience. He took a deep breath and started again, slowly." },
+        { "en": "When the judges tasted his koshari, the room went quiet. Then the head judge smiled. \"This tastes like someone's home,\" she said. Youssef didn't win the whole competition. He finished fourth. But that evening, when he phoned Nana Zeinab, he finally understood the second secret." },
+        { "en": "\"It wasn't the onions, was it?\" he said. \"It was taking my time, and cooking for people I love.\" On the other end of the line, his grandmother laughed. \"Now,\" she said, \"you can cook.\"" }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "What was Youssef's job?", "options": ["A chef", "A junior accountant", "A teacher"], "answer": 1 },
+    { "q": "Why was the recipe a problem?", "options": ["It was too expensive", "His grandmother had never written it down", "It was a secret family recipe from Cairo"], "answer": 1 },
+    { "q": "What went wrong at the start of the competition?", "options": ["He forgot the rice", "His onions burned", "He arrived late"], "answer": 1 },
+    { "q": "What was the 'second secret'?", "options": ["Vinegar in the sauce", "Patience and cooking with love", "Special rice from Tanta"], "answer": 1 }
+  ],
+  "glossary": {
+    "grandma's": ["بتاع تيتة", "belonging to grandmother"],
+    "koshari": ["كشري", "an Egyptian dish of rice, lentils, pasta and tomato sauce"],
+    "competition": ["مسابقة", "an event where people try to win"],
+    "recipe": ["وصفة (أكل)", "instructions for cooking a dish"],
+    "written the recipe down": ["كتبت الوصفة", "put the recipe on paper"],
+    "accountant": ["محاسب", "a person who works with money and numbers"],
+    "passion": ["شغف", "a very strong love for something"],
+    "advert": ["إعلان", "information that tells people about something"],
+    "chef": ["شيف، طبّاخ", "a professional cook"],
+    "applied": ["قدّم (طلب)", "asked formally to take part"],
+    "immediately": ["على طول، فورًا", "at once"],
+    "accepted": ["اتقبل", "said yes to"],
+    "round": ["مرحلة، جولة", "one part of a competition"],
+    "contestant": ["متسابق", "a person in a competition"],
+    "traditional": ["تقليدي، شعبي", "from old customs"],
+    "dish": ["أكلة، طبق", "a kind of food"],
+    "at once": ["على طول", "immediately"],
+    "according to": ["على حسب كلام", "as said by"],
+    "tasted": ["داق", "tried a little food"],
+    "from memory": ["من دماغها، من الذاكرة", "without reading"],
+    "patience": ["صبر", "being able to wait calmly"],
+    "delighted": ["فرحانة جدًا", "very happy"],
+    "amounts": ["كميات، مقادير", "how much of something"],
+    "measure": ["تقيس", "find the size or amount"],
+    "fried": ["حمّرت، قلت", "cooked in hot oil"],
+    "onions": ["بصل", "a vegetable with a strong taste"],
+    "crispy": ["مقرمش", "hard and dry in a nice way"],
+    "vinegar": ["خل", "a sour liquid used in cooking"],
+    "garlic": ["توم", "a small white vegetable with a strong taste"],
+    "sauce": ["صلصة", "a liquid you put on food"],
+    "at the very end": ["في الآخر خالص", "at the last moment"],
+    "lentils": ["عدس", "small round seeds used in cooking"],
+    "oil": ["زيت", "a liquid used for cooking"],
+    "excitedly": ["بحماس", "in an excited way"],
+    "shrugged": ["هزّت كتافها", "moved her shoulders up to show she didn't care"],
+    "cameras": ["كاميرات", "machines that take photos or videos"],
+    "shaking": ["بتترعش", "moving quickly from side to side"],
+    "went wrong": ["باظت، حصلت مشاكل", "had problems"],
+    "gas": ["البوتاجاز (النار)", "the fire on a cooker"],
+    "burned": ["اتحرق", "was damaged by fire"],
+    "deep breath": ["نَفَس عميق", "a long, slow breath"],
+    "judges": ["لجنة التحكيم", "people who decide who wins"],
+    "head judge": ["رئيسة لجنة التحكيم", "the most important judge"],
+    "fourth": ["الرابع", "number four in order"],
+    "phoned": ["كلّم في التليفون", "called by phone"],
+    "taking my time": ["إني آخد وقتي", "not hurrying"],
+    "on the other end of the line": ["على الناحية التانية من الخط", "the other person on the phone"]
+  }
+}

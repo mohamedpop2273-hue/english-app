@@ -1,0 +1,110 @@
+{
+  "id": "b2-remote-work",
+  "title": "Working from Home: Freedom or Trap?",
+  "level": "B2",
+  "emoji": "🏠",
+  "hosts": ["Mona", "Adam"],
+  "blurb": "Remote work changed how millions of people live. Mona loves it; Adam isn't so sure. A friendly debate.",
+  "summary_ar": "الشغل من البيت غيّر حياة ملايين الناس. منى بتحبه، وآدم مش متأكد. نقاش ودّي بين رأيين.",
+  "segments": [
+    {
+      "title": "Two points of view",
+      "lines": [
+        { "who": "Adam", "text": "Welcome to Easy English Talk. Today we're doing something a bit different: a friendly debate. The topic is working from home." },
+        { "who": "Mona", "text": "And I should say right away that I'm a huge fan. I've worked from home three days a week for two years, and I'd find it very hard to go back." },
+        { "who": "Adam", "text": "Whereas I tried it for six months and couldn't wait to get back to the office. So we'll see who convinces whom." },
+        { "who": "Mona", "text": "Let's start with the obvious advantage: no commute. Before, I spent nearly two hours a day in traffic. That's ten hours a week, which is more than a full working day." },
+        { "who": "Adam", "text": "I can't argue with that. Cairo traffic is nobody's idea of fun." },
+        { "who": "Mona", "text": "And it isn't just the time. I arrive at my desk, which is my kitchen table, calm instead of stressed. I actually get more done." },
+        { "who": "Adam", "text": "Do you, though? Or do you just feel as if you get more done?" },
+        { "who": "Mona", "text": "Ooh, that's a fair question. I think it depends on the task. For writing reports or anything that needs concentration, home is far better for me. For brainstorming with colleagues, the office wins." }
+      ]
+    },
+    {
+      "title": "The hidden costs",
+      "lines": [
+        { "who": "Adam", "text": "My problem was the opposite of yours. At home, the line between work and life completely disappeared. I'd answer emails at eleven at night, eat lunch in front of my laptop, and some days I didn't leave the flat at all." },
+        { "who": "Mona", "text": "That's a real risk. People talk about the freedom of remote work, but if you don't set boundaries, the job follows you everywhere." },
+        { "who": "Adam", "text": "And honestly, I was lonely. I missed the small things: chatting over coffee, a colleague noticing that I looked tired. You can't get that from a video call." },
+        { "who": "Mona", "text": "I hear that from a lot of people, especially younger employees. When you're new, you learn so much just by listening to how experienced colleagues handle problems." },
+        { "who": "Adam", "text": "Exactly. In my first job, I learned more from overhearing my manager on the phone than from any training course." },
+        { "who": "Mona", "text": "So perhaps working from home suits some stages of a career better than others." },
+        { "who": "Adam", "text": "That's a good way of putting it. It's easier to work remotely once you already know the job and the people." }
+      ]
+    },
+    {
+      "title": "Finding a balance",
+      "lines": [
+        { "who": "Mona", "text": "Let's try to find some common ground. What would make remote work better for someone like you, Adam?" },
+        { "who": "Adam", "text": "Clear rules, I think. A fixed finishing time, a separate place to work, even if it's just a corner of a room, and a proper lunch break away from the screen." },
+        { "who": "Mona", "text": "I'd add getting dressed as if you were going out. It sounds silly, but it tells your brain that the working day has started." },
+        { "who": "Adam", "text": "And for companies, I'd say: bring people together regularly. Not every day, but often enough that colleagues actually know each other." },
+        { "who": "Mona", "text": "Which is basically what most companies have ended up doing: a mix of home and office. Hybrid work." },
+        { "who": "Adam", "text": "So after all that, we've agreed on the boring answer." },
+        { "who": "Mona", "text": "The boring answer is often the right one! Listeners, what do you think? Would you rather work from home, from an office, or a mix? Try to give two reasons in English." },
+        { "who": "Adam", "text": "Thanks for listening, and see you next week." }
+      ]
+    }
+  ],
+  "questions": [
+    { "q": "What is Mona's main reason for liking remote work?", "options": ["She earns more money", "She avoids a long commute", "She can travel"], "answer": 1 },
+    { "q": "According to Mona, which tasks are better done in the office?", "options": ["Writing reports", "Brainstorming with colleagues", "Answering emails"], "answer": 1 },
+    { "q": "Why did Adam dislike working from home?", "options": ["His internet was slow", "Work and life mixed together and he felt lonely", "His manager didn't trust him"], "answer": 1 },
+    { "q": "What did they finally agree on?", "options": ["Everyone should work from home", "Offices are better", "A mix of home and office"], "answer": 2 }
+  ],
+  "glossary": {
+    "freedom": ["حرية", "being able to do what you want"],
+    "trap": ["فخ", "something that catches you"],
+    "debate": ["مناظرة، نقاش", "a discussion between people with different opinions"],
+    "right away": ["على طول، من الأول", "immediately"],
+    "huge fan": ["بحبه جدًا", "someone who likes something very much"],
+    "whereas": ["في حين إن", "while on the other hand"],
+    "couldn't wait": ["كان مستعجل جدًا", "wanted something very much"],
+    "convinces": ["يقنع", "makes someone believe"],
+    "obvious": ["واضح", "easy to see"],
+    "commute": ["مشوار الشغل اليومي", "the journey to and from work"],
+    "traffic": ["زحمة مرور", "cars on the road"],
+    "argue with": ["يعترض على", "disagree with"],
+    "nobody's idea of fun": ["محدش بيستمتع بيه", "something no one enjoys"],
+    "stressed": ["متوتر، مضغوط", "worried and tense"],
+    "get more done": ["أنجز أكتر", "finish more work"],
+    "fair question": ["سؤال في محله", "a reasonable question"],
+    "depends on": ["يعتمد على", "changes according to"],
+    "reports": ["تقارير", "written documents about a subject"],
+    "concentration": ["تركيز", "giving all your attention"],
+    "brainstorming": ["عصف ذهني", "sharing many ideas quickly in a group"],
+    "colleagues": ["زمايل الشغل", "people you work with"],
+    "hidden costs": ["تكاليف مش باينة", "disadvantages you don't see at first"],
+    "opposite": ["عكس", "completely different"],
+    "laptop": ["لابتوب", "a small computer you can carry"],
+    "risk": ["خطر", "the chance of something bad"],
+    "remote work": ["الشغل عن بُعد", "working away from the office"],
+    "boundaries": ["حدود", "limits you set"],
+    "lonely": ["وحيد", "sad because you are alone"],
+    "chatting": ["دردشة", "talking in a friendly way"],
+    "video call": ["مكالمة فيديو", "a call where you see each other"],
+    "employees": ["موظفين", "people who work for a company"],
+    "experienced": ["عنده خبرة", "having done something for a long time"],
+    "handle": ["يتعامل مع", "deal with"],
+    "overhearing": ["بيسمع بالصدفة", "hearing something not said to you"],
+    "training course": ["كورس تدريبي", "classes to learn job skills"],
+    "suits": ["يناسب", "is right for"],
+    "stages": ["مراحل", "parts of a process"],
+    "career": ["مسيرة مهنية", "the jobs you do in your life"],
+    "putting it": ["التعبير عنه", "saying it"],
+    "remotely": ["عن بُعد", "from far away"],
+    "common ground": ["أرضية مشتركة", "things both people agree on"],
+    "fixed": ["ثابت", "not changing"],
+    "separate": ["منفصل", "apart from other things"],
+    "proper": ["حقيقي، مظبوط", "real, correct"],
+    "lunch break": ["استراحة الغدا", "a time to stop work and eat"],
+    "getting dressed": ["تلبس هدومك", "putting on clothes"],
+    "silly": ["سخيف", "not serious"],
+    "regularly": ["بانتظام", "often, at regular times"],
+    "basically": ["في الأساس", "in the most important way"],
+    "ended up": ["انتهى بيهم الأمر", "finally did, after other things"],
+    "hybrid work": ["شغل مختلط", "working partly at home and partly in the office"],
+    "would you rather": ["تفضّل", "which do you prefer"],
+    "reasons": ["أسباب", "explanations why"]
+  }
+}
