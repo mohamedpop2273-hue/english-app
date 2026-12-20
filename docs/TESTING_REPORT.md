@@ -31,6 +31,8 @@ Date: 19 Dec 2026. No automated test suite exists yet; tests were run by driving
 |---|---|
 | `fix-02` migration | ✅ "Success" in SQL Editor |
 | Deployment of Phase 2 | ✅ live, `/owner` responds |
+| `fix-04` migration | ✅ "Success" in SQL Editor (20 Dec 2026) |
+| Deployment of free roadmap | ✅ live; `/words`, `/practice`, `/library`, `/progress` respond 200 |
 | Lesson save through `complete_lesson()` | ⏳ needs a signed-in session |
 | Direct XP/streak update refused | ⏳ needs a signed-in session |
 | Non-owner refused by `owner_learners()`, owner allowed after fix-03 | ⏳ |
